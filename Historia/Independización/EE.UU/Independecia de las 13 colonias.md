@@ -5,7 +5,7 @@ Ambos países buscaban la supremacía colonial en el mundo, conflicto que *empez
 
 ## Causas: 
 Por la comunicación que había y la colaboración de las 13 colonias se empezó a desarrollar una identidad común que Motivo a que esas colonias se independicen de Gran Bretaña (1760).
-Las ideas de la ilustración y liberalismo influyero en la enmacipacion y independecia de las colonias.
+Las ideas de la ilustración y liberalismo influyeron en la emancipación y independencia de las colonias.
 Las exageradas leyes del reino britanico donde afectaban en gran medida a los colonos por parte del Rey britanico Jorge III;
 Ley del té y del timbre: aumento de precios en products basicos como azucar, te, papel, tabaco, etc.
 Ley de acuertelamiento: se ponian cuarteles militares britanicos en cada Colonia, el problema es que los colonos debian sustentar todas las necesidades de los militares.
