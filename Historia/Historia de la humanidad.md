@@ -60,7 +60,7 @@ Resultando en lo siguiente:
 - Adam Smith: filosofo e economista de la ilustracion.
 	Proponia que el estado dejase un libre mercado, sin ser intervenido, permitiendo la prosperidad de la nacion.
 
-El Movimiento Enciclopedista
+### El Movimiento Enciclopedista
 (EME)
 Resultado de los ideales de la ilustracion, desarrollado en francia, fue un Movimiento importante no solo en Europa, si no que tambien en America.
 Buscaban recopilar y sistematizar todo el conocimiento humano de la epoca en base a la razon.
