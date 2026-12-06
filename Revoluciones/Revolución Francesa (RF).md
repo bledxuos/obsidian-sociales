@@ -9,7 +9,7 @@ Pero esas **propuestas fueron rechazadas por la clase privilegiada**, generando 
 
 La revolución Francesa inicio el *14 de Julio de 1789* **cuando** el tercer estado se entero que El Rey **Luis XVI iba a tomar acciones militares contra esta asamblea**, iniciando asi la revolucion Francesa con la <font color="#ff0000">toma de Bastilla</font>, donde se quemaron los derechos de la gente privilegiada.
 El *26 de agosto de 1789* La asamblea Nacional pasa a ser la *Asamblea Constituyente* la cual **publico los derechos del hombre y del ciudadano** (decretando libertad, la propiedad, seguridad y resistencia a la opresión), lo cual **genero la division de poderes, la separacion de iglesia-estado y el fin Al antiguo regimen (monarquia)**.
-Dos años despues (*1791*) la Asamblea Constituyente pasa a ser la *Asamblea Legislativa* y crea la constitucion de 1791, la cual re-organiza el sistema politico y legislativo de francia, volviendola asi una republica.
+Dos años despues (*1791*) la Asamblea Constituyente pasa a ser la *Asamblea Legislativa* y crea la *constitucion de 1791*, la cual re-organiza el sistema politico y legislativo de francia, volviendola asi una republica.
 El Rey Luis XVI intento huir del pais Junto a su familia para declararle la guerra a los Franceses, sin embargo los metieron a la carcel antes de que estos pudiesen hacer algo.
 1792 Austria y Prusia le declaran la guerra a francia (por lo del Rey Luis y la revolucion) pero los Franceses defendieron su territorio y derrotaron a los prusianos.
 En 1792 (pasaron muchas cosas ese año) la Asamblea Legislativa pasa a ser una convension nacional, creando asi dos grupos:
