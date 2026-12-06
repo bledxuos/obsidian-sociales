@@ -34,7 +34,7 @@ Si tu le hacías favores a la coronal española, ellos te recompensaban o **paga
 
 Sin embargo los peninsulares tenían constantes peleas contra los Criollos debido a su depreciación, había una gran explotacion indígena e injusticia social, se generaron *sentimientos nacionalistas criollos* (desarrollo las ideas independentistas) y la ilustración con su historia influyo en las independencias (junto a sus burguesias). Esto termino formando las reformas borbónicas; los Criollos estaban inconformes con la expulsión de los jesuitas.
 
- ICon la invasion Napoleónica a españa (ahi fue cuando se dieron cuenta que españa vale huevo), gracias a esto, en **1804 Haiti fue el primer pais de latam en lograr su independencia** en
+ Con la invasion Napoleónica a españa (ahi fue cuando se dieron cuenta que españa vale huevo), gracias a esto, en **1804 Haiti fue el primer pais de latam en lograr su independencia** en
 1808 cuando se debilito la corona española, las colonias se tuvieron que autogobernarse y dandose cuenta que no necesitan a la corona española empezaron a tener mas ideas independentistas.
 
 Para 1810 empezó los movimientos independistas de Mexico y se completaron en 1821 con el *plan de iguala por Agustín de Iturbide y los tratados de Córdova en 1821*, formando así *El Gran imperio Mexicano* (formado por *Mexico, Guatemala, Honduras y El Salvador*).
