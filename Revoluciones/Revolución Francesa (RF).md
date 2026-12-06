@@ -15,7 +15,7 @@ El Rey Luis XVI intento huir del pais junto a su familia para declararle la guer
 
 Para 1792 **Austria y Prusia le declaran la guerra a Francia** (por lo del Rey Luis y la revolución) pero los Franceses defendieron su territorio y derrotaron a los prusianos.
 En ese mismo año (pasaron muchas cosas ese año) la Asamblea Legislativa pasa a ser una *Convención Nacional*, creando asi dos grupos:
-	Moderados: Conformado por Girondinos, fueron Los primeros en tomar el poder de la convencion y lo primero que hicieron fue condenar Al Rey Luis XVI y su esposo (maria antonieta) a la guillotina por alta traicion a la patria.
+	1. Moderados: Conformado por Girondinos, fueron Los primeros en tomar el poder de la convencion y lo primero que hicieron fue condenar Al Rey Luis XVI y su esposo (maria antonieta) a la guillotina por alta traicion a la patria.
 	Radicales: Conformado por jacobinos, dieron un golpes de estado y expulsaron a los Girondinos y toman el poder, creando un regimen del terror, por parte del lider Robespierre. 
 Regimen del Terror: encabezado por Robespierre, fue un regimen autoritario, centralizado y muy extremista, regimen en el cual, si no estabas de acuerdo a los ideales, te decapitaban (condena a la guillotina), ≈40,000 personas fueron asesinadas durante el regimen.
 En 1794 los moderados volvieron a la convencion Nacional y arrestaron a Robespierre, condenandolo a la guillotina, dandole fin asi y creando la ultima forma de gobierno; "el directorio"
