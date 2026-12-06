@@ -1,7 +1,7 @@
 
 Con la introducion de nuevas tecnologias, suceden transformaciones economicas y sociales. Desde antes del *siglo XVIII*, la clase Burguesa ya estaba comenzando a tener mas poder politico, los cuales fueron importantes para la revolucion industrial ya que "Fue fundamental la inversion de capitales burgueses para la creacion de fabricas." Creando asi la <u>Burguesia industrial</u>.
 El mundo ha tenido 3 revoluciones industriales:
-1. (1760) : Sucedio en Gran bretaña, (XVIII) se implemento el uso de hierro, carbon y el algodon, construyendo asi edificaciones mas resistentes y maquinaria mas duradera y se creo la maquina de vapor (usado pa los trenes y textiles). Permitiendo la produccion en masa, pero creando el proletariado (sector obrero) y generando el empleo y los salarios, generando mayor tasa de desempleo, genero nuevos movimientos obreros y hubo una migracion masiva del Campo a la ciudad. Se creo el capitalismo.
+1. (1760) : Sucedio en Gran bretaña, (XVIII) se implemento el uso de hierro, carbon y el algodon, construyendo asi edificaciones mas resistentes y dandole una mayor resistencia a la maquinaria y se creo la maquina de vapor (usado pa los trenes y textiles). Permitiendo la produccion en masa, pero creando el proletariado (sector obrero) y generando el empleo y los salarios, generando mayor tasa de desempleo, genero nuevos movimientos obreros y hubo una migracion masiva del Campo a la ciudad. Se creo el capitalismo.
 Movimientos obreros:
 Ludismo (1811 - 1816): buscaban la destruccion de la maquinaria para generar mas empleo.
 Cartismo (1848): O bien dicho "Carta del Pueblo" era la presentacion de cartas formales de los obrerps donde expresaban sus demandas a causa de la mecanicacion del trabajo.
