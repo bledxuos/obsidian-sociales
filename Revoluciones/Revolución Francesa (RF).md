@@ -3,7 +3,7 @@ El *absolutismo oscuro o divino* fue implementado desde *1515*, donde el <u>pode
 
 También había una desigualdad social, hambre, miseria, pobreza en la población que junto con la independencia de las **13 colonias motivaron (mas a los ideales de la ilustracion)** a que los Frances se motiven mas a l==ograr sus principios de libertad, igualdad e soberanía popular==.
 El *5 de mayo de 1789 el rey Luis XVI* <u>convoco a los Estados generales</u> (primer , segundo y tercer estado) para encontrar una solucion financiera para su pais, dentro de esta reunion se propuso:
-Que la nobleza y el clero paguen impuestos al igual que ellos (pueblo).
+* Que la nobleza y el clero paguen impuestos al igual que ellos (pueblo).
 Que el voto se tome en cuenta pro cabeza y no por estamento.
 Pero esas propuestas fueron rechazadas por la clase privilegiada, generando asi, la rebelion del tercer estado, creando asi la Asamblea Nacional
 La revolucion Francesa inicio el 14 de Julio de 1789 cuando el tercer estado se entero que El Rey Luis XVI iba a tomar acciones militares contra esta asamblea, iniciando asi la revolucion Francesa con la TOMA DE BASTILLA, donde se quemaron los derechos de la gente privilegiada
