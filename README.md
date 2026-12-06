@@ -1,4 +1,4 @@
-Para una mejor experiencia, se recomienda instalar obsidian y abrir los archivos desde esa app. También recomiendo que habiliten los plugings desde la configuración de obsidian para que puedan usar la tabla periodica y demas herramientas.
-Los elementos que estan encerrados en ==, **, *****. Son elementos resaltados que se deben tener en cuenta y si estan dentro de  $$ son una formula.
-Estos apuntes estan hechos para principalmente la Universidad Nacional, pero sigue sirviendo para el ICFES.
-Es posible que se encuentren errores dentro de los apuntes, en caso de, por favor mencionarlos en la parte de comentarios.
+Para una mejor experiencia, se recomienda instalar Obsidian y abrir los archivos desde esa aplicación. También recomiendo que habiliten los plugins desde la configuración de Obsidian para que puedan usar la tabla periódica y demás herramientas.
+Los elementos que están encerrados en `==`, `**` o `*****` son elementos resaltados que se deben tener en cuenta, y si están dentro de `$$` son una fórmula.
+Estos apuntes están hechos principalmente para la Universidad Nacional, pero siguen sirviendo para el ICFES.
+Es posible que se encuentren errores dentro de los apuntes; en caso de encontrarlos, por favor mencionarlos en la parte de comentarios.
