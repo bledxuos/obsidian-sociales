@@ -62,7 +62,7 @@ Resultando en lo siguiente:
 
 ### El Movimiento Enciclopedista (EME)
 
-Resultado de los ideales de la ilustración, desarrollado en Francia, fue un Movimiento importante no solo en Europa, si no que tambien en America.
+Resultado de los ideales de la ilustración, desarrollado en Francia, fue un Movimiento importante no solo en Europa, si no que también en America.
 Buscaban recopilar y sistematizar todo el conocimiento humano de la epoca en base a la razon.
 Sus principales representantes son:
 Denis Diderot
