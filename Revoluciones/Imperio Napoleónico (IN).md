@@ -18,6 +18,6 @@ Después que Napoleón fue exiliado, **empezo la restauración de la monarquía 
 
 En noviembre de *1814* se convoco a un congreso llamado la *convención de Viena*, con este congreso se creo la *Santa Alianza* formada por Austria, Rusia y Prusia. Con esta alianza se buscaba restaurar el antiguo regimen en toda francia y Europa (monarquias absolutas), mantener la monarquia absoluta y **evitar la expansion de ideas liberales y revolucionarias**.
 
-Pero para Febrero 1815 Napoleon vuelve, para restaurar su imperio, de ahi se creo el 
+Pero para Febrero de 1815 Napoleón vuelve, con el fin de restaurar su imperio, de ahi se creo el 
  imperio de los 100 dias 
 Durante este imperio El Rey Luis XVIII huyo de francia durante 100 dias, hasta que en junio de 1815 Napoleon es derrotado de forma definitiva en la Batalla de Waterloo. Dandole fin asi a Napoleon.
