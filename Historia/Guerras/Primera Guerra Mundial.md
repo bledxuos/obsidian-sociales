@@ -31,7 +31,7 @@ El imperio Astro Hungaro se rinde, Bulgaria acepta su derrota y el emperador Ale
 - El Mundo le da la hegemonia a Estados Unidos.
 - El presidente de Estados unidos (*Woodrow Wilson*) crea los 14 puntos de Wilson donde propone una paz sin vencedores.
 - **Desaparece el imperio Aleman, Astro hungaro** (*tratado de Saint Germani*), imperio romano y Ruso tras la revolucion de 1917.
-Tratado de Versailles firmado por los paises ganadores el 28 de junio de 1919 dando lo siguiente
+- Tratado de Versailles firmado por los paises ganadores el 28 de junio de 1919 dando lo siguiente
 Y se fundo la sociedad de Naciones que despues sera la ONU organization de las Naciones unidas
 Se crea Naciones como Yugoslavia y checoslovaquia y de independiza polonia, Estonia y letonia.
 
