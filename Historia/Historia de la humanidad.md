@@ -54,7 +54,7 @@ Resultando en lo siguiente:
 	Legislativa
 	Judicial
 - Rousseau: Propuso la [^1]soberania popular y el gobierno democratico.
-- Voltaire: Propuso **disolver el clericalismo** (intervencion del clero en asuntos politicos) o separacion iglesia👩‍❤️‍💋‍👨estado y defendio la libertad de expresion
+- Voltaire: Propuso **disolver el clericalismo** (intervencion del clero en asuntos politicos) o separacion iglesia👩‍❤️‍💋‍👨estado y defendio la libertad de expresion.
 Tomas Hobbes: sacrificar libertad por protecion y sumision.
 Que los hombres renuncien de forma voluntaria a parte de su libertad acambio de seguir Al estado y que sean protegidos por este.
 Adam Smith: filosofo e economista de la ilustracion.
