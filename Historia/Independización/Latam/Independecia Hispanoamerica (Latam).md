@@ -14,7 +14,7 @@ Durante el *siglo XIX* los paises **Latino Americanos estaban bajo el mandato de
 	- Virreinato de Nueva Granada (1717):
 		Colombia
 		Ecuador
-		Panama
+		Panamá
 	- Imperio de Brasil (dominado por Portugal):
 		Brasil
 
