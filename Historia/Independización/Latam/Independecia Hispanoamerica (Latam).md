@@ -24,7 +24,7 @@ El **virrey es el representantes enviado por españa**, siendo asi el monarca de
 	Las clases sociales se daban segun el mestizaje (cruce de razas) siendo los grupos sociales:
 	1. Castas: Formado por esclavos, indigenas y los colonos.
 		1. Meztisos: resultado del cruce de indigenas y españoles.
-		Mulatos: resultado del cruce de negros y españoles.
+		2. Mulatos: resultado del cruce de negros y españoles.
 	2. Españoles: Se divididen en dos
 		1.  Peninsulares: nacidos en españa, eran puros y tenian los mejores cargos.
 		2. Criollos: Españoles nacidos en las colonias, siendo asi, considerados impuros y despreciados.
