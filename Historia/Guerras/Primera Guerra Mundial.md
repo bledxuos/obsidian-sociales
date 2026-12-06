@@ -9,8 +9,7 @@ Debido a la repartición no igualitaria de los territorios, ambos bandos estaban
 - Disputa Franco Alemana: Francia no estaba contenta con el tratado de Frakfurt de los alemanes.
 Hubo una competencia Cientifico tecnologica y una disputa por la *península de los Balcanes*; la cual era un territorio bastante estrategico, que tambien fue el escenario principal de la Gran Guerra.
 
-Para *1914 el archiduque Francisco Fernando* heredero del trono Hastro Hungaro en la ciudad de saravajevo y lo matan junto a su esposa, este homicidio se conoce como: "Incidente de Sarajevo".
-El asesino es de Servia, creando asi la primera Guerra, Servia tenia un acuerdo de ayuda con rusia y Rusia con españa.
+Para *1914 el archiduque Francisco Fernando* heredero del trono Hastro Hungaro en la ciudad de saravajevo y lo matan junto a su esposa, este homicidio se conoce como: "Incidente de Sarajevo" que dio pie a la primera guerra ya que el asesino es de Servia, creando asi la primera Guerra, Servia tenia un acuerdo de ayuda con rusia y Rusia con españa.
 Alemania se une a Austria para ayudarle, pero Italia y inglaterra son neutros
 Inglaterra se une a la guerra despues de que alemania ejecutan el plan Schlieffen donde invadian belgica para llegae a francia y dar la primera Guerra, impidiendo asi que los alemanes conquisten belgica (batalla de Ypres) 
 1915 a 1916 la guerra de las trincheras: los soldados se cubrian en tuneles superficiales, atrincherandose entre ellos.
