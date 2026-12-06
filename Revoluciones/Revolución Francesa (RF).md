@@ -14,8 +14,8 @@ Dos años después (*1791*) la Asamblea Constituyente pasa a ser la *Asamblea Le
 El Rey Luis XVI intento huir del país junto a su familia para declararle la guerra a los Franceses, sin embargo los metieron a la cárcel antes de que estos pudiesen hacer algo.
 
 Para 1792 **Austria y Prusia le declaran la guerra a Francia** (por lo del Rey Luis y la revolución) pero los Franceses defendieron su territorio y derrotaron a los prusianos.
-En ese mismo año (pasaron muchas cosas ese año) la Asamblea Legislativa pasa a ser una *Convención Nacional*, creando asi dos grupos:
-	1. Moderados: Conformado por Girondinos, fueron los **primeros en tomar el poder de la convencion** y lo primero que hicieron fue **condenar al Rey Luis XVI y su esposa** (maria antonieta) **a la guillotina por alta traicion a la patria**.
+En ese mismo año (pasaron muchas cosas ese año) la Asamblea Legislativa pasa a ser una *Convención Nacional*, creando así dos grupos:
+	1. Moderados: Conformado por Girondinos, fueron los **primeros en tomar el poder de la convención** y lo primero que hicieron fue **condenar al Rey Luis XVI y su esposa** (Maria Antonieta) **a la guillotina por alta traicion a la patria**.
 	2. Radicales: Conformado por jacobinos, dieron un **golpes de estado y expulsaron a los Girondinos** y toman el poder, creando un *regimen del terror*, por parte del lider *Robespierre*. 
 		Regimen del Terror: Encabezado por *Robespierre*, fue un **regimen autoritario, centralizado y muy extremista**, regimen en el cual, si no estabas de acuerdo a los ideales, te decapitaban (condena a la guillotina), ≈40,000 personas fueron asesinadas durante el régimen.
 
