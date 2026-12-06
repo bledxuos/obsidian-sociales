@@ -49,11 +49,11 @@ Resultando en lo siguiente:
 	- Monarquía constitucional: Existía el monarca, pero se limito su poder por medio del parlamento.
 
 ### Principales pensadores ilustrados
-- Montesquieu : creador de las 3 ramas de poder:
+- Montesquieu : reador de las 3 ramas de poder:
 	Ejecutiva
 	Legislativa
 	Judicial
-Rousseau: propuso la soberania popular y el gobierno democratico 
+- Rousseau: propuso la soberania popular y el gobierno democratico 
 Soberania popular = Que el pueblo tenga el poder.
 Voltaire: Propuso disolver el clericalismo (intervencion del clero en asuntos politicos) o separacion iglesia👩‍❤️‍💋‍👨estado
 Defendio la libertad de expression
