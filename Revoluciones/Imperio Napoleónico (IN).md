@@ -1,0 +1,20 @@
+Imperio Napoleonico (IN)
+El consulado se creo despues de que Napoleon y sus soldados dieran un golpe de estado en 1799 y disolvieran el directorio.
+El consulado fue divido en 3 personas, una de estas fue Napoleon y el creo el Codigo civil Napoleonico, el cual consiste en Unas leyes civiles e comerciales.
+En 1804 Napoleon fue proclamado emperador, creando asi el imperio Napoleonico, gobierno en el cual conquisto gran parte de Europa occidental hasta su derrotara en "Waterloo"
+Conquistas:
+1800: conquisto Italia
+1805: invadio rusia, Austria y Prusia
+1806: Invadio el reino Napoles
+1807: Invade el Gran Ducado de varsovia (ahora polonia).
+1808: invadio la peninsula Iberica (españa e Portugal) con el permiso de españa, pero termina conquistando ambos (XD) Expulsando Al Rey Fernando VII y puso a Jose Bonaparte como Rey, generando asi debilidad en las colonias españolas (latam y parte de Estados unidos) ayudando a sus independecias.
+1812: ataca a rusia y falla (¡ARRIBA LA MADRE PATRIA!)
+1813: despues de la humillante derrota de Napoleon en territorio ruso, su ejercito que antes era de 650,000 soldados se redujo a 27,000 soldados, lo que dejo debilitado a Napoleon, lo que dio como consecuencia que Jose Bonaparte y su ejercito sea derrotado y expulsados de españa, perdiendo asi el control de portugal.
+1814: francia es derrotada en su propio territorio por Gran Bretaña y Rusia, siendo derrocado del trono y exiliado a la isla de Elba.
+Despues de esto empieza la restauracion de la monarquia en 1814 por El Rey Luis XVIII, pero su monarquia fue constitucional, El Rey ejercia el poder ejecutivo y tenia dos camaras de representantes con poderes limitados
+Camara de los pares
+Camara de los diputados
+En noviembre de 1814 se convoco a un congreso llamado la convencion de viena, con este congreso se creo la SANTA ALIANZA formada por Austria, Rusia y Prusia, con esta alianza se buscaba restaurar el antiguo regimen en toda francia e Europa (monarquias absolutas), mantener la monarquia absoluta y evitar la expansion de ideas liberales y revolucionarias.
+Febrero 1815 Napoleon vuelve, para restaurar su imperio, de ahi se creo el 
+ imperio de los 100 dias 
+Durante este imperio El Rey Luis XVIII huyo de francia durante 100 dias, hasta que en junio de 1815 Napoleon es derrotado de forma definitiva en la Batalla de Waterloo. Dandole fin asi a Napoleon.
