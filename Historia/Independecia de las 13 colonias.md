@@ -1,4 +1,3 @@
-
 O la guerra de independencia de Estados Unidos, consistio en la liberacion de 13 territorios dominados por el reino unido en Estados Unidos durante los siglos XVII y XVIII. 
 
 Guerra de los 7 años francia vs inglaterra (1756 a 1763):
