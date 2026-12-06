@@ -33,4 +33,4 @@ Tratado de Versailles firmado por los paises ganadores el 28 de junio de 1919 da
 Y se fundo la sociedad de Naciones que despues sera la ONU organization de las Naciones unidas
 Se crea Naciones como Yugoslavia y checoslovaquia y de independiza polonia, Estonia y letonia.
 
-[^1]: Ya sabemos de donde surgio la idea de los Japoneses cuando atacaron el Pearl Harbpu
+[^1]: Ya sabemos de donde surgio la idea de los Japoneses cuando atacaron el Pearl Harbor
