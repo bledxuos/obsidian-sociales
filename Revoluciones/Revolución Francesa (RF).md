@@ -23,3 +23,5 @@ En 1794 los moderados volvieron a la *Convención Nacional* y arrestaron a Robes
 Dividido en dos partes:
 Poder ejecutivo: Bajo el mando de 5 directores.
 Poder legislativo: Se dividido en dos cámaras, y aquí es donde aparece Napoleón Bonaparte, el cual fue un general que tenia una gran confianza por parte del nuevo gobierno.
+
+Gracias a la revolucion Francesa, francia se volvio una republica moderna e democratica, dandole fin asi a las antiguas practicals absolutistas y fortalecieron su economia.
