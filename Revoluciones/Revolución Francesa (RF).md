@@ -13,7 +13,7 @@ Dos años despues (*1791*) la Asamblea Constituyente pasa a ser la *Asamblea Leg
 
 El Rey Luis XVI intento huir del pais junto a su familia para declararle la guerra a los Franceses, sin embargo los metieron a la carcel antes de que estos pudiesen hacer algo.
 
-Para 1792 Austria y Prusia le declaran la guerra a Francia (por lo del Rey Luis y la revolucion) pero los Franceses defendieron su territorio y derrotaron a los prusianos.
+Para 1792 Austria y Prusia le declaran la guerra a Francia (por lo del Rey Luis y la revolución) pero los Franceses defendieron su territorio y derrotaron a los prusianos.
 En 1792 (pasaron muchas cosas ese año) la Asamblea Legislativa pasa a ser una convension nacional, creando asi dos grupos:
 Moderados: Conformado por Girondinos, fueron Los primeros en tomar el poder de la convencion y lo primero que hicieron fue condenar Al Rey Luis XVI y su esposo (maria antonieta) a la guillotina por alta traicion a la patria.
 Radicales: Conformado por jacobinos, dieron un golpes de estado y expulsaron a los Girondinos y toman el poder, creando un regimen del terror, por parte del lider Robespierre. 
