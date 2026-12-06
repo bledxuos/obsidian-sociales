@@ -34,7 +34,7 @@ El imperio Astro Hungaro se rinde, Bulgaria acepta su derrota y el emperador Ale
 - Tratado de Versalles firmado por los paises ganadores el 28 de junio de 1919 dando lo siguiente:
 	1. Alemania es responsabilizada por la guerra.
 	2. Alemania tuvo que pagar los costos de la guerra.
-	3. Alemania regresó los territorios de Alsacia y Lorena a Francia
+	3. Alemania regresó los territorios de Alsacia y Lorena a Francia.
 - Y se fundo la sociedad de Naciones que despues sera la ONU organization de las Naciones unidas
 Se crea Naciones como Yugoslavia y checoslovaquia y de independiza polonia, Estonia y letonia.
 
