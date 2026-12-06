@@ -46,4 +46,5 @@ Chile se independizo en 1818.
 *Simón Bolívar* impulso la independencia de Colombia, Ecuador, Peru y Venezuela ("El libertador de America").
 
 En 1821 se disolvió el virreinato de la Nueva Granada y se formo la Gran Colombia Junto a Venezuela.
-1822 Brazil se independiza de portugal de forma Pacifica y rapida.
+
+Por u1822 Brazil se independiza de portugal de forma Pacifica y rapida.
