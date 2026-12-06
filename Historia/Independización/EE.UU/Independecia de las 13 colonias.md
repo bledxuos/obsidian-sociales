@@ -13,7 +13,7 @@ Las exageradas **leyes** del reino británico donde afectaban en gran medida a l
 Masacre de Boston (1770): Un grupo de colonos expresaron su descontento contra esas nuevas leyes, en respuesta, los militares abrieron fuego contra los manifestantes, matando a 5 de ellos y hiriendo a otros 11 manifestantes...
 En consecuencia 3 años después (1773) varios **colonos** se disfrazaron de indios y secuestraron 3 buques británicos, tirando asi todo el cargamento de te (**Boston tea party**), donde inglaterra cerro el puerto.
 1 año después (1774) los **representantes de cada Colonia se reunieron en un congreso** continental en filadelfia donde **protestaron por la decision de la corona y pidieron el reestablecimiento de los derechos de los colonos**. (*Primer congreso de filadelfia*).
-En 1775 se realizo el *segundo congreso* en filadelfia donde llega papa *George Washington* como **comandante supremo** de las fuerzas armadas y se decreto el reclutamiento de soldados en las 13 colonias para crear el ejercito y se solicito de manera secreta la auuda de españa y francia (spoiler: si los ayudaron)
+En 1775 se realizo el *segundo congreso* en filadelfia donde llega papa *George Washington* como **comandante supremo** de las fuerzas armadas y termino se decreto el reclutamiento de soldados en las 13 colonias para crear el ejercito y se solicito de manera secreta la auuda de españa y francia (spoiler: si los ayudaron)
 Junio de 1775 en bunker hill se dio el primer ataque donde los ingleses se retiraron por la falta de municion (EE.UU 1 - 0 Ingleses).
 1776 El congreso de logro la independencia el 4 de Julio de 1776 volviendolas asi territorio estado unidense, en el documento firmaron:
 George Washington 
