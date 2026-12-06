@@ -37,6 +37,6 @@ El imperio Astro Hungaro se rinde, Bulgaria acepta su derrota y el emperador Ale
 	3. Alemania regresó los territorios de Alsacia y Lorena a Francia.
 	4. Se limito la cantidad de soldados del ejercito alemán.
 - Y se fundo la sociedad de Naciones que despues sera la ONU organization de las Naciones unidas
-Se crea Naciones como Yugoslavia y checoslovaquia y de independiza polonia, Estonia y letonia.
+- Se crea Naciones como Yugoslavia y checoslovaquia y de independiza polonia, Estonia y letonia.
 
 [^1]: Ya sabemos de donde surgió la idea de que los Japoneses atacaran el Pearl Harbor.
