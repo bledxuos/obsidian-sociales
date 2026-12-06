@@ -66,4 +66,4 @@ Despota: un soberano que gobierna bajo su criterio, solo el podia reinar, nadie 
 “Todo para el pueblo, pero sin el pueblo”
 El pueblo no tenia ni voz ni voto.
 
-Posterior se sigue con [[]]
+Posterior se sigue con [[Re]]
