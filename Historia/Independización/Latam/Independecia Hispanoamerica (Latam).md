@@ -1,17 +1,17 @@
 Durante el *siglo XIX* los paises **Latino Americanos estaban bajo el mandato de la corona** española, los cuales los dividio en 3:
-- Virreinato de la Nueva España (1535):
+	- Virreinato de la Nueva España (1535):
 		Mexico
 		Guatemala
 		El Salvador
 		Honduras
 		Nicaragua 
 		Costa Rica
-- Virreinato de Rio de la Plata (1776):
+	- Virreinato de Rio de la Plata (1776):
 		Argentina 
 		Uruguay 
 		Paraguay 
 		Bolivia
-- Virreinato de Nueva Granada (1717):
+	- Virreinato de Nueva Granada (1717):
 		Colombia
 		Ecuador
 		Panama 
