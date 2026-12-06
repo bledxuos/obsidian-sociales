@@ -6,7 +6,7 @@ Durante el *siglo XIX* los paises **Latino Americanos estaban bajo el mandato de
 		Honduras
 		Nicaragua 
 		Costa Rica
-Virreinato de Rio de la Plata (1776):
+	- Virreinato de Rio de la Plata (1776):
 Argentina 
 Uruguay 
 Paraguay 
