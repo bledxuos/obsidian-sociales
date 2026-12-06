@@ -18,7 +18,7 @@ Inicia con la revolucion Francesa y aun no ha terminando.
 
 # Revolución Burguesa (RB)
 
-Entre el siglo XVI y XVII, Europa occidental estaba sometida a una monarquia absoluta (el Rey manda TODO).
+Entre el siglo *XVI y XVII*, Europa occidental estaba sometida a una monarquia absoluta (el Rey manda TODO).
 La Burguesia, era una clase social, que para ese entonces las clases sociales se dividian asi:
 Monarquia (Rey) primer estado
 Alto clero y nobleza segundo estado (iglesia, poseian mayor influencia y tenian la mayoria de riquezas [muy importantes], ayudaban a la toma de desiciones)
