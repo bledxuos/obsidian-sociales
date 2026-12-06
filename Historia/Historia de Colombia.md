@@ -41,7 +41,7 @@ Conservadores: Buscaban un gobierno centralizado, manteniendo el poder de la igl
 De *1839 a 1842* Se le llamo asi porque cada jefe de cada levantamiento se autodenominaban supremos de su respectiva provincia y inicio por un conflicto religioso por el cierre de unos conventos en Pasto, que termino extendiendose por todo el pais.
 
 ---
-Para 1853 Se creo una constitucion liberal y se abolio la esclavitud, pero a su vez radicalizo las tensiones politicas y las provincias pidieron mas autonomia.
+Para 1853 Se creo una constitución liberal y se abolio la esclavitud, pero a su vez radicalizo las tensiones politicas y las provincias pidieron mas autonomia.
 ## Estados unidos de Colombia
 Sin cohesion nacional, se dio origen a la constitucion de rio negro en 1863, donde cada estado tenia su propio ejercito y autonomia. Con cada victoria de cada partido el Pais cambiaba, se cambiaban las leyes, se sancionaban, etc. Teniendo asi desde 1830 a 1886 mas de 20 reformas constitucionales y cada presidente tenia su insurrección sin haber terminado su mandadato.
 Para 1885 los conservadores tomaron el control del pais gracias los militares y eclesiasticos, dando origen a una nueva constitucion en 1886, eliminando el federalismo y se creo un estado centralista con sede principal en bogota, dando origen asi a:
