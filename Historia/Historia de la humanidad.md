@@ -65,3 +65,5 @@ Tambien conocido como el absolutismo Ilustrado, es un gobierno absoluto (CON MON
 Despota: un soberano que gobierna bajo su criterio, solo el podia reinar, nadie mas que el.
 “Todo para el pueblo, pero sin el pueblo”
 El pueblo no tenia ni voz ni voto.
+
+Posterior se sigue con [[]]
