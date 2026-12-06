@@ -3,7 +3,7 @@ O también conocida como la guerra de independencia de Estados Unidos, consisti�
 Guerra de los 7 años francia vs inglaterra (1756 a 1763):
 Ambos paises buscaban la sipremacia colonial en el mundo, conflicto que empezo cuando los britanicos atacaron territorios franceses en America del Norte.
 
-Causas: 
+## Causas: 
 Por la comunicacion que habia y la colaboracion de las 13 colonias se empezo a desarollar una identidad comun que Motivo a que esas colonias se independizen de Gran Bretaña (1760).
 Las ideas de la ilustracion y liberarismo influyero en la enmacipacion y independecia de las colonias.
 Las exageradas leyes del reino britanico donde afectaban en gran medida a los colonos por parte del Rey britanico Jorge III;
