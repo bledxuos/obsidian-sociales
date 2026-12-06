@@ -41,7 +41,7 @@ Para 1810 empezó los movimientos independistas de Mexico y se completaron en 18
 
 En 1816 el *Virreinato del Rio de la Plata* fue el primero en disolverse, creando asi la *Republica Argentina* (formada por *Argentina, Uruguay, Paraguay y Bolivia*).
 
- Chile se independizo.
+Chile se independizo en 1818.
 
 Simon Bolivar impulso la independencia de Colombia, Ecuador, Peru y Venezuela (el libertador de America)
 En 1821 se disolvio el virreinato de la Nueva Granada y se formo la Gran Colombia Junto a Venezuela.
