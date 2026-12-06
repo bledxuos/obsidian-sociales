@@ -11,7 +11,8 @@ Inicia con la caida del imperio romano de occidente y termina con la caida del i
 
 ## Edad moderna 
 Inicia con la caida de del imperio romano del oriente y termina con la revolucion Francesa.
-Edad contemporanea: Inicia con la revolucion Francesa y aun no ha terminando.
+## Edad contemporanea
+Inicia con la revolucion Francesa y aun no ha terminando.
 
 Revolucion Burguesa
 (RB)
