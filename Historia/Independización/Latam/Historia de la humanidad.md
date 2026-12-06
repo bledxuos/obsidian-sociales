@@ -1,0 +1,68 @@
+Historia
+Prehistoria: Inicia con el origen de la humanidad y termina con la creacion de la escritura.
+Edad antigua: Inicia con el invento de la escritura y termina con la caida del imperio romano de occidente.
+Edad media: Inicia con la caida del imperio romano de occidente y termina con la caida del imperio romano de oriente (caida de constantinopla o caida de bizancio).
+Edad moderna: Inicia con la caida de del imperio romano del oriente y termina con la revolucion Francesa.
+Edad contemporanea: Inicia con la revolucion Francesa y aun no ha terminando.
+
+Revolucion Burguesa
+(RB)
+Entre el siglo XVI y XVII, Europa occidental estaba sometida a una monarquia absoluta (el Rey manda TODO).
+La Burguesia, era una clase social, que para ese entonces las clases sociales se dividian asi:
+Monarquia (Rey) primer estado
+Alto clero y nobleza segundo estado (iglesia, poseian mayor influencia y tenian la mayoria de riquezas [muy importantes], ayudaban a la toma de desiciones)
+Burguesia y ejercito tercer estado (no pobres, vivian bien, pero no los tenian en cuenta en la toma de desiciones)
+Estado llano: Pueblo, campesinos y artesanos tercer estado (pobres)
+Los burgueses buscaban ponerle fin a la monarquia absoluta, tener mas libertad civil y construir nuevas formas de gobierno (democraticas y representatives).
+La clase Burguesa estuvo involucrada en muchas revoluciones como:
+Independecia de las trece colonias 
+Revolucion Francesa e imperio napoleonico
+Independecia hispanoamerica (latam)
+Revolucion industrial
+
+La ilustracion
+(LI)
+Surgido en Europa (francia [Siglo XVIII - siglo de las luces]).
+"Ilustracion" fue el termino elegido para referise a la epoca de cambios de pensamiento, ruptura del pasado y reemplazo de oscuridad e ignorancia(pasado) a la luz de la verdad en base a la razon.
+El siglo de las luces se llamo asi debido a que la Burguesia dio la siguiente categorizacion:
+Luz: pensamiento racional
+Oscuridad: pensamiento religioso
+Basada en:
+Racionalismo: La base del pensamiento es la razon.
+Liberalismo: Busca la libertad y los derechos.
+Pero se oponia a:
+Absolutismo o Derecho Divino del rey: Querian acabar con los privilegios de la nobleza y acabar con la monarquia absoluta.
+Se oponian a toda persona con una verdad absoluta e indiscutible, en realidad buscaban fomentar el analisis critico de las ideas del pasado.
+
+Resultando en lo siguiente:
+Republica: se seleccionaba a un presidente por medio de sufragio (voto popular) y con una division de poderes.
+Monarquia constitucional: existia el monarca, pero se limito su poder por medio del parlamento
+
+Principales pensadores ilustrados
+Montesquieu : creador de las 3 ramas de poder:
+Ejecutiva
+Legislativa
+Judicial
+Rousseau: propuso la soberania popular y el gobierno democratico 
+Soberania popular = Que el pueblo tenga el poder.
+Voltaire: Propuso disolver el clericalismo (intervencion del clero en asuntos politicos) o separacion iglesia👩‍❤️‍💋‍👨estado
+Defendio la libertad de expression
+Tomas Hobbes: sacrificar libertad por protecion y sumision.
+Que los hombres renuncien de forma voluntaria a parte de su libertad acambio de seguir Al estado y que sean protegidos por este.
+Adam Smith: filosofo e economista de la ilustracion.
+Proponia que el estado dejase un libre mercado, sin ser intervenido, permitiendo la prosperidad de la nacion.
+
+El Movimiento Enciplopedista
+(EME)
+Resultado de los ideales de la ilustracion, desarrollado en francia, fue un Movimiento importante no solo en Europa, si no que tambien en America.
+Buscaban recopilar y sistematizar todo el conocimiento humano de la epoca en base a la razon.
+Sus principales representantes son:
+Denis Diderot
+Jean D'alembert
+
+El Despotismo Ilustrado
+(EDI)
+Tambien conocido como el absolutismo Ilustrado, es un gobierno absoluto (CON MONARCA) pero con las ideas de la ilustracion en mitad del XVIII.
+Despota: un soberano que gobierna bajo su criterio, solo el podia reinar, nadie mas que el.
+“Todo para el pueblo, pero sin el pueblo”
+El pueblo no tenia ni voz ni voto.
