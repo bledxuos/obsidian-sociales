@@ -3,6 +3,7 @@ Europa estaba dividido en dos bandos:
 - Triple alianza: Alemania, Italia y Austria Hungria.
 - Triple Entente: Francia Inglaterra y Rusia
 Ambos bandos se estaban preparando pa' la guerra y Europa estaba viviendo un imperialismo, donde ambos bandos estaban en una carrera armamentista y un nacionalismo bien grande exacervado.
+
 Debido a la reparticion no igual de territorios ambos bandos estaban con tensiones de guerra.
 Disputa Franco Alemana: francia no estaba contenta con el tratado de Frakfurt de los alemanes.
 Competencia Cientifico tecnologica
