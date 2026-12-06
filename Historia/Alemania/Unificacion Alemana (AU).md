@@ -2,7 +2,7 @@ Despues de la *batalla de Waterloo* y la *convención de viena* (CV), en *1815* 
 
 *Austria y Prusia* eran los estados mas importantes de esa *Confederacion Germanica* ya que en ellos estaba el **peso economico y politico**, por lo que estarian en disputa para ver cual seria el hegemonico de la Confederacion.
 
-En 1834 se creo la unión *Aduanera Alemana (Zollverein)*, la cual buscaba eliminar los aranceles de la CG, gracias a esto, en 1835 varios estados tuvieron un buen desarrollo economico, a excepcion de Austria que fue excluida por la Zollverein.
+En 1834 se creo la *nión Aduanera Alemana (Zollverein)*, la cual buscaba eliminar los aranceles de la CG, gracias a esto, en 1835 varios estados tuvieron un buen desarrollo economico, a excepcion de Austria que fue excluida por la Zollverein.
 1848 se tuvo la Asamblea de Frakurt donde la CG casi se unifico y se volvio un reino, dandole el trono al rey de Prusia, pero el no acepto.
 1864 hubo una conflicto entre Prusia y dinamarca se pelearon por el dominio de dos territorios creando asi la guerra de los Ducados (gano Prusia).
 Austria le declaro la guerra a Prusia despues de que Prusia logre ganar la guerra de los Ducados y hayan anexado a los dos territorios, iniciando asi la guerra Austro-Prusiana de 1866.
