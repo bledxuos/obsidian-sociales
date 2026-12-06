@@ -15,7 +15,7 @@ En consecuencia 3 años después (1773) varios **colonos** se disfrazaron de ind
 1 año después (1774) los **representantes de cada Colonia se reunieron en un congreso** continental en filadelfia donde **protestaron por la decisión de la corona y pidieron el restablecimiento de los derechos de los colonos**. (*Primer congreso de filadelfia*).
 En 1775 se realizo el *segundo congreso* en filadelfia donde llega papa *George Washington* como **comandante supremo** de las fuerzas armadas y se termino decretando el reclutamiento de soldados en las 13 colonias para **crear el ejercito** y se solicito de manera secreta la **ayuda de España y Francia** (spoiler: si los ayudaron).
 
-Para junio de 1775 en bunker hill se dio el primer ataque donde los ingleses se retiraron por la falta de municion (EE.UU 1 - 0 Ingleses).
+Para junio de 1775 en  el bunker hill se dio el primer ataque donde los ingleses se retiraron por la falta de municion (EE.UU 1 - 0 Ingleses).
 1776 El congreso de logro la independencia el 4 de Julio de 1776 volviendolas asi territorio estado unidense, en el documento firmaron:
 George Washington 
 John Adams 
