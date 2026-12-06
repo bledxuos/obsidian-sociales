@@ -1,0 +1,31 @@
+
+Inicio en Europa el 28 de Julio de 1914 y duro 4 añitos, tambien llamada la Gran guerra del siglo XX, fue uno de los enfrentamientos belicos mas devastadores y de mayor impacto geopolitico y se frego a Europa.
+Europa estaba dividido en dos bandos
+Triple alianza: Alemania, Italia y Austria Hungria.
+Triple Entente: Francia Inglaterra y Rusia
+Ambos bandos se estaban preparando pa la guerra y Europa estaba viviendo un imperialismo, donde ambos bandos estaban en una carrera armamentista y un nacionalismo bien grande exacervado.
+Debido a la reparticion no igual de territorios ambos bandos estaban con tensiones de guerra.
+Disputa Franco Alemana: francia no estaba contenta con el tratado de Frakfurt de los alemanes.
+Competencia Cientifico tecnologica
+Disputa por la peninsula de los balcanes: era un territorio bastante estrategico, el cual tambien fue el escenario principal de la Gran Guerra.
+
+1914 el archiduque Francisco Fernando heredero del trono hastro hungari en la ciudad de saravajevo y lo matan Junto a su esposo "incidente de Sarajevo"
+El asesino es de Servia, creando asi la primera Guerra, Servia tenia un acuerdo de ayuda con rusia y Rusia con españa.
+Alemania se une a Austria para ayudarle, pero Italia y inglaterra son neutros
+Inglaterra se une a la guerra despues de que alemania ejecutan el plan Schlieffen donde invadian belgica para llegae a francia y dar la primera Guerra, impidiendo asi que los alemanes conquisten belgica (batalla de Ypres) 
+1915 a 1916 la guerra de las trincheras: los soldados se cubrian en tuneles superficiales, atrincherandose entre ellos.
+Italia firma el tratado de londres traicionando a la triple alianza y uniendose a la triple entente 
+En agosto de 1915 Bulgaria se une a la triple alianza
+La batalla de Verdun: la batalla mas sangrienta o infierno de Verdun, fue un enfrentamiento entre alemanes y Franceses, en donde murieron aproximadamente 700,000 personas, el avanze Aleman falla y los Franceses defienden con exito
+Octubre 1917 Russia tiene su revolucion de Bolcheviques encabezada por Vladimir Lenin, tomando el control, debido a esto Russia firma el tratado de Brest-litovsk donde cede territorios a alemania y sale de la guerra. Fue el primero en caer
+En Abril de 1917 Estados Unidos se une a la guerra ya que los alemanes le hunden su buque Lusitania y porque interceptaron un telegrama Aleman com destino a mexico donde alemania ofrece territorios acambio de que mexico traicione a Estados Unidos (los mexicanos los rechazaron)
+El imperio astro hungari se rinde, Bulgaria acepta su derrota y el emperador Aleman Guillermo II renuncia y alemania acepta la derrota.
+
+Consecuencias
+≈ 9 millones de soldados y ≈ 7 millones de civiles mueren
+El Mundo le da la hegemonia a Estados Unidos
+El presidente de Estados unidos (Woodrow Wilson) crea los 14 puntos de Wilson donde propone una paz sim vencedores.
+Desaparece el imperio Aleman, Astro hungari (tratado de Saint Germani), imperio romano y ruso tras la revolucion de 1917.
+Tratado de Versailles firmado por los paises ganadores el 28 de junio de 1919 dando lo siguiente
+Y se fundo la sociedad de Naciones que despues sera la ONU organization de las Naciones unidas
+Se crea Naciones como Yugoslavia y checoslovaquia y de independiza polonia, Estonia y letonia.
