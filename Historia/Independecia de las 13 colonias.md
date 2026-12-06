@@ -1,0 +1,23 @@
+
+O la guerra de independencia de Estados Unidos, consistio en la liberacion de 13 territorios dominados por el reino unido en Estados Unidos durante los siglos XVII y XVIII. 
+
+Guerra de los 7 años francia vs inglaterra (1756 a 1763):
+Ambos paises buscaban la sipremacia colonial en el mundo, conflicto que empezo cuando los britanicos atacaron territorios franceses en America del Norte.
+
+Causas: 
+Por la comunicacion que habia y la colaboracion de las 13 colonias se empezo a desarollar una identidad comun que Motivo a que esas colonias se independizen de Gran Bretaña (1760).
+Las ideas de la ilustracion y liberarismo influyero en la enmacipacion y independecia de las colonias.
+Las exageradas leyes del reino britanico donde afectaban en gran medida a los colonos por parte del Rey britanico Jorge III;
+Ley del té y del timbre: aumento de precios en products basicos como azucar, te, papel, tabaco, etc.
+Ley de acuertelamiento: se ponian cuarteles militares britanicos en cada Colonia, el problema es que los colonos debian sustentar todas las necesidades de los militares.
+Masacre de boston (1770): Un grupo de colonos expresaron si descontento contra esas nuevas leyes, en respuesta, los militares abrieron fuego contra los manifestantes, matando a 5 de ellos y hiriendo a otros 11 manifestantes.
+En consecuencia 3 años despues (1773) varios colonos se disfrazaron de indios y secuestraron 3 buques britanicos, tirando asi todo el cargamento de te (Boston tea party), donde inglaterra cerro el puerto.
+1 año despues (1774) los representantes de cada Colonia se reunieron en un congreso continental en filadelfia donde protestaron por la decision de la corona y pidieron el reestablecimiento de los derechos de los colonos. (Primer congreso de filadelfia).
+En 1775 se realizo el segundo congreso en filadelfia donde llega papa George Washington como comandante supremo de las fuerzas armadas, se decreto el reclutamiento de soldados en las 13 colonias para crear el ejercito y se solicito de manera secreta la auuda de españa y francia (spoiler: si los ayudaron)
+Junio de 1775 en bunker hill se dio el primer ataque donde los ingleses se retiraron por la falta de municion (EE.UU 1 - 0 Ingleses).
+1776 El congreso de logro la independencia el 4 de Julio de 1776 volviendolas asi territorio estado unidense, en el documento firmaron:
+George Washington 
+John Adams 
+Benjamin Franklin 
+Thomas Jefferson 
+Solo que Gran Bretaña no reconocio esto por lo que la guerra siguio hasta 1781 sucedio la batalla final en Yorktown donde Estados Unidos y sus aliados derrotaron a las fuerzas britanicas y inglaterra por fin reconoce la independencia de las colonias firmando el TRATADO DE PARIS dando asi el fin de la guerra.
