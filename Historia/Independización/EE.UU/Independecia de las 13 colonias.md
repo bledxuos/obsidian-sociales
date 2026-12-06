@@ -17,8 +17,8 @@ En 1775 se realizo el *segundo congreso* en filadelfia donde llega papa *George 
 
 Para junio de 1775 en  el *bunker Hill* se dio el **primer ataque donde los ingleses se retiraron** por la falta de municion (EE.UU 1 - 0 Ingleses).
 En 1776 el congreso logro la independencia de las 13 colonias el  *4 de Julio de 1776* volviendolas asi territorio estado unidense, en el documento firmaron:
-George Washington 
-John Adams 
-Benjamin Franklin 
-Thomas Jefferson 
+*George Washington* 
+*John Adams* 
+*Benjamin Franklin* 
+*Thomas Jefferson* 
 Solo que Gran Bretaña no reconocio esto por lo que la guerra siguio hasta 1781 sucedio la batalla final en Yorktown donde Estados Unidos y sus aliados derrotaron a las fuerzas britanicas y inglaterra por fin reconoce la independencia de las colonias firmando el TRATADO DE PARIS dando asi el fin de la guerra.
