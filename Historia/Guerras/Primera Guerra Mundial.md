@@ -6,7 +6,7 @@ Ambos bandos se estaban preparando pa' la guerra y Europa estaba viviendo un imp
 
 Debido a la repartición no igualitaria de los territorios, ambos bandos estaban con tensiones de guerra.
 
-Disputa Franco Alemana: francia no estaba contenta con el tratado de Frakfurt de los alemanes.
+- Disputa Franco Alemana: Francia no estaba contenta con el tratado de Frakfurt de los alemanes.
 Competencia Cientifico tecnologica
 Disputa por la peninsula de los balcanes: era un territorio bastante estrategico, el cual tambien fue el escenario principal de la Gran Guerra.
 
