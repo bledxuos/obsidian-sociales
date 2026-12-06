@@ -26,10 +26,10 @@ La Burguesia, era una clase social, que para ese entonces las clases sociales se
 	4. Estado llano: Pueblo, campesinos y artesanos tercer estado (pobres)
 
 Los burgueses buscaban ponerle f**in a la monarquia absoluta, tener mas libertad civil y construir nuevas formas de gobierno** (democraticas y representativas). Teniendo como resultado que la clase Burguesa haya estado involucrada en muchas revoluciones como:
-Independecia de las trece colonias 
-Revolucion Francesa e imperio napoleonico
-Independecia hispanoamerica (latam)
-Revolucion industrial
+- Independecia de las trece colonias 
+- Revolucion Francesa e imperio napoleonico
+- Independecia hispanoamerica (latam)
+- Revolucion industrial
 
 La ilustracion
 (LI)
