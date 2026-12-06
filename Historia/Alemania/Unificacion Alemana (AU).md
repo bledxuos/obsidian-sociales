@@ -1,6 +1,6 @@
-Despues de la *batalla de Waterloo* y la *convención de viena* (CV), en *1815* la CV creo la *Confederacion Germanica*, agrupando 38 estados alemanes.
+Después de la *batalla de Waterloo* y la *convención de Viena* (CV), en *1815* la CV creo la *Confederación Germánica*, agrupando 38 estados alemanes.
 
-*Austria y Prusia* eran los estados mas importantes de esa *Confederación Germánica (CG)* ya que en ellos estaba el **peso economico y politico**, por lo que estarian en disputa para ver cual seria el hegemonico de la Confederacion.
+*Austria y Prusia* eran los estados mas importantes de esa *Confederación Germánica (CG)* ya que en ellos estaba el **peso económico y político**, por lo que estarían en disputa para ver cual seria el [^1]hegemónico de la Confederación.
 
 En 1834 se creo la *Unión Aduanera Alemana (Zollverein)*, la cual buscaba **eliminar los aranceles** de la CG, gracias a esto, en 1835 varios estados tuvieron un buen desarrollo economico, a excepcion de Austria que fue excluida por la Zollverein.
 1848 se tuvo la Asamblea de Frakurt donde la CG casi se unifico y se volvio un reino, dandole el trono al rey de Prusia, pero el no acepto.
@@ -10,3 +10,5 @@ Despues de la guerra que gano Prusia a Austria, Prusia se volvio el estado hegem
 El Rey Frances Napoleon III se sintio amenazado por estas expansiones, por lo que les declara la guerra.
 El Rey de Prusia Guillermo I, ponen al frente al canciller Otto Von Bismark como estrategia militar.
 Ganaron la batalla en 1871 los prusos firmando el tratando de Frakfurt, en donde Alsacia y Lorena se anexan a la Confederacion Germanica, generandose asi el imperio Aleman (Reich) donde Guillermo I fue el primer Reich.
+
+[^1]: Se refiere a cual estado tendra mayor dominación, osea cual sera el primer estado
