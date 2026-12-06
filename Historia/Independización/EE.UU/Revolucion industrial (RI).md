@@ -4,7 +4,7 @@ El mundo ha tenido 3 revoluciones industriales:
 1. (1760) : Sucedió en Gran bretaña, (XVIII) se implemento el uso de hierro, carbon y el algodón, construyendo así edificaciones mas resistentes, se le dio una mayor resistencia a la maquinaria y *<u>*se creo la maquina de vapor*</u>* (usado pa' los trenes y textiles). Permitiendo la producción en masa, pero <u>creando el proletariado</u> (sector obrero) que como consecuencia genero empleo y los salarios, generando mayor tasa de desempleo, genero nuevos movimientos obreros y hubo una migracion masiva del Campo a la ciudad. Se creo el capitalismo.
 	Movimientos obreros:
 	* Ludismo (1811 - 1816): buscaban la destruccion de la maquinaria para generar mas empleo.
-	* Cartismo (1848): O bien dicho "**Carta del Pueblo**" era la presentacion de cartas formales de los obrerps donde expresaban sus demandas a causa de la mecanicacion del trabajo.
+	* Cartismo (1848): O bien dicho "**Carta del Pueblo**" era la presentacion de cartas formales de los obreraas donde expresaban sus demandas a causa de la mecanicacion del trabajo.
 	* Trade Unions (sindicalismo): Son sindicatos convocados por los trabajadores debido a la mala paga, las duras condiciones de trabajo y sus laaaargas jornadas laborales.
 			De ahi surgieron dos Corrientes Politicas:
 			1. Socialismo Utopico: Impulsada por *Robert Owen y Charles Fourier*, es una corriente que buscaba el cambio en la sociedad por medios tranquilos o pacificos.
