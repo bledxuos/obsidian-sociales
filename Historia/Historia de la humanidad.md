@@ -25,7 +25,7 @@ La Burguesia, era una clase social, que para ese entonces las clases sociales se
 	3. Burguesía y ejercito: Tercer estado (no pobres, vivian bien, pero no los tenian en cuenta en la toma de desiciones).
 	4. Estado llano: Pueblo, campesinos y artesanos tercer estado (pobres)
 
-Los burgueses buscaban ponerle fin a la monarquia absoluta, tener mas libertad civil y construir nuevas formas de gobierno (democraticas y representatives).
+Los burgueses buscaban ponerle f**in a la monarquia absoluta, tener mas libertad civil y construir nuevas formas de gobierno** (democraticas y representativas).
 La clase Burguesa estuvo involucrada en muchas revoluciones como:
 Independecia de las trece colonias 
 Revolucion Francesa e imperio napoleonico
