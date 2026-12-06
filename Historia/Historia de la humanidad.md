@@ -46,7 +46,7 @@ Pero se oponía a:
 	- Se **oponían a toda persona con una verdad absoluta e indiscutible**, en realidad **buscaban fomentar el análisis critico de las ideas del pasado**.
 Resultando en lo siguiente:
 	- Republica: Se seleccionaba a un presidente por medio de sufragio (voto popular) y con una división de poderes.
-	- Monarquía constitucional: Existía el monarca, pero se limito su poder por medio del parlamento
+	- Monarquía constitucional: Existía el monarca, pero se limito su poder por medio del parlamento.
 
 Principales pensadores ilustrados
 Montesquieu : creador de las 3 ramas de poder:
