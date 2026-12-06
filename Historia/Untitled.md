@@ -1,0 +1,46 @@
+Independecia Hispanoamerica (Latam)
+Durante el siglo XIX los paises Latino Americanos estaban bajo el mandato se la corona española, los cuales los dividio en 3:
+Virreinato de la Nueva España (1535):
+Mexico
+Guatemala
+El Salvador
+Honduras
+Nicaragua 
+Costa Rica
+Virreinato de Rio de la Plata (1776):
+Argentina 
+Uruguay 
+Paraguay 
+Bolivia
+Virreinato de Nueva Granada (1717):
+Colombia
+Ecuador
+Panama 
+Imperio de Brasil (dominado por Portugal):
+Brasil
+El virrey es el representantes enviado por españa, siendo asi el monarca de las zonas.
+Las clases sociales se daban segun el mestizaje (cruce de razas) siendo los grupos sociales Castas:
+Meztisos: resultado del cruce de indigenas y españoles.
+Mulatos: resultado del cruce de negros y españoles.
+Españoles: divididos en dos
+3.1. Peninsulares: nacidos en españa, eran puros y tenian los mejores cargos.
+3.2. Criollos: Españoles nacidos en las colonias, siendo asi, considerados impuros y despreciados.
+
+Sistema de Encomiendas
+(SE)
+Si tu le hacias favores a la coronal española, ellos te recompensaban o pagaban con un indigena para que sea tu esclavo, propuesto por Hernan Cortes, esto era exclusivo para los subditos españoles.
+
+Los peninsulares tenian constantes peleas contra los Criollos debido a su despreciacion.
+Explotacion indigena e injusticia social
+Sentimientos nacionalista criollo (desarrollo las ideas independentistas)
+La ilustracion y su historia tambien influyo en las independencias (Junto a sus burguesias)
+Reformas borbonicas: los Criollos estaban inconformes con la expulsion de los jesuitas.
+Invasion Napoleonica a españa (ahi fue cuando se dieron cuenta que españa vale huevo).
+1804 Haiti fue el primer pais de latam en lograr su independencia
+1808 cuando se debilito la corona española, las colonias se tuvieron que autogobernarse y dandose cuenta que no necesitan a la corona española empezaron a tener mas ideas independentistas.
+1810: empezo los movimientos independistas de Mexico y se completaron en 1821 con el plan de iguala por Agustin de Iturbide y los tratados de Cordoba en 1821, formando asi El Gran imperio Mexicano (formado por Mexico, Guatemala, Honduras y El Salvador).
+1816 el virreinato del Rio de la Plata fue el primero en disolverse, creando asi la republica Argentina (formada por Argentina, Uruguay, Paraguay y Bolivia)
+1818 Chile se independizo
+Simon Bolivar impulso la independencia de Colombia, Ecuador, Peru y Venezuela (el libertador de America)
+En 1821 se disolvio el virreinato de la Nueva Granada y se formo la Gran Colombia Junto a Venezuela.
+1822 Brazil se independiza de portugal de forma Pacifica y rapida.
