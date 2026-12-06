@@ -16,7 +16,7 @@ En consecuencia 3 años después (1773) varios **colonos** se disfrazaron de ind
 En 1775 se realizo el *segundo congreso* en filadelfia donde llega papa *George Washington* como **comandante supremo** de las fuerzas armadas y se termino decretando el reclutamiento de soldados en las 13 colonias para **crear el ejercito** y se solicito de manera secreta la **ayuda de España y Francia** (spoiler: si los ayudaron).
 
 Para junio de 1775 en  el *bunker Hill* se dio el **primer ataque donde los ingleses se retiraron** por la falta de municion (EE.UU 1 - 0 Ingleses).
-En 1776 el congreso logro la independencia el *4 de Julio de 1776* volviendolas asi territorio estado unidense, en el documento firmaron:
+En 1776 el congreso logro la independencia de las 13 colonias el *4 de Julio de 1776* volviendolas asi territorio estado unidense, en el documento firmaron:
 George Washington 
 John Adams 
 Benjamin Franklin 
