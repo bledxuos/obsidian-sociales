@@ -54,7 +54,7 @@ Resultando en lo siguiente:
 	Legislativa
 	Judicial
 - Rousseau: propuso la soberania popular y el gobierno democratico.
-Soberania popular = Que el pueblo tenga el poder.
+	Soberania popular = Que el pueblo tenga el poder.
 Voltaire: Propuso disolver el clericalismo (intervencion del clero en asuntos politicos) o separacion iglesia👩‍❤️‍💋‍👨estado
 Defendio la libertad de expression
 Tomas Hobbes: sacrificar libertad por protecion y sumision.
