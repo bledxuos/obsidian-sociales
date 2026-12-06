@@ -1,4 +1,4 @@
-Durante el *siglo XIX*, los países **latinoamericanos estaban bajo el mandato de la Corona** española (y portuguesa en Brasil), la cual los dividió en 3 grandes virreinatos (además del de Perú):
+	Durante el *siglo XIX*, los países **latinoamericanos estaban bajo el mandato de la Corona** española (y portuguesa en Brasil), la cual los dividió en 3 grandes virreinatos (además del de Perú):
 - **Virreinato de la Nueva España (1535)**:
   - México
   - Guatemala
