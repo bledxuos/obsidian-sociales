@@ -19,7 +19,7 @@ En ese mismo año (pasaron muchas cosas ese año) la Asamblea Legislativa pasa a
 	2. Radicales: Conformado por jacobinos, dieron un **golpes de estado y expulsaron a los Girondinos** y toman el poder, creando un *regimen del terror*, por parte del lider *Robespierre*. 
 		Regimen del Terror: Encabezado por *Robespierre*, fue un **regimen autoritario, centralizado y muy extremista**, regimen en el cual, si no estabas de acuerdo a los ideales, te decapitaban (condena a la guillotina), ≈40,000 personas fueron asesinadas durante el regimen.
 
-En 1794 los moderados volvieron a la Convencion Nacional y arrestaron a Robespierre, condenandolo a la guillotina, dandole fin asi y creando la ultima forma de gobierno; "el directorio"
+En 1794 los moderados volvieron a la *Convencion Nacional* y arrestaron a Robespierre, condenandolo a la guillotina, dandole fin asi y creando la ultima forma de gobierno; "el directorio"
 Dividido en dos partes:
 Poder ejecutivo: bajo el Mando de 5 directories.
 Poder legislativo: dividido en dos camaras, Napoleon Bonaparte fue un general que tenia gran confianza por parte d
