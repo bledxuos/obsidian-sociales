@@ -49,7 +49,7 @@ Resultando en lo siguiente:
 	- Monarquía constitucional: Existía el monarca, pero se limito su poder por medio del parlamento.
 
 ### Principales pensadores ilustrados
-- Montesquieu : reador de las 3 ramas de poder:
+- Montesquieu : Creador de las 3 ramas de poder:
 	Ejecutiva
 	Legislativa
 	Judicial
