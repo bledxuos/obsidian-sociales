@@ -11,7 +11,7 @@ La revolución Francesa inicio el *14 de Julio de 1789* **cuando** el tercer est
 El *26 de agosto de 1789* La asamblea Nacional pasa a ser la *Asamblea Constituyente* la cual **publico los derechos del hombre y del ciudadano** (decretando libertad, la propiedad, seguridad y resistencia a la opresión), lo cual **genero la división de poderes, la separacion de iglesia-estado y el fin Al antiguo régimen (monarquía)**.
 Dos años después (*1791*) la Asamblea Constituyente pasa a ser la *Asamblea Legislativa* y crea la *constitución de 1791*, la cual **re-organiza el sistema político y legislativo de Francia, volviéndola así una republica**.
 
-El Rey Luis XVI intento huir del pais junto a su familia para declararle la guerra a los Franceses, sin embargo los metieron a la carcel antes de que estos pudiesen hacer algo.
+El Rey Luis XVI intento huir del país junto a su familia para declararle la guerra a los Franceses, sin embargo los metieron a la cárcel antes de que estos pudiesen hacer algo.
 
 Para 1792 **Austria y Prusia le declaran la guerra a Francia** (por lo del Rey Luis y la revolución) pero los Franceses defendieron su territorio y derrotaron a los prusianos.
 En ese mismo año (pasaron muchas cosas ese año) la Asamblea Legislativa pasa a ser una *Convención Nacional*, creando asi dos grupos:
