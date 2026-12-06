@@ -6,7 +6,8 @@ Ambos países buscaban la supremacía colonial en el mundo, conflicto que *empez
 ## Causas: 
 Por la comunicación que había y la colaboración de las 13 colonias se empezó a desarrollar una identidad común que Motivo a que esas colonias se independicen de Gran Bretaña (1760).
 Las ideas de la ilustración y liberalismo influyeron en la emancipación y independencia de las colonias.
-Las exageradas leyes del reino británico donde afectaban en gran medida a los colonos por parte del Rey británico Jorge III; Ley del té y del timbre: aumento de precios en producto básicos como azúcar, te, papel, tabaco, etc.
+Las exageradas leyes del reino británico donde afectaban en gran medida a los colonos por parte del Rey británico Jorge III:
+Ley del té y del timbre: aumento de precios en producto básicos como azúcar, te, papel, tabaco, etc.
 Ley de acuartelamiento: se ponian cuarteles militares britanicos en cada Colonia, el problema es que los colonos debian sustentar todas las necesidades de los militares.
 Masacre de boston (1770): Un grupo de colonos expresaron si descontento contra esas nuevas leyes, en respuesta, los militares abrieron fuego contra los manifestantes, matando a 5 de ellos y hiriendo a otros 11 manifestantes.
 En consecuencia 3 años despues (1773) varios colonos se disfrazaron de indios y secuestraron 3 buques britanicos, tirando asi todo el cargamento de te (Boston tea party), donde inglaterra cerro el puerto.
