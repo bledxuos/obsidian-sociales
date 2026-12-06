@@ -34,7 +34,7 @@ Si tu le hacias favores a la coronal española, ellos te recompensaban o **pagab
 
 ---
 
-Los peninsulares tenian constantes peleas contra los Criollos debido a su despreciacion.
+Los peninsulares tenian constantes peleas contra los Criollos debido a su despreciacion
 Explotacion indigena e injusticia social
 Sentimientos nacionalista criollo (desarrollo las ideas independentistas)
 La ilustracion y su historia tambien influyo en las independencias (Junto a sus burguesias)
