@@ -17,7 +17,7 @@ Para 1792 **Austria y Prusia le declaran la guerra a Francia** (por lo del Rey L
 En ese mismo año (pasaron muchas cosas ese año) la Asamblea Legislativa pasa a ser una *Convención Nacional*, creando así dos grupos:
 	1. Moderados: Conformado por Girondinos, fueron los **primeros en tomar el poder de la convención** y lo primero que hicieron fue **condenar al Rey Luis XVI y su esposa** (Maria Antonieta) **a la guillotina por alta traición a la patria**.
 	2. Radicales: Conformado por jacobinos, dieron un **golpes de estado y expulsaron a los Girondinos** y toman el poder, creando un *régimen del terror*, por parte del líder *Robespierre*. 
-		Régimen del Terror: Encabezado por *Robespierre*, fue un **regimen autoritario, centralizado y muy extremista**, régimen en el cual, si no estabas de acuerdo a los ideales, te decapitaban (condena a la guillotina), ≈40,000 personas fueron asesinadas durante el régimen.
+		Régimen del Terror: Encabezado por *Robespierre*, fue un **régimen autoritario, centralizado y muy extremista**, régimen en el cual, si no estabas de acuerdo a los ideales, te decapitaban (condena a la guillotina), ≈40,000 personas fueron asesinadas durante el régimen.
 
 En 1794 los moderados volvieron a la *Convención Nacional* y arrestaron a Robespierre, condenándolo a la guillotina, dándole fin así a su régimen del terror y creando la ultima forma de gobierno: "*El directorio*".
 Dividido en dos partes:
