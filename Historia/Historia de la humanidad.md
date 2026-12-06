@@ -41,12 +41,12 @@ El siglo de las luces se llamo asi debido a que la **Burguesia dio la siguiente 
 Basada en:
 	- Racionalismo: La base del pensamiento es la razón.
 	- Liberalismo: Busca la libertad y los derechos.
-Pero se oponia a:
+Pero se oponía a:
 	- Absolutismo o Derecho Divino del rey: Querían acabar con los privilegios de la nobleza y acabar con la monarquía absoluta.
 	- Se **oponían a toda persona con una verdad absoluta e indiscutible**, en realidad **buscaban fomentar el análisis critico de las ideas del pasado**.
 Resultando en lo siguiente:
 	- Republica: Se seleccionaba a un presidente por medio de sufragio (voto popular) y con una división de poderes.
-	- Monarquía constitucional: Exisia el monarca, pero se limito su poder por medio del parlamento
+	- Monarquía constitucional: Existía el monarca, pero se limito su poder por medio del parlamento
 
 Principales pensadores ilustrados
 Montesquieu : creador de las 3 ramas de poder:
