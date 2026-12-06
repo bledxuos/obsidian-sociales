@@ -15,7 +15,7 @@ Alemania se une a Austria para ayudarle, pero **Italia y Inglaterra son neutros*
 
 Entre *1915 a 1916* sucedió la *guerra de las trincheras*: Los soldados se cubrian en tuneles superficiales, atrincherandose entre ellos.
 
-Italia firma el tratado de londres traicionando a la triple alianza y uniendose a la triple entente 
+Despues Italia firma el tratado de londres traicionando a la triple alianza y uniendose a la triple entente 
 En agosto de 1915 Bulgaria se une a la triple alianza
 La batalla de Verdun: la batalla mas sangrienta o infierno de Verdun, fue un enfrentamiento entre alemanes y Franceses, en donde murieron aproximadamente 700,000 personas, el avanze Aleman falla y los Franceses defienden con exito
 Octubre 1917 Russia tiene su revolucion de Bolcheviques encabezada por Vladimir Lenin, tomando el control, debido a esto Russia firma el tratado de Brest-litovsk donde cede territorios a alemania y sale de la guerra. Fue el primero en caer
