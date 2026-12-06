@@ -51,8 +51,8 @@ Resultando en lo siguiente:
 ### Principales pensadores ilustrados
 - Montesquieu : creador de las 3 ramas de poder:
 	Ejecutiva
-Legislativa
-Judicial
+	Legislativa
+	Judicial
 Rousseau: propuso la soberania popular y el gobierno democratico 
 Soberania popular = Que el pueblo tenga el poder.
 Voltaire: Propuso disolver el clericalismo (intervencion del clero en asuntos politicos) o separacion iglesia👩‍❤️‍💋‍👨estado
