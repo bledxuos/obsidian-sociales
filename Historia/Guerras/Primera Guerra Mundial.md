@@ -13,7 +13,7 @@ Para *1914 el archiduque Francisco Fernando* heredero del trono Astro Húngaro e
 
 Alemania se une a Austria para ayudarle, pero **Italia y Inglaterra son neutros**. Luego Inglaterra se une a la guerra después de que Alemania ejecutan el *plan Schlieffen* donde invaden a Bélgica para llegar a francia y dar la primera guerra, impidiendo así que los alemanes conquisten Bélgica (*batalla de Ypres*). 
 
-Entre *1915 a 1916* sucedio la guerra de las trincheras: los soldados se cubrian en tuneles superficiales, atrincherandose entre ellos.
+Entre *1915 a 1916* sucedió la guerra de las trincheras: los soldados se cubrian en tuneles superficiales, atrincherandose entre ellos.
 Italia firma el tratado de londres traicionando a la triple alianza y uniendose a la triple entente 
 En agosto de 1915 Bulgaria se une a la triple alianza
 La batalla de Verdun: la batalla mas sangrienta o infierno de Verdun, fue un enfrentamiento entre alemanes y Franceses, en donde murieron aproximadamente 700,000 personas, el avanze Aleman falla y los Franceses defienden con exito
