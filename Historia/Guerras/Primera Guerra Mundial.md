@@ -21,7 +21,7 @@ En agosto de 1915 Bulgaria se une a la triple alianza y sucede la *batalla de Ve
 
 Para octubre 1917 Russia tiene su *[[revolución de Bolcheviques (RE)]]* encabezada por V*ladimir Lenin*, tomando el control, debido a esto *Russia firma el tratado de Brest-litovsk* donde c**ede territorios a Alemania y sale de la guerra**, fue el primero en caer.
 
-En Abril de 1917 **Estados Unidos se une a la guerra ya que los alemanes le hunden su buque Lusitania**  y porque interceptaron un telegrama Aleman com destino a mexico donde alemania ofrece territorios acambio de que mexico traicione a Estados Unidos (los mexicanos los rechazaron)
+En Abril de 1917 **Estados Unidos se une a la guerra ya que los alemanes le hunden su buque Lusitania** y porque interceptaron un telegrama Aleman com destino a mexico donde alemania ofrece territorios acambio de que mexico traicione a Estados Unidos (los mexicanos los rechazaron)
 El imperio astro hungari se rinde, Bulgaria acepta su derrota y el emperador Aleman Guillermo II renuncia y alemania acepta la derrota.
 
 Consecuencias
