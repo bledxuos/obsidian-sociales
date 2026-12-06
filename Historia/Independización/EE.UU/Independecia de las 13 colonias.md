@@ -1,4 +1,4 @@
-O también conocida como la guerra de independencia de Estados Unidos, consistió en la liberación de 13 territorios dominados por el reino unido en Estados Unidos durante los siglos XVII y XVIII. 
+O también conocida como la guerra de independencia de Estados Unidos, consistió en la ==liberación de 13 territorios dominados por el Reino Unido== en Estados Unidos durante los siglos XVII y XVIII. 
 
 Guerra de los 7 años francia vs inglaterra (1756 a 1763):
 Ambos paises buscaban la sipremacia colonial en el mundo, conflicto que empezo cuando los britanicos atacaron territorios franceses en America del Norte.
