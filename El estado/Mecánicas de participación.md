@@ -1,4 +1,3 @@
-
 # Inicio
 Los mecanismos de participación ciudadana permiten que el pueblo pueda intervenir en las decisiones políticas que se toman para el país, controlar a sus representantes, contribuir en el progreso del país. expresar su opinión e incluso hasta para revocar a los miembros del estado.
 ## Mecanismos de participación (M.P)
