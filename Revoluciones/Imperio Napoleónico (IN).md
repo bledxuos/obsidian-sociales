@@ -7,7 +7,7 @@ En *1804* **Napoleón fue proclamado emperador**, creando así el imperio Napole
 - 1805: Invadió rusia, Austria y Prusia
 - 1806: Invadió el reino Nápoles
 - 1807: Invade el Gran Ducado de Varsovia (ahora Polonia).
-- 1808: Invadió la península Ibérica (España e Portugal) con el permiso de España, pero termina conquistando ambos (XD). A lo cual expulso al Rey Fernando VII y puso a Jose Bonaparte como Rey, generando asi debilidad en las colonias españolas (latam y parte de Estados unidos) ayudando a sus independecias.
+- 1808: Invadió la península Ibérica (España e Portugal) con el permiso de España, pero termina conquistando ambos (XD). A lo cual expulso al *Rey Fernando VII* y puso a Jose Bonaparte como Rey, generando asi debilidad en las colonias españolas (latam y parte de Estados unidos) ayudando a sus independecias.
 1812: ataca a rusia y falla (¡ARRIBA LA MADRE PATRIA!)
 1813: despues de la humillante derrota de Napoleon en territorio ruso, su ejercito que antes era de 650,000 soldados se redujo a 27,000 soldados, lo que dejo debilitado a Napoleon, lo que dio como consecuencia que Jose Bonaparte y su ejercito sea derrotado y expulsados de españa, perdiendo asi el control de portugal.
 1814: francia es derrotada en su propio territorio por Gran Bretaña y Rusia, siendo derrocado del trono y exiliado a la isla de Elba.
