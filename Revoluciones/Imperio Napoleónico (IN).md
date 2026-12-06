@@ -2,7 +2,7 @@ El consulado se creo después de que Napoleón y sus soldados dieran un golpe de
 El consulado fue divido en 3 personas, una de estas fue Napoleón y el creo el *Codigo Civil Napoleonico*, el cual consiste en unas leyes civiles e comerciales.
 En *1804* **Napoleón fue proclamado emperador**, creando así el imperio Napoleónico, gobierno en el cual c**onquisto gran parte de Europa occidental hasta su derrotara en la batalla que sucedió en "Waterloo".**
 
-##Conquistas:
+## Conquistas:
 1800: conquisto Italia
 1805: invadio rusia, Austria y Prusia
 1806: Invadio el reino Napoles
