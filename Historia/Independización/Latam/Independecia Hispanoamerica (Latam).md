@@ -1,7 +1,7 @@
 Durante el *siglo XIX* los paises **Latino Americanos estaban bajo el mandato de la corona** española, los cuales los dividio en 3:
 	- Virreinato de la Nueva España (1535):
-	Mexico
-	Guatemala
+		Mexico
+		Guatemala
 El Salvador
 Honduras
 Nicaragua 
