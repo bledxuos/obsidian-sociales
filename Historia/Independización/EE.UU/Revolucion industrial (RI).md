@@ -16,5 +16,5 @@ El mundo ha tenido 3 revoluciones industriales:
 	* Robotica.
 	* Automatización.
 	* Biotecnología (energías renovables).
-	* Informática (internet o tecnologia digital computadoras por ejemplo).
+	* Informática (internet o tecnología digital computadoras por ejemplo).
 	* Teniendo como fuentes principales de energia a la energia atomica y renovable.
