@@ -35,7 +35,7 @@ El imperio Astro Hungaro se rinde, Bulgaria acepta su derrota y el emperador Ale
 	1. Alemania es responsabilizada por la guerra.
 	2. Alemania tuvo que pagar los costos de la guerra.
 	3. Alemania regresó los territorios de Alsacia y Lorena a Francia.
-	4. Se limito la cantidad de soldados del ejercito al
+	4. Se limito la cantidad de soldados del ejercito alem
 - Y se fundo la sociedad de Naciones que despues sera la ONU organization de las Naciones unidas
 Se crea Naciones como Yugoslavia y checoslovaquia y de independiza polonia, Estonia y letonia.
 
