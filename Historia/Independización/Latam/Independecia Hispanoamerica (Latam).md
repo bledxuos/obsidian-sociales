@@ -36,7 +36,7 @@ Sin embargo los peninsulares tenían constantes peleas contra los Criollos debid
 
 ## Independencias
 
- Con la invasión Napoleónica a España (ahí fue cuando se dieron cuenta que España vale verga), gracias a esto, en **1804 Haití fue el primer país de Latam en lograr su independencia**. Gracias a eso, n 1808 cuando se debilito la corona española, las colonias se tuvieron que autogobernarse y dandose cuenta que no necesitan a la corona española empezaron a tener mas ideas independentistas.
+ Con la invasión Napoleónica a España (ahí fue cuando se dieron cuenta que España vale verga), gracias a esto, en **1804 Haití fue el primer país de Latam en lograr su independencia**. Gracias a eso, en 1808 cuando se debilito la corona española, las colonias se tuvieron que autogobernarse y dandose cuenta que no necesitan a la corona española empezaron a tener mas ideas independentistas.
 
 Para 1810 empezó los movimientos independistas de Mexico y se completaron en 1821 con el *plan de iguala por Agustín de Iturbide y los tratados de Córdova en 1821*, formando así *El Gran imperio Mexicano* (formado por *Mexico, Guatemala, Honduras y El Salvador*).
 
