@@ -4,7 +4,7 @@ Guerra de los 7 años Francia vs Inglaterra (1756 a 1763):
 Ambos países buscaban la supremacía colonial en el mundo, conflicto que *empezó cuando los británicos atacaron territorios franceses en Américas del Norte*.
 
 ## Causas: 
-Por la comunicación que había y la colaboración de las 13 colonias se empezó a desarrollar una identidad comun que Motivo a que esas colonias se independizen de Gran Bretaña (1760).
+Por la comunicación que había y la colaboración de las 13 colonias se empezó a desarrollar una identidad común que Motivo a que esas colonias se independicen de Gran Bretaña (1760).
 Las ideas de la ilustracion y liberarismo influyero en la enmacipacion y independecia de las colonias.
 Las exageradas leyes del reino britanico donde afectaban en gran medida a los colonos por parte del Rey britanico Jorge III;
 Ley del té y del timbre: aumento de precios en products basicos como azucar, te, papel, tabaco, etc.
