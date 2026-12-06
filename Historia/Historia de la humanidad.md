@@ -36,14 +36,14 @@ Surgido en Europa (francia [Siglo XVIII - siglo de las luces]).
 "Ilustración" fue el termino elegido para **referirse a la época de cambios de pensamiento, ruptura del pasado y reemplazo de oscuridad e ignorancia (pasado) a la luz de la verdad en base a la razón**.
 
 El siglo de las luces se llamo asi debido a que la **Burguesia dio la siguiente categorizacion**:
-	Luz: pensamiento racional.
-	Oscuridad: pensamiento religioso.
+	- Luz: pensamiento racional.
+	- Oscuridad: pensamiento religioso.
 Basada en:
-	Racionalismo: La base del pensamiento es la razon.
-	Liberalismo: Busca la libertad y los derechos.
+	- Racionalismo: La base del pensamiento es la razón.
+	- Liberalismo: Busca la libertad y los derechos.
 Pero se oponia a:
-	Absolutismo o Derecho Divino del rey: Querian acabar con los privilegios de la nobleza y acabar con la monarquia absoluta.
-	Se oponian a toda persona con una verdad absoluta e indiscutible, en realidad buscaban fomentar el analisis critico de las ideas del pasado.
+	- Absolutismo o Derecho Divino del rey: Querían acabar con los privilegios de la nobleza y acabar con la monarquía absoluta.
+	- Se oponian a toda persona con una verdad absoluta e indiscutible, en realidad buscaban fomentar el analisis critico de las ideas del pasado.
 
 Resultando en lo siguiente:
 Republica: se seleccionaba a un presidente por medio de sufragio (voto popular) y con una division de poderes.
