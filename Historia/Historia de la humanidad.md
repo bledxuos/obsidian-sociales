@@ -67,7 +67,7 @@ Buscaban recopilar y sistematizar todo el conocimiento humano de la época en ba
 
 Sus principales representantes son:
 	- Denis Diderot
-	Jean D'alembert
+	- Jean D'alembert
 
 El Despotismo Ilustrado
 (EDI)
