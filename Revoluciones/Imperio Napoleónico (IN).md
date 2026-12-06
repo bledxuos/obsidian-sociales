@@ -10,7 +10,7 @@ En *1804* **Napoleón fue proclamado emperador**, creando así el imperio Napole
 - 1808: Invadió la península Ibérica (España e Portugal) con el permiso de España, pero termina conquistando ambos (XD). A lo cual expulso al *Rey Fernando VII* y puso a *Jose Bonaparte* como Rey, generando asi debilidad en las colonias españolas (Latam y parte de Estados unidos) ayudando con sus independecias.
 - 1812: Ataca a rusia y falla (¡ARRIBA LA MADRE PATRIA!)
 - 1813: Despues de la humillante derrota de Napoleon en territorio ruso, su ejercito que antes era **de 650,000 soldados se redujo a 27,000 soldados**, lo que dejo debilitado a Napoleon, lo que dio como consecuencia que <u>Jose Bonaparte y su ejercito sea derrotado</u> y sean expulsados de España, perdiendo así el control de Portugal.
-- 1814: francia es derrotada en su propio territorio por Gran Bretaña y Rusia, siendo derrocado del trono y exiliado a la isla de Elba.
+- 1814: Francia es derrotada en su propio territorio por Gran Bretaña y Rusia, siendo derrocado del trono y exiliado a la isla de Elba.
 Despues de esto empieza la restauracion de la monarquia en 1814 por El Rey Luis XVIII, pero su monarquia fue constitucional, El Rey ejercia el poder ejecutivo y tenia dos camaras de representantes con poderes limitados
 Camara de los pares
 Camara de los diputados
