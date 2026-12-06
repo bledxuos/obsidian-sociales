@@ -30,7 +30,7 @@ El **virrey es el representantes enviado por españa**, siendo asi el monarca de
 		2. Criollos: Españoles nacidos en las colonias, siendo asi, considerados impuros y despreciados.
 
 ## Sistema de Encomiendas (SE)
-Si tu le hacías favores a la coronal española, ellos te recompensaban o **pagaban con un indígena para que sea tu esclavo**, propuesto por *Hernán Cortes*, esto era exclusivo para los subditos españoles.
+Si tu le hacías favores a la coronal española, ellos te recompensaban o **pagaban con un indígena para que sea tu esclavo**, propuesto por *Hernán Cortes*, esto era exclusivo para los súbditos españoles.
 
 Sin embargo los peninsulares tenían constantes peleas contra los Criollos debido a su depreciación, había una gran explotación indígena e injusticia social, se generaron *sentimientos nacionalistas criollos* (desarrollo las ideas independentistas) y la ilustración con su historia influyo en las independencias (junto a sus burguesías). Esto termino formando las reformas borbónicas; los Criollos estaban inconformes con la expulsión de los jesuitas.
 
