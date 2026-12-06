@@ -34,7 +34,7 @@ Si tu le hacias favores a la coronal española, ellos te recompensaban o **pagab
 
 Sin embargo los peninsulares tenían constantes peleas contra los Criollos debido a su depreciación, había una gran explotacion indígena e injusticia social, se generaron *sentimientos nacionalistas criollos* (desarrollo las ideas independentistas).
 
-La ilustracion y su historia tambien influyo en las independencias (Junto a sus burguesias)
+La ilustracion y su historia tambien influyo en las independencias (junto a sus burguesias)
 Reformas borbonicas: los Criollos estaban inconformes con la expulsion de los jesuitas.
 Invasion Napoleonica a españa (ahi fue cuando se dieron cuenta que españa vale huevo).
 1804 Haiti fue el primer pais de latam en lograr su independencia
