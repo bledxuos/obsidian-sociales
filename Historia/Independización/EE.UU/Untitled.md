@@ -1,0 +1,20 @@
+
+Con la introducion de nuevas tecnologias, suceden transformaciones economicas y sociales, desde antes del siglo XVIII, la clase Burguesa ya estaba comenzando a tener mas poder politico, los cuales fueron importantes para la revolucion industrial ya que "Fue fundamental la inversion de capitales burgueses para la creacion de fabricas." Creando asi la Burguesia industrial.
+El mundo ha tenido 3 revoluciones industriales:
+1. (1760) : Sucedio en Gran bretaña, (XVIII) se implemento el uso de hierro, carbon y el algodon construyendo asi edificaciones mas resistentes y maquinaria mas duradera y se creo la maquina de vapor (usado pa los trenes y textiles). Permitiendo la produccion en masa, pero creando el proletariado (sector obrero) y generando el empleo y los salarios, generando mayor tasa de desempleo, genero nuevos movimientos obreros y hubo una migracion masiva del Campo a la ciudad. Se creo el capitalismo.
+Movimientos obreros:
+Ludismo (1811 - 1816): buscaban la destruccion de la maquinaria para generar mas empleo.
+Cartismo (1848): O bien dicho "Carta del Pueblo" era la presentacion de cartas formales de los obrerps donde expresaban sus demandas a causa de la mecanicacion del trabajo.
+Trade Unions (sindicalismo): Son sindicatos convocados por los trabajadores debido a la mala paga, las duras condiciones de trabajo y sus laaaargas jornadas laborales.
+De ahi surgieron dos Corrientes Politicas:
+Socialismo Utopico: Impulsada por Robert Owen y Charles Fourier, es una corriente que buscaba el cambio en la sociedad por medios tranquilos o pacificos.
+Socialismo Cientifico: Impulsado por Karl Marx y Friedrich Engels, buscaba que la clase mayoritaria llegase Al poder, esta revolucion debia ser Impulsada por el proletariado (trabajadores), debiendo asi derrotar a la burguesia, para asi tomar el poder y transformar la propiedsd privada y colectiva, para repartir los bienestar de forma equitativa. Proletariado vs Burguesia
+
+2. Gran bretaña y Estados Unidos (siglo XIX - 1850): se comenzo a usar el pretoleo y la electricidad, creando asi aviones, automoviles, radio, TV, telefono, bombilla electrica y el motor combustion interna.
+ 
+3. Estados Unidos y Japon (Siglo XX - 1970): revolucion Cientifico-Tecnologica o digital, en esta se transformaron las tecnologias de la informacion y comunicaciones, creando asi:
+Robotica
+Automatizacion
+Biotecnologia (energias renovables)
+Informatica (internet o tecnologia digital computadoras por ejemplo)
+Teniendo como fuentes principales de energia a la energia atomica y renovable.
