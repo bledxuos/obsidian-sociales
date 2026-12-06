@@ -29,7 +29,7 @@ El **virrey es el representantes enviado por españa**, siendo asi el monarca de
 		1.  Peninsulares: nacidos en España, eran puros y tenían los mejores cargos.
 		2. Criollos: Españoles nacidos en las colonias, siendo asi, considerados impuros y despreciados.
 
- ## Saistema de Encomiendas
+## Sistema de Encomiendas
 (SE)
 Si tu le hacias favores a la coronal española, ellos te recompensaban o pagaban con un indigena para que sea tu esclavo, propuesto por Hernan Cortes, esto era exclusivo para los subditos españoles.
 
