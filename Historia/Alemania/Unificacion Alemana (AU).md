@@ -6,7 +6,7 @@ En 1834 se creo la *Unión Aduanera Alemana (Zollverein)*, la cual buscaba **eli
 
 10 años despues (1848) se tuvo la *Asamblea de Frakurt* donde la CG c**asi se unifico y se volvio un reino**, dandole el *trono al rey de Prusia*, pero el no acepto.
 
-En 1864 hubo una conflicto entre Prusia y Dinamarca, se **pelearon por el dominio de dos territorios creando asi la guerra de los Ducados** (gano Prusia).
+En 1864 hubo una conflicto entre Prusia y Dinamarca, se **pelearon por el dominio de dos territorios creando asi la *guerra de los Ducados*** (gano Prusia).
 Austria le declaro la guerra a Prusia despues de que Prusia logre ganar la guerra de los Ducados y hayan anexado a los dos territorios, iniciando asi la guerra Austro-Prusiana de 1866.
 Despues de la guerra que gano Prusia a Austria, Prusia se volvio el estado hegemonico de la CG, a lo cual permitio que se expandiesen.
 El Rey Frances Napoleon III se sintio amenazado por estas expansiones, por lo que les declara la guerra.
