@@ -64,8 +64,9 @@ Resultando en lo siguiente:
 
 Resultado de los ideales de la ilustración, desarrollado en Francia, fue un Movimiento importante no solo en Europa, si no que también en America.
 Buscaban recopilar y sistematizar todo el conocimiento humano de la época en base a la razón.
+
 Sus principales representantes son:
-Denis Diderot
+	Denis Diderot
 Jean D'alembert
 
 El Despotismo Ilustrado
