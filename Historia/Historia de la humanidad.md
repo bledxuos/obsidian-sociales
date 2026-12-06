@@ -1,7 +1,8 @@
 # Prehistoria
 Inicia con el origen de la humanidad y termina con la creacion de la escritura.
 
-# Edad antigua: Inicia con el invento de la escritura y termina con la caida del imperio romano de occidente.
+# Edad antigua
+Inicia con el invento de la escritura y termina con la caida del imperio romano de occidente.
 Edad media: Inicia con la caida del imperio romano de occidente y termina con la caida del imperio romano de oriente (caida de constantinopla o caida de bizancio).
 Edad moderna: Inicia con la caida de del imperio romano del oriente y termina con la revolucion Francesa.
 Edad contemporanea: Inicia con la revolucion Francesa y aun no ha terminando.
