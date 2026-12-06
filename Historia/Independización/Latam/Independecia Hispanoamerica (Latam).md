@@ -37,7 +37,7 @@ Sin embargo los peninsulares tenían constantes peleas contra los Criollos debid
  ICon la invasion Napoleónica a españa (ahi fue cuando se dieron cuenta que españa vale huevo), gracias a esto, en **1804 Haiti fue el primer pais de latam en lograr su independencia** en
 1808 cuando se debilito la corona española, las colonias se tuvieron que autogobernarse y dandose cuenta que no necesitan a la corona española empezaron a tener mas ideas independentistas.
 
-Para 1810 empezó los movimientos independistas de Mexico y se completaron en 1821 con el *plan de iguala por Agustin de Iturbide y los tratados de Cordoba en 1821*, formando asi *El Gran imperio Mexicano* (formado por *Mexico, Guatemala, Honduras y El Salvador*).
+Para 1810 empezó los movimientos independistas de Mexico y se completaron en 1821 con el *plan de iguala por Agustín de Iturbide y los tratados de Córdova en 1821*, formando asi *El Gran imperio Mexicano* (formado por *Mexico, Guatemala, Honduras y El Salvador*).
 
 En 1816 el *Virreinato del Rio de la Plata* fue el primero en disolverse, creando asi la *Republica Argentina* (formada por *Argentina, Uruguay, Paraguay y Bolivia*).
 
