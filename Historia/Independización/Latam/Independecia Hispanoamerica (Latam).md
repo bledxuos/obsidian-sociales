@@ -2,10 +2,10 @@ Durante el *siglo XIX* los paises **Latino Americanos estaban bajo el mandato de
 	- Virreinato de la Nueva España (1535):
 		Mexico
 		Guatemala
-El Salvador
-Honduras
-Nicaragua 
-Costa Rica
+		El Salvador
+		Honduras
+		Nicaragua 
+		Costa Rica
 Virreinato de Rio de la Plata (1776):
 Argentina 
 Uruguay 
