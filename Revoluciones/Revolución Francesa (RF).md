@@ -22,7 +22,8 @@ En ese mismo año (pasaron muchas cosas ese año) la Asamblea Legislativa pasa a
 En 1794 los moderados volvieron a la *Convención Nacional* y arrestaron a Robespierre, condenándolo a la guillotina, dándole fin así a su régimen del terror y creando la ultima forma de gobierno: "*El directorio*".
 Dividido en dos partes:
 	- Poder ejecutivo: Bajo el mando de 5 directores.
-	- Poder legislativo: Se dividido en dos cámaras, y aquí es donde aparece Napoleón Bonaparte, el cual fue un general que tenia una gran confianza por parte del nuevo gobierno, 
+	- Poder legislativo: Se dividido en dos cámaras, y aquí es donde aparece Napoleón Bonaparte, el cual fue un general que tenia una gran confianza por parte del nuevo gobierno.
+El directorio cae cuando Napoleon le da
 
 
 Gracias a la revolución Francesa, Francia se volvió una republica moderna y democrática, dándole fin así a las antiguas practicas absolutistas, la monarquía y fortalecieron su economía.
