@@ -23,7 +23,7 @@ Para octubre 1917 Russia tiene su *[[revolución de Bolcheviques (RE)]]* encabez
 
 En Abril de 1917 **Estados Unidos se une a la guerra ya que los [^1]alemanes le hunden su buque Lusitania** y porque **interceptaron un telegrama Aleman con destino a mexico donde Alemania ofrece territorios acambio de que mexico traicione a Estados Unidos** (los mexicanos los rechazaron).
 
-El imperio astro hungaro se rinde, Bulgaria acepta su derrota y el emperador Aleman Guillermo II renuncia y alemania acepta la derrota.
+El imperio Astro Hungaro se rinde, Bulgaria acepta su derrota y el emperador Aleman Guillermo II renuncia y alemania acepta la derrota.
 
 Consecuencias
 ≈ 9 millones de soldados y ≈ 7 millones de civiles mueren
