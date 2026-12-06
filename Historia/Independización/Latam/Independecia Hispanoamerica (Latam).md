@@ -21,9 +21,10 @@ Durante el *siglo XIX* los paises **Latino Americanos estaban bajo el mandato de
 ## Organización
 
 El **virrey es el representantes enviado por españa**, siendo asi el monarca de las zonas.
-	Las clases sociales se daban segun el mestizaje (cruce de razas) siendo los grupos sociales Castas:
-	Meztisos: resultado del cruce de indigenas y españoles.
-	Mulatos: resultado del cruce de negros y españoles.
+	Las clases sociales se daban segun el mestizaje (cruce de razas) siendo los grupos sociales:
+	1. Castas:
+		Meztisos: resultado del cruce de indigenas y españoles.
+		Mulatos: resultado del cruce de negros y españoles.
 	Españoles: divididos en dos
 		1.  Peninsulares: nacidos en españa, eran puros y tenian los mejores cargos.
 		2. Criollos: Españoles nacidos en las colonias, siendo asi, considerados impuros y despreciados.
