@@ -1,4 +1,4 @@
-Independecia Hispanoamerica (Latam)
+
 Durante el siglo XIX los paises Latino Americanos estaban bajo el mandato se la corona española, los cuales los dividio en 3:
 Virreinato de la Nueva España (1535):
 Mexico
