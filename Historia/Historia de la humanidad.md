@@ -36,8 +36,8 @@ Surgido en Europa (francia [Siglo XVIII - siglo de las luces]).
 "Ilustración" fue el termino elegido para **referirse a la época de cambios de pensamiento, ruptura del pasado y reemplazo de oscuridad e ignorancia (pasado) a la luz de la verdad en base a la razón**.
 
 El siglo de las luces se llamo asi debido a que la **Burguesia dio la siguiente categorizacion**:
-	Luz: pensamiento racional
-	Oscuridad: pensamiento religioso
+	Luz: pensamiento racional.
+	Oscuridad: pensamiento religioso.
 Basada en:
 	Racionalismo: La base del pensamiento es la razon.
 	Liberalismo: Busca la libertad y los derechos.
