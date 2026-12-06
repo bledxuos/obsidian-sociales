@@ -12,9 +12,9 @@ Durante el *siglo XIX* los paises **Latino Americanos estaban bajo el mandato de
 		Paraguay 
 		Bolivia
 	_ Virreinato de Nueva Granada (1717):
-Colombia
-Ecuador
-Panama 
+		Colombia
+		Ecuador
+		Panama 
 Imperio de Brasil (dominado por Portugal):
 Brasil
 El virrey es el representantes enviado por españa, siendo asi el monarca de las zonas.
