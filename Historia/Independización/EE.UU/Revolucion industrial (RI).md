@@ -13,8 +13,8 @@ El mundo ha tenido 3 revoluciones industriales:
 2. *Gran bretaña y Estados Unidos* (*siglo XIX - 1850*): se comenzó a *usar el pretoleo y la electricidad*, creando asi aviones, automoviles, radio, TV, telefono, bombilla electrica y el motor combustion interna.
  
 3. *Estados Unidos y Japón* (*Siglo XX - 1970*): <u>revolucion Cientifico-Tecnologica o digital</u>, en esta se transformaron las tecnologias de la informacion y comunicaciones, creando asi:
-	Robotica
-Automatizacion
+	* Robotica
+	* Automatizacion
 Biotecnologia (energias renovables)
 Informatica (internet o tecnologia digital computadoras por ejemplo)
 Teniendo como fuentes principales de energia a la energia atomica y renovable.
