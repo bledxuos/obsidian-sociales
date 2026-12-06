@@ -5,7 +5,7 @@ En *1804* **Napoleón fue proclamado emperador**, creando así el imperio Napole
 ## Conquistas:
 1800: conquisto Italia
 1805: invadió rusia, Austria y Prusia
-1806: Invadió el reino Napoles
+1806: Invadió el reino Nápoles
 1807: Invade el Gran Ducado de varsovia (ahora polonia).
 1808: invadio la peninsula Iberica (españa e Portugal) con el permiso de españa, pero termina conquistando ambos (XD) Expulsando Al Rey Fernando VII y puso a Jose Bonaparte como Rey, generando asi debilidad en las colonias españolas (latam y parte de Estados unidos) ayudando a sus independecias.
 1812: ataca a rusia y falla (¡ARRIBA LA MADRE PATRIA!)
