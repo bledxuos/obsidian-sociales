@@ -7,11 +7,11 @@ Ambos bandos se estaban preparando pa' la guerra y Europa estaba viviendo un imp
 Debido a la repartición no igualitaria de los territorios, ambos bandos estaban con tensiones de guerra.
 
 - Disputa Franco Alemana: Francia no estaba contenta con el tratado de Frakfurt de los alemanes.
-Hubo una competencia Cientifico tecnologica y una disputa por la *península de los Balcanes*; la cual era un territorio bastante estrategico, que tambien fue el escenario principal de la Gran Guerra.
+Hubo una competencia Cientifico tecnologica y una disputa por la *península de los Balcanes*; la cual era un territorio bastante estratégico, que también fue el escenario principal de la Gran Guerra.
 
 Para *1914 el archiduque Francisco Fernando* heredero del trono Astro Húngaro en la ciudad de saravajevo y lo matan junto a su esposa, este homicidio se conoce como: "Incidente de Sarajevo" que dio pie a la primera guerra ya que el asesino era de Serbia, como Serbia tenia un acuerdo de ayuda con rusia y Rusia con España, formando una alianza.
 
-Alemania se une a Austria para ayudarle, pero **Italia y inglaterra son neutros**. Luego Inglaterra se une a la guerra después de que Alemania ejecutan el *plan Schlieffen* donde invaden a Bélgica para llegar a francia y dar la primera guerra, impidiendo así que los alemanes conquisten Bélgica (*batalla de Ypres*). 
+Alemania se une a Austria para ayudarle, pero **Italia y Inglaterra son neutros**. Luego Inglaterra se une a la guerra después de que Alemania ejecutan el *plan Schlieffen* donde invaden a Bélgica para llegar a francia y dar la primera guerra, impidiendo así que los alemanes conquisten Bélgica (*batalla de Ypres*). 
 1915 a 1916 la guerra de las trincheras: los soldados se cubrian en tuneles superficiales, atrincherandose entre ellos.
 Italia firma el tratado de londres traicionando a la triple alianza y uniendose a la triple entente 
 En agosto de 1915 Bulgaria se une a la triple alianza
