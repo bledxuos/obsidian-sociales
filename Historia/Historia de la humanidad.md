@@ -20,8 +20,8 @@ Inicia con la revolucion Francesa y aun no ha terminando.
 
 Entre el siglo *XVI y XVII*, Europa occidental estaba sometida a una monarquia absoluta (el Rey manda TODO).
 La Burguesia, era una clase social, que para ese entonces las clases sociales se dividian asi:
-Monarquia (Rey) primer estado
-Alto clero y nobleza segundo estado (iglesia, poseian mayor influencia y tenian la mayoria de riquezas [muy importantes], ayudaban a la toma de desiciones)
+	Monarquia (Rey) primer estado
+	Alto clero y nobleza segundo estado (iglesia, poseian mayor influencia y tenian la mayoria de riquezas [muy importantes], ayudaban a la toma de desiciones)
 Burguesia y ejercito tercer estado (no pobres, vivian bien, pero no los tenian en cuenta en la toma de desiciones)
 Estado llano: Pueblo, campesinos y artesanos tercer estado (pobres)
 Los burgueses buscaban ponerle fin a la monarquia absoluta, tener mas libertad civil y construir nuevas formas de gobierno (democraticas y representatives).
