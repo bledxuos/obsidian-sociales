@@ -10,7 +10,7 @@ El mundo ha tenido 3 revoluciones industriales:
 			1. Socialismo Utopico: Impulsada por *Robert Owen y Charles Fourier*, es una corriente que buscaba el **cambio en la sociedad por medios tranquilos o pacificos.**
 			2. Socialismo Científico: Impulsado por *Karl Marx y Friedrich Engels*, buscaba que la c**lase mayoritaria llegase al poder**, esta revolución debia ser **impulsada por el proletariado** (trabajadores), con el fin de derrotar a la burguesía, para así tomar el poder, transformar la propiedad privada y colectiva, con el fin de repartir los bienes de forma equitativa. **Proletariado vs Burguesia**.
 
-2. *Gran bretaña y Estados Unidos* (*siglo XIX - 1850*): se comenzó a *usar el pretoleo y la electricidad*, creando asi aviones, automoviles, radio, TV, telefono, bombilla electrica y el motor combustion interna.
+2. *Gran bretaña y Estados Unidos* (*siglo XIX - 1850*): se comenzó a *usar el pretoleo y la electricidad*, creando así aviones, automoviles, radio, TV, telefono, bombilla electrica y el motor combustión interna.
  
 3. *Estados Unidos y Japón* (*Siglo XX - 1970*): <u>revolucion Cientifico-Tecnologica o digital</u>, en esta se transformaron las tecnologias de la informacion y comunicaciones, creando asi:
 	* Robotica.
