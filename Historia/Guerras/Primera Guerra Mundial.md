@@ -25,7 +25,7 @@ En Abril de 1917 **Estados Unidos se une a la guerra ya que los [^1]alemanes le 
 
 El imperio Astro Hungaro se rinde, Bulgaria acepta su derrota y el emperador Aleman *Guillermo II* renuncia y Alemania acepta la derrota.
 
-Consecuencias
+# Consecuencias
 ≈ 9 millones de soldados y ≈ 7 millones de civiles mueren
 El Mundo le da la hegemonia a Estados Unidos
 El presidente de Estados unidos (Woodrow Wilson) crea los 14 puntos de Wilson donde propone una paz sim vencedores.
