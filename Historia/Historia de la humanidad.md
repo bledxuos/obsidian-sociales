@@ -39,8 +39,8 @@ El siglo de las luces se llamo asi debido a que la Burguesia dio la siguiente ca
 	Luz: pensamiento racional
 	Oscuridad: pensamiento religioso
 Basada en:
-Racionalismo: La base del pensamiento es la razon.
-Liberalismo: Busca la libertad y los derechos.
+	Racionalismo: La base del pensamiento es la razon.
+	Liberalismo: Busca la libertad y los derechos.
 Pero se oponia a:
 Absolutismo o Derecho Divino del rey: Querian acabar con los privilegios de la nobleza y acabar con la monarquia absoluta.
 Se oponian a toda persona con una verdad absoluta e indiscutible, en realidad buscaban fomentar el analisis critico de las ideas del pasado.
