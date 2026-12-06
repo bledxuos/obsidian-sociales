@@ -1,4 +1,4 @@
-Inicio en Europa el 28 de Julio de 1914 y duro 4 añitos, tambien llamada la Gran guerra del siglo XX, fue uno de los enfrentamientos belicos mas devastadores y de mayor impacto geopolitico y se frego a Europa.
+Inicio en *Europa el 28 de Julio de 1914* y duro 4 añitos, tambien llamada la Gran guerra del siglo XX, fue uno de los enfrentamientos belicos mas devastadores y de mayor impacto geopolitico y se frego a Europa.
 Europa estaba dividido en dos bandos
 Triple alianza: Alemania, Italia y Austria Hungria.
 Triple Entente: Francia Inglaterra y Rusia
