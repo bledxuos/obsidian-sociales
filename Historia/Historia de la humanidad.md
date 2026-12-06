@@ -33,7 +33,7 @@ Los burgueses buscaban ponerle f**in a la monarquia absoluta, tener mas libertad
 
 ## La ilustración (LI)
 Surgido en Europa (francia [Siglo XVIII - siglo de las luces]).
-"Ilustracion" fue el termino elegido para **referirse a la epoca de cambios de pensamiento, ruptura del pasado y reemplazo de oscuridad e ignorancia (pasado) a la luz de la verdad en base a la razon**.
+"Ilustración" fue el termino elegido para **referirse a la época de cambios de pensamiento, ruptura del pasado y reemplazo de oscuridad e ignorancia (pasado) a la luz de la verdad en base a la razon**.
 El siglo de las luces se llamo asi debido a que la Burguesia dio la siguiente categorizacion:
 Luz: pensamiento racional
 Oscuridad: pensamiento religioso
