@@ -16,7 +16,7 @@ Después que Napoleón fue exiliado, **empezo la restauración de la monarquía 
 	1. Cámara de los pares.
 	2. Cámara de los diputados.
 
-En noviembre de *1814* se convoco a un congreso llamado la *convención de Viena*, con este congreso se creo la *santa alianza* formada por Austria, Rusia y Prusia, con esta alianza se buscaba restaurar el antiguo regimen en toda francia e Europa (monarquias absolutas), mantener la monarquia absoluta y evitar la expansion de ideas liberales y revolucionarias.
+En noviembre de *1814* se convoco a un congreso llamado la *convención de Viena*, con este congreso se creo la *santa alianza* formada por Austria, Rusia y Prusia. con esta alianza se buscaba restaurar el antiguo regimen en toda francia e Europa (monarquias absolutas), mantener la monarquia absoluta y evitar la expansion de ideas liberales y revolucionarias.
 Febrero 1815 Napoleon vuelve, para restaurar su imperio, de ahi se creo el 
  imperio de los 100 dias 
 Durante este imperio El Rey Luis XVIII huyo de francia durante 100 dias, hasta que en junio de 1815 Napoleon es derrotado de forma definitiva en la Batalla de Waterloo. Dandole fin asi a Napoleon.
