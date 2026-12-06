@@ -10,6 +10,6 @@ En 1864 hubo una conflicto entre Prusia y Dinamarca, se **pelearon por el domini
 
 Posterior a esa guerra, Austria le declaro la guerra a Prusia después de que Prusia logre ganar la *guerra de los Ducados* y hayan **anexado a los dos territorios**, iniciando asi la *guerra Austro-Prusiana de 1866*. Como la **guerra la gano Prusia**, Prusia se volvio el estado hegemonico de la CG, a lo cual permitio que se expandiesen.
 
-Gracias a estas expansiones, el rey Frances Napoleón III se sintió amenazado, por lo que les declara la guerra, que como respuesta el *rey de Prusia Guillermo I*, ponen al frente al canciller *Otto Von Bismark* como estrategia militar. Y **ganaron la batalla en 1871 los prusos** firmando el tratando de Frankfurt, en donde Alsacia y Lorena se anexan a la Confederacion Germanica, generandose asi el imperio Aleman (Reich) donde Guillermo I fue el primer Reich.
+Gracias a estas expansiones, el rey Frances Napoleón III se sintió amenazado, por lo que les declara la guerra, que como respuesta el *rey de Prusia Guillermo I*, ponen al frente al canciller *Otto Von Bismark* como estrategia militar. Y **ganaron la batalla en 1871 los prusos** firmando el tratando de Frankfurt, en donde **Alsacia y Lorena se anexan a la Confederacion Germanica**, generandose asi el imperio Aleman (Reich) donde Guillermo I fue el primer Reich.
 
 [^1]: Se refiere a cual estado tendra mayor dominación, osea cual será el primer estado o el que predomine pues.
