@@ -7,8 +7,8 @@ El mundo ha tenido 3 revoluciones industriales:
 	* Cartismo (1848): O bien dicho "Carta del Pueblo" era la presentacion de cartas formales de los obrerps donde expresaban sus demandas a causa de la mecanicacion del trabajo.
 	* Trade Unions (sindicalismo): Son sindicatos convocados por los trabajadores debido a la mala paga, las duras condiciones de trabajo y sus laaaargas jornadas laborales.
 			De ahi surgieron dos Corrientes Politicas:
-			Socialismo Utopico: Impulsada por Robert Owen y Charles Fourier, es una corriente que buscaba el cambio en la sociedad por medios tranquilos o pacificos.
-			* Socialismo Cientifico: Impulsado por Karl Marx y Friedrich Engels, buscaba que la clase mayoritaria llegase Al poder, esta revolucion debia ser Impulsada por el proletariado (trabajadores), debiendo asi derrotar a la burguesia, para asi tomar el poder y transformar la propiedsd privada y colectiva, para repartir los bienestar de forma equitativa. Proletariado vs Burguesia
+			1. Socialismo Utopico: Impulsada por Robert Owen y Charles Fourier, es una corriente que buscaba el cambio en la sociedad por medios tranquilos o pacificos.
+			2. Socialismo Cientifico: Impulsado por Karl Marx y Friedrich Engels, buscaba que la clase mayoritaria llegase Al poder, esta revolucion debia ser Impulsada por el proletariado (trabajadores), debiendo asi derrotar a la burguesia, para asi tomar el poder y transformar la propiedsd privada y colectiva, para repartir los bienestar de forma equitativa. Proletariado vs Burguesia
 
 2. Gran bretaña y Estados Unidos (siglo XIX - 1850): se comenzo a usar el pretoleo y la electricidad, creando asi aviones, automoviles, radio, TV, telefono, bombilla electrica y el motor combustion interna.
  
