@@ -13,8 +13,8 @@ En *1804* **Napoleón fue proclamado emperador**, creando así el imperio Napole
 - 1814: **Francia es derrotada** en su propio territorio por Gran Bretaña y Rusia, siendo **derrocado del trono y exiliado a la isla de Elba**.
 
 Después que Napoleón fue exiliado, **empezo la restauración de la monarquía en 1814** por el *rey Luis XVIII*, pero su **monarquia fue constitucional**; el rey ejercia el poder ejecutivo y tenia dos camaras de representantes con poderes limitados:
-	1. Camara de los pares
-	2. Cámara de los diputados
+	1. Cámara de los pares.
+	2. Cámara de los diputados.
 En noviembre de 1814 se convoco a un congreso llamado la convencion de viena, con este congreso se creo la SANTA ALIANZA formada por Austria, Rusia y Prusia, con esta alianza se buscaba restaurar el antiguo regimen en toda francia e Europa (monarquias absolutas), mantener la monarquia absoluta y evitar la expansion de ideas liberales y revolucionarias.
 Febrero 1815 Napoleon vuelve, para restaurar su imperio, de ahi se creo el 
  imperio de los 100 dias 
