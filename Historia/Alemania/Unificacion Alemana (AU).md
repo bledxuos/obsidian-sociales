@@ -14,4 +14,4 @@ Gracias a estas expansiones, el rey Frances Napoleón III se sintió amenazado, 
 
 [^1]: Se refiere a cual estado tendra mayor dominación, osea cual será el primer estado o el que predomine pues.
 
-[^2]: Que como vimos, en la primera guerra 
+[^2]: Que como vimos, en la primera guerra son devueltr
