@@ -22,7 +22,7 @@ Entre el siglo *XVI y XVII*, Europa occidental estaba sometida a una monarquia a
 La Burguesia, era una clase social, que para ese entonces las clases sociales se dividian asi:
 	1. Monarquia (Rey): Primer estado.
 	2. Alto clero y nobleza: Segundo estado (iglesia, poseian mayor influencia y tenian la mayoria de riquezas [muy importantes], ayudaban a la toma de decisiones).
-	3. Burguesía y ejercito: Tercer estado (no pobres, vivian bien, pero no los tenian en cuenta en la toma de desiciones)
+	3. Burguesía y ejercito: Tercer estado (no pobres, vivian bien, pero no los tenian en cuenta en la toma de desiciones).
 	Estado llano: Pueblo, campesinos y artesanos tercer estado (pobres)
 Los burgueses buscaban ponerle fin a la monarquia absoluta, tener mas libertad civil y construir nuevas formas de gobierno (democraticas y representatives).
 La clase Burguesa estuvo involucrada en muchas revoluciones como:
