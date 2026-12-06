@@ -14,8 +14,8 @@ Durante el *siglo XIX* los paises **Latino Americanos estaban bajo el mandato de
 	- Virreinato de Nueva Granada (1717):
 		Colombia
 		Ecuador
-		Panama 
-Imperio de Brasil (dominado por Portugal):
+		Panama
+		Imperio de Brasil (dominado por Portugal):
 Brasil
 El virrey es el representantes enviado por españa, siendo asi el monarca de las zonas.
 Las clases sociales se daban segun el mestizaje (cruce de razas) siendo los grupos sociales Castas:
