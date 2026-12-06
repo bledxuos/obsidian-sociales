@@ -6,7 +6,7 @@ El *5 de mayo de 1789 el rey Luis XVI* <u>convoco a los Estados generales</u> (p
 * Que la nobleza y el clero paguen impuestos al igual que ellos (pueblo).
 * Que el voto se tome en cuenta por cabeza y no por estamento.
 
-Pero esas propuestas fueron rechazadas por la clase privilegiada, generando asi, la rebelion del tercer estado, creando asi la Asamblea Nacional
+Pero esas **propuestas fueron rechazadas por la clase privilegiada**, generando asi, la rebelion del tercer estado, creando asi la Asamblea Nacional
 La revolucion Francesa inicio el 14 de Julio de 1789 cuando el tercer estado se entero que El Rey Luis XVI iba a tomar acciones militares contra esta asamblea, iniciando asi la revolucion Francesa con la TOMA DE BASTILLA, donde se quemaron los derechos de la gente privilegiada
 26 de agosto de 1789 La asamblea Nacional para a ser la Asamblea Constituyente la cual publico los derechos del hombre y del ciudadano (decretando libertad, la propiedsd, seguridad y resistencia a la opresion), lo cual genero la division de poderes, la separacion de iglesia-estado y el fin Al antiguo regimen (monarquia)
 Dos años despues (1791) la Asamblea Constituyente pasa a ser la Asamblea Legislativa y crea la constitucion de 1791, la cual re-organiza el sistema politico y legislativo de francia, volviendola asi una republica.
