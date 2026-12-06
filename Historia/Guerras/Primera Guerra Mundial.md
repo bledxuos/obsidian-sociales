@@ -1,7 +1,7 @@
 Inicio en *Europa el 28 de Julio de 1914* y duro 4 añitos, tambien llamada la *Gran Guerra del Siglo XX*, fue uno de los enfrentamientos belicos <u>mas devastadores y de mayor impacto geopolitico y se frego a Europa</u>.
 Europa estaba dividido en dos bandos:
 - Triple alianza: Alemania, Italia y Austria Hungria.
-- Triple Entente: Francia Inglaterra y Rusia
+- Triple Entente: Francia Inglaterra y Rusia.
 Ambos bandos se estaban preparando pa' la guerra y Europa estaba viviendo un imperialismo, donde ambos bandos estaban en una carrera armamentista y un nacionalismo bien grande exacervado.
 
 Debido a la repartición no igualitaria de los territorios, ambos bandos estaban con tensiones de guerra.
