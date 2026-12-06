@@ -21,4 +21,4 @@ En 1776 el congreso logro la independencia de las 13 colonias el  *4 de Julio de
 *John Adams* 
 *Benjamin Franklin* 
 *Thomas Jefferson* 
-Solo que Gran Bretaña no reconocio esto por lo que la guerra siguio hasta 1781 sucedio la batalla final en Yorktown donde Estados Unidos y sus aliados derrotaron a las fuerzas britanicas y inglaterra por fin reconoce la independencia de las colonias firmando el TRATADO DE PARIS dando asi el fin de la guerra.
+Solo que Gran Bretaña no reconoció esto por lo que la guerra siguio hasta 1781 sucedio la batalla final en Yorktown donde Estados Unidos y sus aliados derrotaron a las fuerzas britanicas y inglaterra por fin reconoce la independencia de las colonias firmando el TRATADO DE PARIS dando asi el fin de la guerra.
