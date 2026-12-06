@@ -11,4 +11,4 @@ El Rey Frances Napoleon III se sintio amenazado por estas expansiones, por lo qu
 El Rey de Prusia Guillermo I, ponen al frente al canciller Otto Von Bismark como estrategia militar.
 Ganaron la batalla en 1871 los prusos firmando el tratando de Frakfurt, en donde Alsacia y Lorena se anexan a la Confederacion Germanica, generandose asi el imperio Aleman (Reich) donde Guillermo I fue el primer Reich.
 
-[^1]: Se refiere a cual estado tendra mayor dominación, osea cual sera el primer estado o el que predomine pues.
+[^1]: Se refiere a cual estado tendra mayor dominación, osea cual será el primer estado o el que predomine pues.
