@@ -47,4 +47,4 @@ Chile se independizo en 1818.
 
 En 1821 se disolvió el virreinato de la Nueva Granada y se formo la Gran Colombia Junto a Venezuela.
 
-Por u1822 Brazil se independiza de portugal de forma Pacifica y rapida.
+Por ultimo, para 1822 Brazil se independiza de portugal de forma Pacifica y rapida.
