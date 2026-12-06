@@ -43,6 +43,6 @@ En 1816 el *Virreinato del Rio de la Plata* fue el primero en disolverse, creand
 
 Chile se independizo en 1818.
 
-*Simón Bolívar* impulso la independencia de Colombia, Ecuador, Peru y Venezuela (el libertador de America)
+*Simón Bolívar* impulso la independencia de Colombia, Ecuador, Peru y Venezuela ("el libertador de America")
 En 1821 se disolvio el virreinato de la Nueva Granada y se formo la Gran Colombia Junto a Venezuela.
 1822 Brazil se independiza de portugal de forma Pacifica y rapida.
