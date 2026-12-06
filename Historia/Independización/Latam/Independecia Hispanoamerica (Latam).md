@@ -10,7 +10,8 @@ Durante el *siglo XIX* los paises **Latino Americanos estaban bajo el mandato de
 		Argentina 
 		Uruguay 
 		Paraguay 
-		Bolivia- Virreinato de Nueva Granada (1717):
+		Bolivia
+- Virreinato de Nueva Granada (1717):
 		Colombia
 		Ecuador
 		Panama 
