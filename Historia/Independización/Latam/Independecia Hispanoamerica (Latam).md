@@ -30,7 +30,7 @@ El **virrey es el representantes enviado por españa**, siendo asi el monarca de
 		2. Criollos: Españoles nacidos en las colonias, siendo asi, considerados impuros y despreciados.
 
 ## Sistema de Encomiendas (SE)
-Si tu le hacias favores a la coronal española, ellos te recompensaban o pagaban con un indigena para que sea tu esclavo, propuesto por Hernan Cortes, esto era exclusivo para los subditos españoles.
+Si tu le hacias favores a la coronal española, ellos te recompensaban o **pagaban con un indigena para que sea tu esclavo**, propuesto por Hernan Cortes, esto era exclusivo para los subditos españoles.
 
 Los peninsulares tenian constantes peleas contra los Criollos debido a su despreciacion.
 Explotacion indigena e injusticia social
