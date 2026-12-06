@@ -20,14 +20,14 @@ Durante el *siglo XIX* los paises **Latino Americanos estaban bajo el mandato de
 
 ## Organización
 
-El **virrey es el representantes enviado por España**, siendo asi el monarca de las zonas.
+El **virrey es el representantes enviado por España**, siendo así el monarca de las zonas.
 	Las clases sociales se daban según el mestizaje (cruce de razas) siendo los grupos sociales:
 	1. Castas: Formado por esclavos, indígenas y los colonos.
 		1. Mestizos: resultado del cruce de indígenas y españoles.
 		2. Mulatos: resultado del cruce de negros y españoles.
 	2. Españoles: Se dividen en dos.
 		1.  Peninsulares: nacidos en España, eran puros y tenían los mejores cargos.
-		2. Criollos: Españoles nacidos en las colonias, siendo asi, considerados impuros y despreciados.
+		2. Criollos: Españoles nacidos en las colonias, siendo así, considerados impuros y despreciados.
 
 ## Sistema de Encomiendas (SE)
 Si tu le hacías favores a la coronal española, ellos te recompensaban o **pagaban con un indígena para que sea tu esclavo**, propuesto por *Hernán Cortes*, esto era exclusivo para los súbditos españoles.
