@@ -71,7 +71,7 @@ Sus principales representantes son:
 
 ### El Despotismo Ilustrado (EDI)
 
-También conocido como el absolutismo Ilustrado, es un gobierno absoluto (****) pero con las ideas de la ilustración en mitad del XVIII.
+También conocido como el absolutismo Ilustrado, es un gobierno absoluto (**con monarca**) pero con las ideas de la ilustración en mitad del XVIII.
 Despota: un soberano que gobierna bajo su criterio, solo el podia reinar, nadie mas que el.
 “Todo para el pueblo, pero sin el pueblo”
 El pueblo no tenia ni voz ni voto.
