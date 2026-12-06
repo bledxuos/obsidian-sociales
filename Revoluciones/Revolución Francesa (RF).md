@@ -5,9 +5,9 @@ También había una desigualdad social, hambre, miseria, pobreza en la població
 El *5 de mayo de 1789 el rey Luis XVI* <u>convoco a los Estados generales</u> (primer , segundo y tercer estado) para encontrar una solución financiera para su país, dentro de esta reunión se propuso:
 * Que la nobleza y el clero paguen impuestos al igual que ellos (pueblo).
 * Que el voto se tome en cuenta por cabeza y no por estamento.
-Pero esas **propuestas fueron rechazadas por la clase privilegiada**, generando asi, la rebelión del tercer estado, creando así la *Asamblea Nacional*.
+Pero esas **propuestas fueron rechazadas por la clase privilegiada**, generando así, la rebelión del tercer estado, creando así la *Asamblea Nacional*.
 
-La revolución Francesa inicio el *14 de Julio de 1789* **cuando** el tercer estado se entero que El Rey **Luis XVI iba a tomar acciones militares contra esta asamblea**, iniciando asi la revolución Francesa con la <font color="#ff0000">toma de Bastilla</font>, donde se quemaron los derechos de la gente privilegiada.
+La revolución Francesa inicio el *14 de Julio de 1789* **cuando** el tercer estado se entero que El Rey **Luis XVI iba a tomar acciones militares contra esta asamblea**, iniciando así la revolución Francesa con la <font color="#ff0000">toma de Bastilla</font>, donde se quemaron los derechos de la gente privilegiada.
 El *26 de agosto de 1789* La asamblea Nacional pasa a ser la *Asamblea Constituyente* la cual **publico los derechos del hombre y del ciudadano** (decretando libertad, la propiedad, seguridad y resistencia a la opresión), lo cual **genero la división de poderes, la separacion de iglesia-estado y el fin Al antiguo régimen (monarquía)**.
 Dos años después (*1791*) la Asamblea Constituyente pasa a ser la *Asamblea Legislativa* y crea la *constitución de 1791*, la cual **re-organiza el sistema político y legislativo de Francia, volviéndola así una republica**.
 
