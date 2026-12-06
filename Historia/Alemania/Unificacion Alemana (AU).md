@@ -8,7 +8,7 @@ En 1834 se creo la *Unión Aduanera Alemana (Zollverein)*, la cual buscaba **eli
 
 En 1864 hubo una conflicto entre Prusia y Dinamarca, se **pelearon por el dominio de dos territorios creando así la *guerra de los Ducados*** (gano Prusia).
 
-Posterior a esa guerra, Austria le declaro la guerra a Prusia después de que Prusia logre ganar la *guerra de los Ducados* y hayan **anexado a los dos territorios**, iniciando asi la *guerra Austro-Prusiana de 1866*. Como la **guerra la gano Prusia a Austria**, Prusia se volvio el estado hegemonico de la CG, a lo cual permitio que se expandiesen.
+Posterior a esa guerra, Austria le declaro la guerra a Prusia después de que Prusia logre ganar la *guerra de los Ducados* y hayan **anexado a los dos territorios**, iniciando asi la *guerra Austro-Prusiana de 1866*. Como la **guerra la gano Prusia**, Prusia se volvio el estado hegemonico de la CG, a lo cual permitio que se expandiesen.
 
 El Rey Frances Napoleon III se sintio amenazado por estas expansiones, por lo que les declara la guerra.
 El Rey de Prusia Guillermo I, ponen al frente al canciller Otto Von Bismark como estrategia militar.
