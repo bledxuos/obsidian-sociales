@@ -22,4 +22,4 @@ En ese mismo año (pasaron muchas cosas ese año) la Asamblea Legislativa pasa a
 En 1794 los moderados volvieron a la *Convencion Nacional* y arrestaron a Robespierre, condenándolo a la guillotina, dándole fin así a su régimen del terror y creando la ultima forma de gobierno: "*El directorio*".
 Dividido en dos partes:
 Poder ejecutivo: bajo el Mando de 5 directories.
-Poder legislativo: dividido en dos camaras, Napoleon Bonaparte fue un general que tenia gran confianza por parte d
+Poder legislativo: dividido en dos camaras, Napoleon Bonaparte fue un general que tenia gran confianza por parte del Poder legislativo: dividido en dos camaras, Napoleon Bonaparte fue un general que tenia gran confianza por parte del Nuevo gobierno.
