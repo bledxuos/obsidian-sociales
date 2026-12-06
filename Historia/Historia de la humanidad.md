@@ -1,4 +1,5 @@
-# Prehistoria
+# Edades
+##Prehistoria
 Inicia con el origen de la humanidad y termina con la creacion de la escritura.
 
 # Edad antigua
