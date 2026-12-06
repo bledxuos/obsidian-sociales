@@ -19,7 +19,7 @@ Después Italia firma el tratado de Londres traicionando a la triple alianza y u
 
 En agosto de 1915 Bulgaria se une a la triple alianza y sucede la *batalla de Verdun*: la batalla **mas sangrienta o *infierno de Verdun***, fue un enfrentamiento entre <u>alemanes y Franceses</u>, en donde murieron aproximadamente 700,000 personas, el avanze Aleman falla y los Franceses defienden con exito.
 
-Para octubre 1917 Russia tiene su *[[revolución de Bolcheviques (RE)]]* encabezada por Vladimir Lenin, tomando el control, debido a esto Russia firma el tratado de Brest-litovsk donde cede territorios a alemania y sale de la guerra. Fue el primero en caer
+Para octubre 1917 Russia tiene su *[[revolución de Bolcheviques (RE)]]* encabezada por V*ladimir Lenin*, tomando el control, debido a esto Russia firma el tratado de Brest-litovsk donde cede territorios a alemania y sale de la guerra. Fue el primero en caer
 En Abril de 1917 Estados Unidos se une a la guerra ya que los alemanes le hunden su buque Lusitania y porque interceptaron un telegrama Aleman com destino a mexico donde alemania ofrece territorios acambio de que mexico traicione a Estados Unidos (los mexicanos los rechazaron)
 El imperio astro hungari se rinde, Bulgaria acepta su derrota y el emperador Aleman Guillermo II renuncia y alemania acepta la derrota.
 
