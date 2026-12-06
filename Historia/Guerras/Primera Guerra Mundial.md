@@ -7,7 +7,7 @@ Ambos bandos se estaban preparando pa' la guerra y Europa estaba viviendo un imp
 Debido a la repartición no igualitaria de los territorios, ambos bandos estaban con tensiones de guerra.
 
 - Disputa Franco Alemana: Francia no estaba contenta con el tratado de Frakfurt de los alemanes.
-Hubo una competencia Cientifico tecnologica y una disputa por la peninsula de los balcanes: era un territorio bastante estrategico, el cual tambien fue el escenario principal de la Gran Guerra.
+Hubo una competencia Cientifico tecnologica y una disputa por la península de los Balcanes: era un territorio bastante estrategico, el cual tambien fue el escenario principal de la Gran Guerra.
 
 1914 el archiduque Francisco Fernando heredero del trono hastro hungari en la ciudad de saravajevo y lo matan Junto a su esposo "incidente de Sarajevo"
 El asesino es de Servia, creando asi la primera Guerra, Servia tenia un acuerdo de ayuda con rusia y Rusia con españa.
