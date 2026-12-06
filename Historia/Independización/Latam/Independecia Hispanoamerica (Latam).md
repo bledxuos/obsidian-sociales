@@ -32,7 +32,8 @@ El **virrey es el representantes enviado por españa**, siendo asi el monarca de
 ## Sistema de Encomiendas (SE)
 Si tu le hacias favores a la coronal española, ellos te recompensaban o **pagaban con un indigena para que sea tu esclavo**, propuesto por *Hernan Cortes*, esto era exclusivo para los subditos españoles.
 
-Sin embargo los peninsulares tenían constantes peleas contra los Criollos debido a su depreciación, había una gran explotacion indígena e injusticia social, se generaron *sentimientos nacionalistas criollos* (desarrollo las ideas independentistas) y la ilustración con su historia influyo en las independencias (junto a sus burguesias)
+Sin embargo los peninsulares tenían constantes peleas contra los Criollos debido a su depreciación, había una gran explotacion indígena e injusticia social, se generaron *sentimientos nacionalistas criollos* (desarrollo las ideas independentistas) y la ilustración con su historia influyo en las independencias (junto a sus burguesias).
+
 Reformas borbonicas: los Criollos estaban inconformes con la expulsion de los jesuitas.
 Invasion Napoleonica a españa (ahi fue cuando se dieron cuenta que españa vale huevo).
 1804 Haiti fue el primer pais de latam en lograr su independencia
