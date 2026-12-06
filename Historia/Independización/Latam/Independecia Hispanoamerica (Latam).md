@@ -26,7 +26,7 @@ El **virrey es el representantes enviado por españa**, siendo asi el monarca de
 		1. Mestizos: resultado del cruce de indígenas y españoles.
 		2. Mulatos: resultado del cruce de negros y españoles.
 	2. Españoles: Se divididen en dos.
-		1.  Peninsulares: nacidos en España, eran puros y tenian los mejores cargos.
+		1.  Peninsulares: nacidos en España, eran puros y tenían los mejores cargos.
 		2. Criollos: Españoles nacidos en las colonias, siendo asi, considerados impuros y despreciados.
 
 Sistema de Encomiendas
