@@ -32,7 +32,7 @@ El **virrey es el representantes enviado por españa**, siendo asi el monarca de
 ## Sistema de Encomiendas (SE)
 Si tu le hacias favores a la coronal española, ellos te recompensaban o **pagaban con un indigena para que sea tu esclavo**, propuesto por *Hernan Cortes*, esto era exclusivo para los subditos españoles.
 
-Sin embargo los peninsulares tenian constantes peleas contra los Criollos debido a su despreciacion
+Sin embargo los peninsulares tenían constantes peleas contra los Criollos debido a su depreciación
 Explotacion indigena e injusticia social
 Sentimientos nacionalista criollo (desarrollo las ideas independentistas)
 La ilustracion y su historia tambien influyo en las independencias (Junto a sus burguesias)
