@@ -1,4 +1,4 @@
-Durante el *siglo XIX* los países **Latino Americanos estaban bajo el mandato de la corona** española, los cuales los dividió en 3:
+Durante el *siglo XIX* los países **Latino Americanos estaban bajo el mandato de la corona** española, los cuales los dividió  en 3:
 	- Virreinato de la Nueva España (1535):
 		Mexico
 		Guatemala
