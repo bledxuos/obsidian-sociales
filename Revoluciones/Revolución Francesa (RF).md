@@ -23,7 +23,7 @@ En 1794 los moderados volvieron a la *Convención Nacional* y arrestaron a Robes
 Dividido en dos partes:
 	- Poder ejecutivo: Bajo el mando de 5 directores.
 	- Poder legislativo: Se dividido en dos cámaras, y aquí es donde aparece Napoleón Bonaparte, el cual fue un general que tenia una gran confianza por parte del nuevo gobierno.
-El directorio cae en 1779 cuando Napoleon junto a sus soldados da un golpe de estado, disvolviendo el directorio y dando paso a el Consulado y al [[Imperio Napoleónico (IN)]]
+El directorio cae en 1779 cuando Napoleón junto a sus soldados da un golpe de estado, devolviendo el directorio y dando paso a el Consulado y al [[Imperio Napoleónico (IN)]]
 
 
 Gracias a la revolución Francesa, Francia se volvió una republica moderna y democrática, dándole fin así a las antiguas practicas absolutistas, la monarquía y fortalecieron su economía.
