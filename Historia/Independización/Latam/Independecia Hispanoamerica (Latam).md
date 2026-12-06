@@ -25,7 +25,7 @@ El **virrey es el representantes enviado por españa**, siendo asi el monarca de
 	1. Castas: Formado por esclavos, indigenas y los colonos
 		Meztisos: resultado del cruce de indigenas y españoles.
 		Mulatos: resultado del cruce de negros y españoles.
-	2. Españoles: divididos en dos
+	2. Españoles: Se divididos en dos
 		1.  Peninsulares: nacidos en españa, eran puros y tenian los mejores cargos.
 		2. Criollos: Españoles nacidos en las colonias, siendo asi, considerados impuros y despreciados.
 
