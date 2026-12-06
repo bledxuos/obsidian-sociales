@@ -22,7 +22,7 @@ Durante el *siglo XIX* los paises **Latino Americanos estaban bajo el mandato de
 
 El **virrey es el representantes enviado por españa**, siendo asi el monarca de las zonas.
 	Las clases sociales se daban segun el mestizaje (cruce de razas) siendo los grupos sociales:
-	1. Castas: F
+	1. Castas: Formado por 
 		Meztisos: resultado del cruce de indigenas y españoles.
 		Mulatos: resultado del cruce de negros y españoles.
 	2. Españoles: divididos en dos
