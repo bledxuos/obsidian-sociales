@@ -56,7 +56,7 @@ Resultando en lo siguiente:
 - Rousseau: Propuso la [^1]soberanía popular y el gobierno democrático.
 - Voltaire: Propuso **disolver el clericalismo** (intervención del clero en asuntos políticos) o separación iglesia👩‍❤️‍💋‍👨estado y defendió la libertad de expresión.
 - Tomas Hobbes: sacrificar libertad por protecion y sumision.
-Que los hombres renuncien de forma voluntaria a parte de su libertad acambio de seguir Al estado y que sean protegidos por este.
+	Que los hombres renuncien de forma voluntaria a parte de su libertad acambio de seguir Al estado y que sean protegidos por este.
 Adam Smith: filosofo e economista de la ilustracion.
 Proponia que el estado dejase un libre mercado, sin ser intervenido, permitiendo la prosperidad de la nacion.
 
