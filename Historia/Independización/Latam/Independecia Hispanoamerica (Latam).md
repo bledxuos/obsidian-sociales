@@ -18,7 +18,7 @@ Durante el *siglo XIX* los paises **Latino Americanos estaban bajo el mandato de
 	- Imperio de Brasil (dominado por Portugal):
 		Brasil
 
-
+## P
 El **virrey es el representantes enviado por españa**, siendo asi el monarca de las zonas.
 Las clases sociales se daban segun el mestizaje (cruce de razas) siendo los grupos sociales Castas:
 Meztisos: resultado del cruce de indigenas y españoles.
