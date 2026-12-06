@@ -24,4 +24,4 @@ Dividido en dos partes:
 Poder ejecutivo: Bajo el mando de 5 directores.
 Poder legislativo: Se dividido en dos cámaras, y aquí es donde aparece Napoleón Bonaparte, el cual fue un general que tenia una gran confianza por parte del nuevo gobierno.
 
-Gracias a la revolución Francesa, Francia se volvió una republica moderna y democrática, dándole fin así a las antiguas practicas absolutistas, la monarquia  y fortalecieron su economía.
+Gracias a la revolución Francesa, Francia se volvió una republica moderna y democrática, dándole fin así a las antiguas practicas absolutistas, la monarquia y fortalecieron su economía.
