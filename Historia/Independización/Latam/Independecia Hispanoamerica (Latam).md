@@ -40,7 +40,9 @@ Sin embargo los peninsulares tenían constantes peleas contra los Criollos debid
 Para 1810 empezó los movimientos independistas de Mexico y se completaron en 1821 con el *plan de iguala por Agustin de Iturbide y los tratados de Cordoba en 1821*, formando asi *El Gran imperio Mexicano* (formado por *Mexico, Guatemala, Honduras y El Salvador*).
 
 En 1816 el *Virreinato del Rio de la Plata* fue el primero en disolverse, creando asi la *Republica Argentina* (formada por *Argentina, Uruguay, Paraguay y Bolivia*).
+
 1818 Chile se independizo
+
 Simon Bolivar impulso la independencia de Colombia, Ecuador, Peru y Venezuela (el libertador de America)
 En 1821 se disolvio el virreinato de la Nueva Granada y se formo la Gran Colombia Junto a Venezuela.
 1822 Brazil se independiza de portugal de forma Pacifica y rapida.
