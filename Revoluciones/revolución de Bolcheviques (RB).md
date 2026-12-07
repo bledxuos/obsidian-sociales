@@ -41,7 +41,7 @@ Que para rematar, como se elimino el cuerpo policial del zar, los sóviets termi
 
 Entre el 16 al 20 de julio sucedió el evento *«las Jornadas de Julio»*, en las cuales hubieron manifestaciones en *Petrogrado* en contra de los ministros capitalistas que habían dentro del gobierno provisional, pero al igual que en el del zar, termino siendo una masacre, donde murieron 400 manifestantes. Como resultado el gobierno inculpo a los bolcheviques de incitar las manifestaciones y terminaron ejecutando detenciones en contra de ellos. Que como respuesta, los sóviets [^6]intensificaron la cantidad de huelgas que habían. Pero lastimosamente los sóviets no recurrieron a una revolución, los cambios que hacían eran desde las partes mas altas del poder , aunque la mayor parte de los trabajadores temían una guerra civil.
 ### Campesinos
-Estos, al igual que los trabajadores, demostraron su descontento contra el gobierno provisional debido a su inacción... Ya que el gobierno no proporciono tierras, aparte de que habian 
+Estos, al igual que los trabajadores, demostraron su descontento contra el gobierno provisional debido a su inacción... Ya que el gobierno no proporciono tierras, aparte de que habian pocas para el cultivo
 
 [^1]: Son el consejo de trabajadores
 
