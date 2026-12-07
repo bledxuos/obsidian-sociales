@@ -26,6 +26,7 @@ Este gobierno fue una montaña rusa en lo que respecta a su popularidad, ya que 
 	  Por ultimo, al retirarse de la guerra, iban a hacer las elecciones para la *Asamblea Constituyente* .
 Aunque el gobierno decidió seguir en la guerra, poco tiempo después, en junio del mismo año, la popularidad el gobierno provisional se fue en picada desde de que el primer ministro, *Alexander kerensky (1881 - 1970)* impulso una ofensiva que termino en un resultado catastrófico para Rusia...
 
+## Los soviets y el pueblo
 
 
 [^1]: Son el consejo de trabajadores
