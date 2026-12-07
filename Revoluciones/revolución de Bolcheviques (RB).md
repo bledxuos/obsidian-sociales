@@ -34,7 +34,7 @@ Estos exigían una mayor seguridad en el trabajo, una [^5]reducción del horario
 
 Debido a sus ideales y objetivos terminaron volviéndose en una fuerte oposición contra el gobierno provisional y sus inexistentes acciones. Esto se debe a que los sóviets de Petrogrado controlaban la guarnición nacional, el comité ejecutivo de ellos eran los que realmente tenían el poder, a pesar de que el gobierno provisional lo tenia de forma oficial, a este sistema se le conoció como poder dual, pero prontamente perdió su autoridad...
 
-Despues, en el mismo año, los sóviets empezaron a convocar 
+Despues, en el mismo año, los sóviets empezaron a convocar huelgas por toda ru
 
 
 [^1]: Son el consejo de trabajadores
