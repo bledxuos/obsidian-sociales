@@ -49,7 +49,7 @@ Para el verano de 1917 con la continua inexistencia de acciones de parte del gob
 ### Los soldados
 En el mismo año (1917), los soldados tenían conformados sus propios sóviets, donde cada batallón del ejercito estaba conformado por 250 hombres y cada uno envió su respectivo delegado a sus respectivos sóviets. Dentro de las filas de estos batallones se tenia la sospecha de que habían bolcheviques, lo cual termino generando una mayor radicalización.
 
-Los sóviets de Petrogrado radicaron las actas # 1. y 2. 
+Los sóviets de Petrogrado decretaron las ordenes # 1. y 2. 
 
 
 
