@@ -5,6 +5,6 @@ El 7 de noviembre de 1917 sucedio la revolución bolchevique, la cual dio origen
 3. Prometieron controlar la inflación e impulsar la economía.
 4. Iban a proporcionar una sociedad mas justa para todos.
 5. Mantenían bajo control a los «[^1]sóviets» y solamente los bolcheviques podían intervenir en las marchas.
-6. Prometieron tener unas elecciones generales para elegir a los mie
+6. Prometieron tener unas elecciones generales para elegir a los miembros de la *A*
 
 [^1]: Son el consejo de trabajadores
