@@ -7,6 +7,6 @@ El 7 de noviembre de 1917 sucedio la revolución bolchevique, la cual dio origen
 5. Mantenían bajo control a los «[^1]sóviets» y solamente los bolcheviques podían intervenir en las marchas.
 6. Prometieron tener unas elecciones generales para elegir a los miembros de la *Asamblea Constituyente*.
 7. También prometieron cambios mas radicales e inmediatos que sus rivales lo mencheviques socialistas.
-Estas promesas que le hicieron a la población Rusa, mas el apoyo de la fuerza militar y las estrategias fructíferas que emplearon en los medios de comunicación les permítio  
+Estas promesas que le hicieron a la población Rusa, mas el apoyo de la fuerza militar y las estrategias fructíferas que emplearon en los medios de comunicación les permitió 
 
 [^1]: Son el consejo de trabajadores
