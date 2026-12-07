@@ -46,7 +46,12 @@ Estos, al igual que los trabajadores, demostraron su descontento contra el gobie
 Pero lo que si hizo el gobierno fue exigirle al campo una cuota extra de grano para la guerra, que como consecuencia hizo que los campesinos empezaran a protestar aun mas, formando así sus propios comités, mismos que reemplazaron prácticamente a los tenia el gobierno (realmente se los saltaron).
 
 Para el verano de 1917 con la continua inexistencia de acciones de parte del gobierno para el área rural, los campesinos hicieron una rebelión donde: se expropiaron tierras, se destruyeron las zonas de cultivo, acabaron con las tierras de los ricos y encima los terminaron linchando o matando. Frente a estas situaciones, el gobierno no supo como reaccionar, lo que termino generando que no hubiera una producción y distribución de alimentos, que termino ayudando a bajar aun mas la confianza con el gobierno provisional (principalmente en las grandes ciudades).
-### 
+### Los soldados
+
+
+
+
+
 
 [^1]: Son el consejo de trabajadores
 
