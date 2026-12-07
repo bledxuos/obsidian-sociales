@@ -13,7 +13,7 @@ Después de que los bolcheviques tomaron el poder cumplieron sus promesas de for
 ## El gobierno del *zar Nicolas II*
 El *zarista Nicolas II* era perteneciente a la dinastía *[^2]Romanov*, el cual recibió el trono de manera hereditaria en noviembre de 1894. Durante su gobierno se tuvieron muchos problemas, ya que el tenia el poder absoluto y aunque había una [^3]duma no tenían mucho poder y para rematar, el zar lo disolvió o manipulo varias veces... Pero el problema no era solamente su monarquía absolutista, de hecho el también ejerció opresión dentro de su población, donde uno de los eventos mas críticos fue la *Masacre del Domingo Sangriento*, en la cual los militares abrieron fuego contra manifestantes pacíficos, envió a Rusia a la guerra y perdió contra Japón (1904 - 1905), teniendo como resultado la perdida de varias bajas militares gracias al mal equipamiento de sus tropas y su pésimo liderazgo, agregando que gracias a *Rasputín* con su influencia y la desconfianza de la elite, se produjo una gran desconfianza en la autocracia monárquica sin control del zar. Y como cereza del pastel, gracias a la industrialización se genero mas pobreza y desigualdad entre la población, principalmente en el proletariado y el campesinado.
 
-Todos esos problemas que tuvo la mona
+Todos esos problemas que tuvo la monarquia auto
 
 [^1]: Son el consejo de trabajadores
 
