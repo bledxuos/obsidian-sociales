@@ -58,7 +58,7 @@ Los bolcheviques fueron quienes empezaron a tener en cuenta a las minorias, incl
 
 Ellos sabían que a fuerzas necesitaban estar libres de la guerra ya que iban a tener la oposición de la clase media y alta, cosa que al estar dentro de la guerra, les impedía poder estar al 100% de sus capacidades para enfrentarla. Para terminar de asegurarse, ellos velaban por tener una sociedad mas justa donde el campesinado no fuese explotado por capitalistas y aristocratas...
 
-Sin embargo, para poder financiarse, ellos lo que hacian eran robos de bancos, de oficinas de correos, 
+Sin embargo, para poder financiarse, ellos lo que hacian eran robos de bancos, de oficinas de correos ()
 
 
 
