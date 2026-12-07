@@ -32,7 +32,7 @@ Durante el gobierno provisional hubieron mas marchas todavía, de las cuales est
 Durante la crisis de primavera de 1917, ellos constituyeron varias *series de consejos de obreros demócratas* que se denominaron sóviets.
 Estos exigían una mayor seguridad en el trabajo, una [^5]reducción del horario laboral diario a 8 horas (de preferencia), pedían un salario mínimo asegurado y querían poder formar sindicatos de forma totalmente libre y sin restricciones. Además, los sóviets reaccionaban de forma agresiva ante la falta de alimentos y al aumento de la inflación...
 
-Debido a sus ideales y objetivos terminaron volviendose en una fuerte oposición contra el gobierno provisional y sus inexistentes acciones. Esto se debe a que los sóviets de Petrogrado controlaban la guarnicion nacional, el comite ejecutivo de ellos eran los que 
+Debido a sus ideales y objetivos terminaron volviendose en una fuerte oposición contra el gobierno provisional y sus inexistentes acciones. Esto se debe a que los sóviets de Petrogrado controlaban la guarnicion nacional, el comite ejecutivo de ellos eran los que realmente tenian el poder 
 
 
 [^1]: Son el consejo de trabajadores
