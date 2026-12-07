@@ -71,4 +71,4 @@ Como resultado las deserciones aumentaron, las raciones de los soldados se reduj
 
 [^6]: En el verano de 1917, «se registraron 1.019 huelgas que involucraron a 2.441.850 trabajadores y empleados» (Freeze, 284).
 
-[^7]: Son los rivales que forman parte del Partido Obrero Socialdemócrata de Rusia o POSDR
+[^7]: Son los rivales del Partido Obrero Socialdemócrata de Rusia o POSDR
