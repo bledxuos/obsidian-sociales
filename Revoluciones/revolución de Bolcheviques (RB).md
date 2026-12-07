@@ -1,2 +1,2 @@
 # Origen
-El 7 de noviembre de 1917 sucedio la revolución bolchevique, la cual dio origen a la republica de la madre patria, la rusia sovietica. En esta revolución llega Lenin
+El 7 de noviembre de 1917 sucedio la revolución bolchevique, la cual dio origen a la republica de la madre patria, la rusia sovietica. En esta revolución llega Vladimir
