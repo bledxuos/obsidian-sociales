@@ -29,7 +29,7 @@ Aunque el gobierno decidió seguir en la guerra, poco tiempo después, en junio 
 ## Los soviets y el pueblo
 Durante el gobierno provisional hubieron mas marchas todavia, de las cuales estaban destacaban los empleados industriales, los agricultores y las fuerzas militares. En donde cada uno tuvo un papel importante dentro de las protestas:
 ### El proletariado
-Ellos constituyeron una 
+Ellos constituyeron varias series de obreros que 
 
 
 [^1]: Son el consejo de trabajadores
