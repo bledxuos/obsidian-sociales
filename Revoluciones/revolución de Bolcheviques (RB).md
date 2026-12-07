@@ -29,6 +29,7 @@ Aunque el gobierno decidió seguir en la guerra, poco tiempo después, en junio 
 ## Los soviets y el pueblo
 
 
+
 [^1]: Son el consejo de trabajadores
 
 [^2]: Gobernaban a Rusia desde 1613
