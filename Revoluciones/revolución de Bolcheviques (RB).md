@@ -15,4 +15,4 @@ El *zarista Nicolas II* era perteneciente a la dinastía *[^2]Romanov*, el cual 
 
 [^1]: Son el consejo de trabajadores
 
-[^2]: Gobernaban a Rusia desde 1913
+[^2]: Gobernaban a Rusia desde 1612
