@@ -54,7 +54,7 @@ Los sóviets de Petrogrado decretaron las ordenes # 1. y 2. Donde los soldados t
 Como resultado las deserciones aumentaron, las raciones de los soldados se redujeron a la mitad (4.000 cal a 2.000 cal) y según Lenin, los soldados estaban desafiando la autoridad establecida y «votaron con los pies» (Alan Wood, 56).
 
 ## Las jugadas bolcheviques
-Los bolcheviques fueron quienes empezaron a tener en cuenta a las minorias, incluyendo a la población femenina, quitándole el limite de madre cuidadora de casa, integrandolas al mercado laboral y teniendo en cuenta sus peticiones de igualdad de derechos ante los hombres. Aparte, los bolcheviques, comandados por Vladímir Lenin, querian retirar a Rusia de la primera guerra con el fin de poder empezar su revolución (la de octubre), ya que para Lenin, el empezar dicha revo
+Los bolcheviques fueron quienes empezaron a tener en cuenta a las minorias, incluyendo a la población femenina, quitándole el limite de madre cuidadora de casa, integrandolas al mercado laboral y teniendo en cuenta sus peticiones de igualdad de derechos ante los hombres. Aparte, los bolcheviques, comandados por Vladímir Lenin, querian retirar a Rusia de la primera guerra con el fin de poder empezar su revolución (la de octubre), ya que para Lenin, el empezar dicha revolución requeria de as 
 
 
 
