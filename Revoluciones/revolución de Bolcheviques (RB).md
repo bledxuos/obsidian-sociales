@@ -1,2 +1,3 @@
 # Origen
-El 7 de noviembre de 1917 sucedio la revolución bolchevique, la cual dio origen a la republica de la madre patria, la rusia sovietica. En esta revolución llega Vladímir Lenin quien lidero el partico bolchevique o el partido soviético, este partido comunista buscaba 
+El 7 de noviembre de 1917 sucedio la revolución bolchevique, la cual dio origen a la republica de la madre patria, la rusia sovietica. En esta revolución llega Vladímir Lenin quien lidero el partico bolchevique o el partido soviético, este partido comunista consiguio un gran poder entre la comunidad rusa varias promesas que le hicieron a dicha población:
+1. 
