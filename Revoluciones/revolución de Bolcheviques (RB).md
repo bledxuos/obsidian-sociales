@@ -51,7 +51,7 @@ Para el verano de 1917 con la continua inexistencia de acciones de parte del gob
 
 
 
-
+---
 
 [^1]: Son el consejo de trabajadores
 
