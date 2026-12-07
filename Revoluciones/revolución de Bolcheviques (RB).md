@@ -21,7 +21,7 @@ Con la caída del zar y el posicionamiento del partido bolchevique en el poder, 
 La idea del gobierno provisional era tenerlo de forma temporal por la abdicación del zar, para después formar a la *Asamblea Constituyente* y elegir a sus integrantes con el voto popular. Otro de los objetivos de dicho gobierno era solucionar los verdaderos problemas que tenia rusia (como prometieron) y resolver también los problemas que el gobierno del *zarista Nicolas II* no fue capaz de resolver.
 
 Este gobierno fue una montaña rusa en lo que respecta a su popularidad, ya que aunque fue el <font color="#9bbb59">primer gobierno en dar paso al voto femenino en Rusia</font> y reestableció el sistema de jurados, no fue mayormente bueno, puesto que:
-	1. No sabían si retirarse o no de la guerra,  generando una polarización dentro del gobierno y en la población, quienes protestaron frente al gobierno. Se tenían razones para no dejar la guerra, ua
+	1. No sabían si retirarse o no de la guerra,  generando una polarización dentro del gobierno y en la población, quienes protestaron frente al gobierno. Se tenían razones para no dejar la guerra, ya que no sabian como retir
 
 [^1]: Son el consejo de trabajadores
 
