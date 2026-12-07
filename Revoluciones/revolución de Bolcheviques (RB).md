@@ -1,4 +1,4 @@
-# Origen
+# Introducción
 El 7 de noviembre de 1917 sucedió la revolución bolchevique, la cual dio origen a la republica de la madre patria, la rusia soviética. En esta revolución llega Vladímir Lenin quien lidero el partico bolchevique o el partido soviético, este partido comunista consiguió un gran poder entre la comunidad rusa varias promesas que le hicieron a dicha población:
 1. Al llegar al poder iban a retirar a Rusia de la primera guerra mundial.
 2. Le iban a dar tierras a los campesinos.
