@@ -1,2 +1,2 @@
 # Origen
-El 7 de noviembre de 1917 s
+El 7 de noviembre de 1917 sucedio la revolu
