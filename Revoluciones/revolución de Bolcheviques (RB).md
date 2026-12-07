@@ -22,7 +22,7 @@ La idea del gobierno provisional era tenerlo de forma temporal por la abdicació
 
 Este gobierno fue una montaña rusa en lo que respecta a su popularidad, ya que aunque fue el <font color="#9bbb59">primer gobierno en dar paso al voto femenino en Rusia</font> y reestableció el sistema de jurados, no fue mayormente bueno, puesto que:
 	1. No sabían si retirarse o no de la guerra,  generando una polarización dentro del gobierno y en la población, quienes protestaron frente al gobierno. Se tenían razones para no dejar la guerra, ya que no sabían como retirarse o el momento mas adecuado, además, contemplaban el no retirarse ya que tenían que cumplir con sus tratados internacionales, tenían las expectativas de recibir recompensas del occidente o de cumplir con su sentido patriótico.
-	   Sin embargo, los resultados que vivia Rusia con la guerra eran bastante desfavorables
+	   Sin embargo, los resultados que vivia Rusia con la guerra eran bastante desfavorables, perjudic
 
 [^1]: Son el consejo de trabajadores
 
