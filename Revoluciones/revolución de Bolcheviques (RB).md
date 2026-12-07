@@ -11,6 +11,6 @@ Estas promesas que le hicieron a la población Rusa, mas el apoyo de la fuerza m
 Después de que los bolcheviques tomaron el poder cumplieron sus promesas de forma, proporcionando las tierras, la retirada de la guerra y encima el partido bolchevique paso a convertirse en el partido comunista y fue el único partido legal y que gobernaba el estado.
 
 ## El gobierno del *zar Nicolas II*
-El *zar Nicolas II* fue el gobernante del gobierno provisional, el cual es denominado así ya que dentro de poco se iban a tener unas elecciones generales para poder elegir sus futuros miembros de manera legitima... 
+El *zar Nicolas II* 
 
 [^1]: Son el consejo de trabajadores
