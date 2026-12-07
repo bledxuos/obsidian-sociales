@@ -45,6 +45,8 @@ Estos, al igual que los trabajadores, demostraron su descontento contra el gobie
 
 Pero lo que si hizo el gobierno fue exigirle al campo una cuota extra de grano para la guerra, que como consecuencia hizo que los campesinos empezaran a protestar aun mas, formando así sus propios comités, mismos que reemplazaron prácticamente a los tenia el gobierno (realmente se los saltaron).
 
+Para el 
+
 [^1]: Son el consejo de trabajadores
 
 [^2]: Gobernaban a Rusia desde 1613
