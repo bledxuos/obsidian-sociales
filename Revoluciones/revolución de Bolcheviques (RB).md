@@ -23,7 +23,7 @@ La idea del gobierno provisional era tenerlo de forma temporal por la abdicació
 Este gobierno fue una montaña rusa en lo que respecta a su popularidad, ya que aunque fue el <font color="#9bbb59">primer gobierno en dar paso al voto femenino en Rusia</font> y reestableció el sistema de jurados, no fue mayormente bueno, puesto que:
 	- No sabían si retirarse o no de la guerra,  generando una polarización dentro del gobierno y en la población, quienes protestaron frente al gobierno. Se tenían razones para no dejar la guerra, ya que no sabían como retirarse o el momento mas adecuado, además, contemplaban el no retirarse ya que tenían que cumplir con sus tratados internacionales, tenían las expectativas de recibir recompensas del occidente o de cumplir con su sentido patriótico.
 	  Sin embargo, los resultados que vivia Rusia con la guerra eran bastante desfavorables, perjudicando gravemente la economía rusa, genero mas de 2 millones de bajas y la población (proletariado, campesinos y soldados) marcharon en contra de seguir con la guerra, hasta que el 23 y 24 de abril de 1917 protestaron exigiendo la retirada de Rusia de la primera guerra.
-	  Por ultimo, al finaliza 
+	  Por ultimo, al retirarse de la 
 
 [^1]: Son el consejo de trabajadores
 
