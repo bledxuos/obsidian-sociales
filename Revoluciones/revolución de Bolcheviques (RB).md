@@ -39,7 +39,7 @@ Despues, en el mismo año, los sóviets empezaron a convocar huelgas por toda Ru
 - Bloquearon las vías de transporte y los abastecimientos de comida.
 Que para rematar, como se elimino el cuerpo policial del zar, los sóviets terminaron creando su propia milicia, siendo la única fuerza coercitiva que había en las calles...
 
-Entre el 16 al 20 de julio sucedió el evento *«las Jornadas de Julio»*, en las cuales hubieron manifestaciones en *Petrogrado* en contra de los ministros capitalistas que habian dentro del gobierno provisiona
+Entre el 16 al 20 de julio sucedió el evento *«las Jornadas de Julio»*, en las cuales hubieron manifestaciones en *Petrogrado* en contra de los ministros capitalistas que habian dentro del gobierno provisional, pero al igual que en
 
 
 [^1]: Son el consejo de trabajadores
