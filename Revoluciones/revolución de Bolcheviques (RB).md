@@ -43,7 +43,7 @@ Entre el 16 al 20 de julio sucedió el evento *«las Jornadas de Julio»*, en la
 ### Campesinos
 Estos, al igual que los trabajadores, demostraron su descontento contra el gobierno provisional debido a su inacción... Ya que el gobierno no proporciono tierras, aparte de que habían pocas para el cultivo, no se normalizaron normas que impulsen y ayuden a la agronomía ni habían normas para modernizar la agronomía. 
 
-Pero lo que si hizo el gobierno fue exigirle al campo una cuota extra de grano para la guerra, que como consecuencia hizo que los campesinos empezaran a protestar aun mas, formando así sus propios comités, mismos que reemplazaron prácticamente a los tenia el gobierno (realmente se los saltaron) 
+Pero lo que si hizo el gobierno fue exigirle al campo una cuota extra de grano para la guerra, que como consecuencia hizo que los campesinos empezaran a protestar aun mas, formando así sus propios comités, mismos que reemplazaron prácticamente a los tenia el gobierno (realmente se los saltaron).
 
 [^1]: Son el consejo de trabajadores
 
