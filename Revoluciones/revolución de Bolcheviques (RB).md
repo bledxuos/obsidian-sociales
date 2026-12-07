@@ -18,6 +18,8 @@ Todos esos problemas que tuvo la monarquía autocrática del zar termino generan
 ## El gobierno provisional
 Con la caída del zar y el posicionamiento del partido bolchevique en el poder, el 2 de marzo de 1917 con la abdicación del zar. Este gobierno contenía políticos socialistas moderados y liberales que sirvieron en la *Duma estatal*, el problema era que sus integrantes y las coaliciones inestables que tenia fueron elegidas de manera ilegitima (ni votaron por ellos), solamente tenían la aprobación de la clase media y alta y la aprobación de la [^4]iglesia ortodoxa rusa. 
 
+La 
+
 [^1]: Son el consejo de trabajadores
 
 [^2]: Gobernaban a Rusia desde 1613
