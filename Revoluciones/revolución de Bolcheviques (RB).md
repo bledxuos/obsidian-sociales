@@ -20,7 +20,7 @@ Con la caída del zar y el posicionamiento del partido bolchevique en el poder, 
 
 La idea del gobierno provisional era tenerlo de forma temporal por la abdicación del zar, para después formar a la *Asamblea Constituyente* y elegir a sus integrantes con el voto popular. Otro de los objetivos de dicho gobierno era solucionar los verdaderos problemas que tenia rusia (como prometieron) y resolver también los problemas que el gobierno del *zarista Nicolas II* no fue capaz de resolver.
 
-Este gobierno fue una montaña rusa en lo que respecta a su popularidad, ya que aunque fue el primer gobierno en dar paso al voto 
+Este gobierno fue una montaña rusa en lo que respecta a su popularidad, ya que aunque fue el primer gobierno en dar paso al voto femenino
 
 [^1]: Son el consejo de trabajadores
 
