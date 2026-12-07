@@ -30,9 +30,7 @@ Aunque el gobierno decidió seguir en la guerra, poco tiempo después, en junio 
 Durante el gobierno provisional hubieron mas marchas todavía, de las cuales estaban destacaban los empleados industriales, los agricultores y las fuerzas militares. En donde cada uno tuvo un papel importante dentro de las protestas:
 ### El proletariado
 Durante la crisis de primavera de 1917, ellos constituyeron varias *series de consejos de obreros demócratas* que se denominaron sóviets.
-Estos exigían una mayor seguridad en el trabajo, una [^5]reducción del horario laboral diario a 8 horas (de preferencia), pedían un salario mínimo asegurado y querían poder formar sindicatos de forma totalmente libre y sin restricciones.
-
-Los soviets 
+Estos exigían una mayor seguridad en el trabajo, una [^5]reducción del horario laboral diario a 8 horas (de preferencia), pedían un salario mínimo asegurado y querían poder formar sindicatos de forma totalmente libre y sin restricciones. 
 
 
 [^1]: Son el consejo de trabajadores
