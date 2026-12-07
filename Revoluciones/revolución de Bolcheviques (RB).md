@@ -56,7 +56,7 @@ Como resultado las deserciones aumentaron, las raciones de los soldados se reduj
 ## Las jugadas bolcheviques
 Los bolcheviques fueron quienes empezaron a tener en cuenta a las minorias, incluyendo a la población femenina, quitándole el limite de madre cuidadora de casa, integrandolas al mercado laboral y teniendo en cuenta sus peticiones de igualdad de derechos ante los hombres. Aparte, los bolcheviques, comandados por Vladímir Lenin, querian retirar a Rusia de la primera guerra con el fin de poder empezar su revolución (la de octubre), ya que para Lenin, el empezar dicha revolución requería de las dos manos, cosa que al estar en la guerra, no les permitía. Para garantizar aun mas su apoyo, pujaron a que al retirarse de la guerra se iba a estimular la economía, disminuiría los precios y ayudaría a tener un ambiente pacifico para poder tener la Asamblea Constituyente.
 
-Ellos sabían que a fuerzas necesitaban estar libres de la guerra ya que iban a tener la oposición de la clase media y alta, cosa que al estar dentro de la guerra, les impedia poder estar al 100% de sus capacidades para enfrentarla. Para terminar de asegurarse, ellos velaban por tener una sociedad mas justa donde el campesinado no fuese explotado por 
+Ellos sabían que a fuerzas necesitaban estar libres de la guerra ya que iban a tener la oposición de la clase media y alta, cosa que al estar dentro de la guerra, les impedia poder estar al 100% de sus capacidades para enfrentarla. Para terminar de asegurarse, ellos velaban por tener una sociedad mas justa donde el campesinado no fuese explotado por capitalistas y aristocratas
 
 
 
