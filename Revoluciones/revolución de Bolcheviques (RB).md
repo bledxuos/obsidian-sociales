@@ -51,7 +51,7 @@ En el mismo año (1917), los soldados tenían conformados sus propios sóviets, 
 
 Los sóviets de Petrogrado decretaron las ordenes # 1. y 2. Donde los soldados tenían que renunciar al sistema de jerarquía tradicional y debían ser los responsables de sus propias acciones. Los sóviets decidieron mantener las directrices asignadas a las fuerzas del orden, pero, cuando se aplicaron dichas ordenes, la estructura disciplinaria del ejercito Ruso colapso. Esto por la falta de confianza y lealtad en el estado, por las grandes perdidas que dio la guerra, las derrotas que sufrieron, la escasez de alimentos y las continuas protestas en contra del mismo. 
 
-Como resultado las deserciones aumentaron, las raciones de los soldados se redujeron a la mitad (4.000 cal a 2.000 cal) y según Lenin, l
+Como resultado las deserciones aumentaron, las raciones de los soldados se redujeron a la mitad (4.000 cal a 2.000 cal) y según Lenin, los soldados estaban desafiadno 
 
 
 
