@@ -41,4 +41,4 @@ Estos exigían una mayor seguridad en el trabajo, una [^5]reducción del horario
 
 [^4]: Les dieron el visto bueno ya que ellos se beneficiaron con la separación del estado - iglesia...
 
-[^5]: Curiosamente ell
+[^5]: Curiosamente el gobierno les dio un
