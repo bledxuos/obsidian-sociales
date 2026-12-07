@@ -4,4 +4,4 @@ El 7 de noviembre de 1917 sucedio la revolución bolchevique, la cual dio origen
 2. Le iban a dar tierras a los campesinos.
 3. Prometieron controlar la inflación e impulsar la economía.
 4. Iban a proporcionar una sociedad mas justa para todos.
-5. Mantenian bajo control a los 
+5. Mantenían bajo control a los 
