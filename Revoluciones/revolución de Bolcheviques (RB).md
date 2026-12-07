@@ -32,7 +32,7 @@ Durante el gobierno provisional hubieron mas marchas todavía, de las cuales est
 Durante la crisis de primavera de 1917, ellos constituyeron varias *series de consejos de obreros demócratas* que se denominaron sóviets.
 Estos exigían una mayor seguridad en el trabajo, una [^5]reducción del horario laboral diario a 8 horas (de preferencia), pedían un salario mínimo asegurado y querían poder formar sindicatos de forma totalmente libre y sin restricciones.
 
-
+Los soviets 
 
 
 [^1]: Son el consejo de trabajadores
