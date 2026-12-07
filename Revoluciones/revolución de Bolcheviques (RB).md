@@ -36,7 +36,8 @@ Debido a sus ideales y objetivos terminaron volviéndose en una fuerte oposició
 
 Despues, en el mismo año, los sóviets empezaron a convocar huelgas por toda Rusia, lo cual termino generando: 
 - Afectaciones en la producción industrial y armamentística. 
-- Bloquearon las vías de transporte y los abastecimientos de comida 
+- Bloquearon las vías de transporte y los abastecimientos de comida.
+Que para rematar, como se elimino el cuerpo policial del zar en 
 
 
 [^1]: Son el consejo de trabajadores
