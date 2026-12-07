@@ -47,7 +47,7 @@ Pero lo que si hizo el gobierno fue exigirle al campo una cuota extra de grano p
 
 Para el verano de 1917 con la continua inexistencia de acciones de parte del gobierno para el área rural, los campesinos hicieron una rebelión donde: se expropiaron tierras, se destruyeron las zonas de cultivo, acabaron con las tierras de los ricos y encima los terminaron linchando o matando. Frente a estas situaciones, el gobierno no supo como reaccionar, lo que termino generando que no hubiera una producción y distribución de alimentos, que termino ayudando a bajar aun mas la confianza con el gobierno provisional (principalmente en las grandes ciudades).
 ### Los soldados
-En el mismo año (1917), los soldados tenian conformados sus propios sóviets, donde cada batallon del ejercito estaba conformado por 2
+En el mismo año (1917), los soldados tenian conformados sus propios sóviets, donde cada batallon del ejercito estaba conformado por 250 hombres 
 
 
 
