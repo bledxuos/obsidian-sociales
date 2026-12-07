@@ -7,7 +7,7 @@ El 7 de noviembre de 1917 sucedió la revolución bolchevique, la cual dio orige
 5. Mantenían bajo control a los «[^1]sóviets» y solamente los bolcheviques podían intervenir en las marchas.
 6. Prometieron tener unas elecciones generales para elegir a los miembros de la *Asamblea Constituyente*.
 7. También prometieron cambios mas radicales e inmediatos que sus rivales lo mencheviques socialistas.
-Estas promesas que le hicieron a la población Rusa, mas el apoyo de la fuerza militar (*guardia roja*) y las estrategias fructíferas que emplearon en los medios de comunicación les permitió llevar acabo un golpe de estado contra el *zarirsta (zar) Nicolas II* (1894 - 1917), quien junto a su familia fue asesinada por los bolcheviques después de que hayan tomado el poder. 
+Estas promesas que le hicieron a la población Rusa, mas el apoyo de la fuerza militar (*guardia roja*) y las estrategias fructíferas que emplearon en los medios de comunicación les permitió llevar acabo un golpe de estado contra el *zar Nicolas II* (1894 - 1917), quien junto a su familia fue asesinada por los bolcheviques después de que hayan tomado el poder. 
 Después de que los bolcheviques tomaron el poder cumplieron sus promesas de forma, proporcionando las tierras, la retirada de la guerra y encima el partido bolchevique paso a convertirse en el partido comunista y fue el único partido legal y que gobernaba el estado.
 
 ## El gobierno del *zar Nicolas II*
