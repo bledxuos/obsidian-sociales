@@ -1,2 +1,2 @@
 # Origen
-El 7 de noviembre de 1917 sucedio la revolución bolche
+El 7 de noviembre de 1917 sucedio la revolución bolchevique, la cual 
