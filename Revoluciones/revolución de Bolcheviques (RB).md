@@ -12,4 +12,5 @@ Después de que los bolcheviques tomaron el poder cumplieron sus promesas de for
 
 ## El gobierno del zar Nicolas II
 
+
 [^1]: Son el consejo de trabajadores
