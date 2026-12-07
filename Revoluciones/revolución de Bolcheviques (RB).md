@@ -24,4 +24,4 @@ Con la caída del zar y el posicionamiento del partido bolchevique en el poder, 
 
 [^3]: Parlamento que se fundo en 1905.
 
-[^4]: Les dieron el visto bueno ya que ellos se beneficiaron
+[^4]: Les dieron el visto bueno ya que ellos se beneficiaron con la 
