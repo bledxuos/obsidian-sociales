@@ -16,7 +16,7 @@ El *zarista Nicolas II* era perteneciente a la dinastía *[^2]Romanov*, el cual 
 Todos esos problemas que tuvo la monarquía autocrática del zar termino generando un gran descontento en su población, lo que termino aplanado el camino para el partido bolchevique, permitiendo así su inminente caída y su ejecución.
 
 ## El gobierno provisional
-Con la caida del zar y la 
+Con la caida del zar y el posiciona
 
 [^1]: Son el consejo de trabajadores
 
