@@ -33,6 +33,8 @@ Durante la crisis de primavera de 1917, ellos constituyeron varias *series de co
 Estos exigían una mayor seguridad en el trabajo, una [^5]reducción del horario laboral diario a 8 horas (de preferencia), pedían un salario mínimo asegurado y querían poder formar sindicatos de forma totalmente libre y sin restricciones.
 
 
+
+
 [^1]: Son el consejo de trabajadores
 
 [^2]: Gobernaban a Rusia desde 1613
