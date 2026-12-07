@@ -17,4 +17,4 @@ El *zarista Nicolas II* era perteneciente a la dinastía *[^2]Romanov*, el cual 
 
 [^2]: Gobernaban a Rusia desde 1613
 
-[^3]: Parlamento que se funo en 1905
+[^3]: Parlamento que se fundo en 1905.
