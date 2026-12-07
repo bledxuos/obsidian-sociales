@@ -26,7 +26,7 @@ Este gobierno fue una montaña rusa en lo que respecta a su popularidad, ya que 
 	  Por ultimo, al retirarse de la guerra, iban a hacer las elecciones para la *Asamblea Constituyente* .
 Aunque el gobierno decidió seguir en la guerra, poco tiempo después, en junio del mismo año, la popularidad el gobierno provisional se fue en picada desde de que el primer ministro, *Alexander kerensky (1881 - 1970)* impulso una ofensiva que termino en un resultado catastrófico para Rusia...
 
-## Los soviets y el pueblo
+## Los Sóviets y el pueblo
 Durante el gobierno provisional hubieron mas marchas todavía, de las cuales estaban destacaban los empleados industriales, los agricultores y las fuerzas militares. En donde cada uno tuvo un papel importante dentro de las protestas:
 ### El proletariado
 Durante la crisis de primavera de 1917, ellos constituyeron varias *series de consejos de obreros demócratas* que se denominaron sóviets.
