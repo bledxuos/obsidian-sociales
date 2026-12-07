@@ -6,6 +6,6 @@ El 7 de noviembre de 1917 sucedio la revolución bolchevique, la cual dio origen
 4. Iban a proporcionar una sociedad mas justa para todos.
 5. Mantenían bajo control a los «[^1]sóviets» y solamente los bolcheviques podían intervenir en las marchas.
 6. Prometieron tener unas elecciones generales para elegir a los miembros de la *Asamblea Constituyente*.
-7. 
+7. También prometieron cambios mas radicales que sus rivales lo moncheviques
 
 [^1]: Son el consejo de trabajadores
