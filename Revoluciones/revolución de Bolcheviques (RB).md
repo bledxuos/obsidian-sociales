@@ -27,7 +27,7 @@ Este gobierno fue una montaña rusa en lo que respecta a su popularidad, ya que 
 Aunque el gobierno decidió seguir en la guerra, poco tiempo después, en junio del mismo año, la popularidad el gobierno provisional se fue en picada desde de que el primer ministro, *Alexander kerensky (1881 - 1970)* impulso una ofensiva que termino en un resultado catastrófico para Rusia...
 
 ## Los soviets y el pueblo
-Durante el gobierno provisional hubieron mas marchas todavia, de las cuales estaban destacaban los empleados indistriales, los agricultores y las fueraas
+Durante el gobierno provisional hubieron mas marchas todavia, de las cuales estaban destacaban los empleados indistriales, los agricultores y las fuerzas militares, 
 
 
 [^1]: Son el consejo de trabajadores
