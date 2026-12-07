@@ -11,6 +11,6 @@ Estas promesas que le hicieron a la población Rusa, mas el apoyo de la fuerza m
 Después de que los bolcheviques tomaron el poder cumplieron sus promesas de forma, proporcionando las tierras, la retirada de la guerra y encima el partido bolchevique paso a convertirse en el partido comunista y fue el único partido legal y que gobernaba el estado.
 
 ## El gobierno del *zar Nicolas II*
-El *zarista Nicolas II* era perteneciente a la dinastia  
+El *zarista Nicolas II* era perteneciente a la dinastia *Romanov* 
 
 [^1]: Son el consejo de trabajadores
