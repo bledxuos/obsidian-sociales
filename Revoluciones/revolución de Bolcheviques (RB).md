@@ -57,6 +57,7 @@ Como resultado las deserciones aumentaron, las raciones de los soldados se reduj
 
 
 
+
 ---
 
 [^1]: Son el consejo de trabajadores
