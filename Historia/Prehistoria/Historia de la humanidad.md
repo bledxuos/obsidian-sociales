@@ -18,7 +18,7 @@ Inicia con el **origen de la humanidad y termina con la creación de la escritur
 - Edad de metales
 Con inicio de la historia humana vemos como el hombre pasa de tener una organización de clan (unión familiar) a tener tribus (la unión de clanes), aumentando la cantidad poblacional que hay dentro de cada tribu, generando la necesidad de pasar del nomadismo al sedentarismo para pulir las actividades de caza y recolección con las actividades de ganadería y agricultura.
 ### Edad de piedra (2'500.000 años a 3.000 años)
-Se le denomino así ya que la piedra fue la materia prima que se usaba en ese entonces para fabricar cualquier tipo de herramienta, desde hachas hasta puntas de lanza, permitiendole una mayor versatilidad 
+Se le denomino así ya que la piedra fue la materia prima que se usaba en ese entonces para fabricar cualquier tipo de herramienta, desde hachas hasta puntas de lanza, permitiendole una mayor versatilidad al hombre para que pueda caza
 ### Edad Antigua
 Inicia con el invento de la escritura y termina con la caída del Imperio romano de Occidente.
 
