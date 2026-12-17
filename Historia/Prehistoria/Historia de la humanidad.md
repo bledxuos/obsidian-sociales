@@ -20,7 +20,7 @@ Con inicio de la historia humana vemos como el hombre pasa de tener una organiza
 ### Edad de piedra (2'500.000 años a 3.000 años)
 Se le denomino así ya que la piedra fue la materia prima que se usaba en ese entonces para fabricar cualquier tipo de herramienta, desde hachas hasta puntas de lanza, permitiéndole una mayor versatilidad al hombre para que pueda cazar mas efectivamente, destripar a sus presas, defenderse, etc.
 
-Dentro de la ed
+Dentro de la edad de piedra se tienen 3 sub eta
 ### Edad Antigua
 Inicia con el invento de la escritura y termina con la caída del Imperio romano de Occidente.
 
