@@ -6,8 +6,8 @@
    4. Civilización Romana
    5. Civilizaciones China e India
 Historia Medieval
-2.1 invasiones barbaras
-2.2 la expansión del Islam
+invasiones barbaras
+la expansión del Islam
 2.3 Sistema economico y político de la edad
 media: feudalismo
 2.4 Oscurantismo: Cruzadas Siglo XI-XIII
