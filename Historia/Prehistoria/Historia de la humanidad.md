@@ -1,7 +1,7 @@
 # Inicio
 
 # Edades
-¿Qué es la historia?  Es la rama de las ciencias sociales que se encarga de estudiar por medio de aproximaciones o probabilidades la historia de la humanidad, desde: Como nos organizábamos antes, las culturas que habían, las disputas e invenciones que han mar
+¿Qué es la historia?  Es la rama de las ciencias sociales que se encarga de estudiar por medio de aproximaciones o probabilidades la historia de la humanidad, desde: Como nos organizábamos antes, las culturas que habían, las disputas e invenciones que han marcado un antes y despu
 ## Prehistoria
 Inicia con el origen de la humanidad y termina con la creación de la escritura.
 
