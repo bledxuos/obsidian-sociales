@@ -3,7 +3,8 @@
    1.1 Prehistoria
    1.2 Civilizaciones fluviales
    Civilización Helenística
-   Civilización Romanacivilizaciones importantes : china e
+   Civilización Romana
+   Civilizaciones importantes : china e
 india
 3. Historia Medieval
 2.1 invasiones barbaras
