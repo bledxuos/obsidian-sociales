@@ -42,7 +42,8 @@ Inicia con la caída del Imperio romano de Oriente (Siglo XV) y termina con la R
 
 ---
 ## Edad Contemporánea
-Inicia con la Revolución Francesa y aún no ha terminado.
+Inicia con la Revolución Francesa y aún no ha terminado. Esta contiene lo que es:
+- Revolucion gloriosa (1886)
 
 ---
 
