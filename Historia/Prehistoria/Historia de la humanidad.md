@@ -34,7 +34,7 @@ Inicia con el invento de la escritura (3.500 a.C.) y termina con la caída del I
 
 ---
 ## Edad Media
-Inicia con la caída del Imperio romano de Occidente y termina con la caída del Imperio romano de Oriente (caída de Constantinopla o caída de Bizancio). Durante esta edad tenemos las invasiones a Constantinopla por parte de los Turcos Otomanos (1453)
+Inicia con la caída del Imperio romano de Occidente y termina con la caída del Imperio romano de Oriente (caída de Constantinopla o caída de Bizancio). Durante esta edad tenemos las invasiones a Constantinopla por parte de los Turcos Otomanos (año 1453), el descu
 
 ## Edad Moderna
 Inicia con la caída del Imperio romano de Oriente y termina con la Revolución Francesa.
