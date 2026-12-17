@@ -4,9 +4,8 @@
    1.2 Civilizaciones fluviales
    Civilización Helenística
    Civilización Romana
-   Civilizaciones importantes : china e
-india
-3. Historia Medieval
+   Civilizaciones China e india
+2. Historia Medieval
 2.1 invasiones barbaras
 2.2 la expansión del Islam
 2.3 Sistema economico y político de la edad
