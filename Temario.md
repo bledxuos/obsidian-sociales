@@ -38,9 +38,8 @@
 ---
 # Geografía
 1. Cartografía y demografía
-1.1 Cartografía
-1.2 Coordenadas geográficas
-1.3 Geografía física
+Cartografía
+Coordenadas geográficasGeografía física
 1.4 Capas del planeta tierra
 1.5 Formación del relieve
 1.6 Clima y el estado del tiempo
