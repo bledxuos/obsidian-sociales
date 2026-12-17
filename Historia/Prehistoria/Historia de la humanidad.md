@@ -11,7 +11,7 @@ Inicia con el origen de la humanidad y termina con la creación de la escritura,
 - Prehistoria
 - Edad de piedra
 - Civilizaciones fluviales
-- 
+- Eneolitico
 - Grecia y Roma
 - Edad media
 - Los musulmanes
