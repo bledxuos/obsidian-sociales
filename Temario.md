@@ -34,5 +34,6 @@
 
  Descubrimiento, conquista y colonia
  Colombia Siglo XIX- independencia y patria
-boConstituciones y guerras de los mil dias
+boba
+Constituciones y guerras de los mil dias
 6.4 Bipartidismo y la violencia
