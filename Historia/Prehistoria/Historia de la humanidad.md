@@ -47,7 +47,7 @@ Inicia con la Revolución Francesa y aún no ha terminado. Esta contiene lo que 
 - Revolución gloriosa (1688).
 - Guerras de independencia en America (1776-1898)
 - Guerras Napoleonicas.
-- Primera 
+- Primera y segunda guerra mundial
 
 ---
 
