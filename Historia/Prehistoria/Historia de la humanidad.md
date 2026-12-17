@@ -41,7 +41,6 @@ Inicia con la caída del Imperio romano de Occidente y termina con la caída del
 Inicia con la caída del Imperio romano de Oriente (Siglo XV) y termina con la Revolución Francesa(1789) o según otras teorías, termina con la invención de la maquina de vapor por parte de watt en 1776. Aquí esta el nacimiento de las naciones en Europa y la burguesía toma el poder económico y político. 
 
 ---
-
 ## Edad Contemporánea
 Inicia con la Revolución Francesa y aún no ha terminado.
 
