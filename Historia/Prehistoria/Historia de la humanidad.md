@@ -1,7 +1,7 @@
 # Inicio
 
 # Edades
-¿Qué es la historia?
+¿Qué es la historia?  Es la rama de las ciencias sociales que
 ## Prehistoria
 Inicia con el origen de la humanidad y termina con la creación de la escritura.
 
