@@ -12,7 +12,7 @@ Inicia con el origen de la humanidad y termina con la creación de la escritura,
 - Civilizaciones fluviales
 - Grecia y Roma
 - Edad media
-- Los musulmane
+- Los musulmanes
 
 ### Edad Antigua
 Inicia con el invento de la escritura y termina con la caída del Imperio romano de Occidente.
