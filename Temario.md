@@ -5,7 +5,7 @@
    3. Civilización Helenística
    4. Civilización Romana
    5. Civilizaciones China e India
- Historia Medieval
+   Historia Medieval
 2.1 invasiones barbaras
 2.2 la expansión del Islam
 2.3 Sistema economico y político de la edad
