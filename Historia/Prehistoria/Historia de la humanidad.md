@@ -27,6 +27,7 @@ Dentro de la edad de piedra se tienen 3 sub etapas:
 4. Eneolítico (4.000 a 2.200 a.C.): Al igual que con el mesolítico fue una transición del neo a la "edad de los metales", donde destacadamente se inicio la extracción de metales como el cobre, bronce y oro y se empiezan a trabajar con ellos, dándonos así, la segunda revolución dentro del periodo "Calcolítico". Además, se genero el mercado a larga distancia, generando rutas comerciales extensas y se crean las primeras clases sociales junto con la propiedad privada, desapareciendo la sociedad igualitaria del Neolítico.
 ### Edad de los metales
 Con esta edad, los metales desplazan a la piedra, empezando con la fundición de los metales y las aleaciones usando el cobre, permitiendo mejorar aun mas las herramientas del hombre en relación al metal, se mejora la cerámica y se crea la orfebrería. Después de unos siglos, llega el hierro para continuar ayudando al humano.
+
 ---
 ### Edad Antigua
 Inicia con el invento de la escritura y termina con la caída del Imperio romano de Occidente.
