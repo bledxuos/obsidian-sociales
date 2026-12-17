@@ -12,5 +12,5 @@ Sistema economico y político de la edad
 media: feudalismo
 Oscurantismo: Cruzadas Siglo XI-XIII Final edad media: S.XV-XVI- Constantinopla
  Final edad media: S.XV-XVI- Viajes de colón
-2.7 Final edad media: S.XV-XVI- Reforma
+Final edad media: S.XV-XVI- Reforma
 protestante
