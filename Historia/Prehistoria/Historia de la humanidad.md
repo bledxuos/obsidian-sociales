@@ -38,7 +38,7 @@ Inicia con la caída del Imperio romano de Occidente y termina con la caída del
 
 ---
 ## Edad Moderna
-Inicia con la caída del Imperio romano de Oriente (Siglo XV) y termina con la Revolución Francesa(1789). Aquí esta el nacimiento de las naciones en Europa y la burguesía toma el poder económico y político. 
+Inicia con la caída del Imperio romano de Oriente (Siglo XV) y termina con la Revolución Francesa(1789) o según otras teorias,. Aquí esta el nacimiento de las naciones en Europa y la burguesía toma el poder económico y político. 
 
 ## Edad Contemporánea
 Inicia con la Revolución Francesa y aún no ha terminado.
