@@ -1,7 +1,7 @@
 # Historia
 1. Historia antigua
    1.1 Prehistoria
-2. 1.2 Civilizaciones fluviales
+   1.2 Civilizaciones fluviales
 1.3 Civilización Helenística{
 1.4 Civilización Romana
 1.5 Otras civilizaciones importantes : china e
