@@ -8,8 +8,7 @@
 Historia Medieval
 invasiones barbaras
 la expansión del Islam
-Sistema economico y político de la edad
-media: feudalismo
+Sistema economico y político de la edad media: feudalismo
 Oscurantismo: Cruzadas Siglo XI-XIII Final edad media: S.XV-XVI- Constantinopla
  Final edad media: S.XV-XVI- Viajes de colón
 Final edad media: S.XV-XVI- Reforma
