@@ -30,7 +30,7 @@
    - Virreinatos
    - Virreinato de nueva granada
    - Insurrección de los comuneros
-1. Historia de Colombia
+6. Historia de Colombia
    - Descubrimiento, conquista y colonia
    - Colombia Siglo XIX- independencia y patria boba
    - Constituciones y guerras de los mil días
