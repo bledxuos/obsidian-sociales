@@ -51,7 +51,7 @@ Inicia con la Revolución Francesa y aún no ha terminado. Esta contiene lo que 
 También incluye el desarrollo del socialismo y democracias modernas, que dio fin a los estados absolutistas.
 ## Edad postmoderna
 Se dice que esta edad inicia en la década de los 60 del siglo XX, la cual tiene varias características como:
-- Guerra fría y la caída del muro de Berlín.
+- Guerra fría y la caída del muro de Berlín (1898.
 - La gran crisis de los paradigmas ideológicos (los que dieron paso a la modernidad).
 - Globalización, donde se dio origen a nuevos procesos políticos y culturales nuevos.
 - 
