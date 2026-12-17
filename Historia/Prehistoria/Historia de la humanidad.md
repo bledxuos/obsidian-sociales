@@ -7,7 +7,7 @@ El concepto de historia fue empezado a usar en el siglo v con Heródoto, el cual
 # Edades
 
 ## Prehistoria
-Inicia con el origen de la humanidad y termina con la creación de la escritura, estando desde el 100.000 a.C. hasta el siglo XV d.C. Incluye los periodos: 
+Inicia con el **origen de la humanidad y termina con la creación de la escritura**, estando desde el 100.000 a.C. hasta el siglo XV d.C. Incluye los periodos: 
 - Prehistoria
 - Edad de piedra
 - Civilizaciones fluviales
