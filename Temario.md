@@ -36,4 +36,17 @@
    - Constituciones y guerras de los mil días
    - Bipartidismo y la violencia
 ---
-# Geografia
+# Geografía
+1. Cartografía y demografía
+1.1 Cartografía
+1.2 Coordenadas geográficas
+1.3 Geografía física
+1.4 Capas del planeta tierra
+1.5 Formación del relieve
+1.6 Clima y el estado del tiempo
+1.7 Demografía
+2. Geografía general de los continentes
+2.1 América: Capitales y ubicaciones
+2.2 Europa: Capitales y ubicaciones
+2.3 Africa: Capitales y ubicaciones
+2.4 Antartida: Capitales y ubicaciones
