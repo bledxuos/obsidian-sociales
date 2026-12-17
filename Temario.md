@@ -18,19 +18,19 @@
    - Revoluciones burguesas
    - Liberalismo y sistemas políticos
    - La ilustración
-1. Historia contemporánea
+4. Historia contemporánea
    - Napoleon Bonaparte
    - Revolucion industrial
    - Primera guerra mundial
    - Crisis del 29
    - Revoluciónde octubre (Rusia)
    - Segunda guerra mundial
-1. Historia de nueva Colombia
+5. Historia de nueva Colombia
    - Alonso de Ojeda
    - Virreinatos
    - Virreinato de nueva granada
    - Insurrecion de los comuneros
-1. Historia de Colombia
+6. Historia de Colombia
    - Descubrimiento, conquista y colonia
    - Colombia Siglo XIX- independencia y patria boba
    - Constituciones y guerras de los mil dias
