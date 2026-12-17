@@ -1,4 +1,4 @@
-<p align="right">*Todos los días se hace historia y todos los días una historia comienza y una historia termina. Nosotros somos historia viviente.* - Nova preun</p>
+<p align="right"> *Todos los días se hace historia y todos los días una historia comienza y una historia termina. Nosotros somos historia viviente.* - Nova preun</p>
 # Inicio
 
 # Edades
