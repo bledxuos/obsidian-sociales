@@ -10,7 +10,7 @@ invasiones barbaras
 la expansión del Islam
 Sistema economico y político de la edad
 media: feudalismo
-Oscurantismo: Cruzadas Siglo XI-XIIIFinal edad media: S.XV-XVI- Constantinopla
-2.6 Final edad media: S.XV-XVI- Viajes de colón
+Oscurantismo: Cruzadas Siglo XI-XIII Final edad media: S.XV-XVI- Constantinopla
+ Final edad media: S.XV-XVI- Viajes de colón
 2.7 Final edad media: S.XV-XVI- Reforma
 protestante
