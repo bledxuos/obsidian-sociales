@@ -10,7 +10,7 @@ El concepto de historia fue empezado a usar en el siglo v con Heródoto, el cual
 Inicia con el origen de la humanidad y termina con la creación de la escritura, estando desde el 100.000 a.C. hasta el siglo XV d.C. Incluye los periodos: 
 - Prehistoria
 - Civilizaciones fluviales
-- Grecia
+- Grecia, Roma 
 
 ### Edad Antigua
 Inicia con el invento de la escritura y termina con la caída del Imperio romano de Occidente.
