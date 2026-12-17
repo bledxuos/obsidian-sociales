@@ -48,7 +48,7 @@ Inicia con la Revolución Francesa y aún no ha terminado. Esta contiene lo que 
 - Guerras de independencia en America (1776-1898).
 - Guerras Napoleónicas.
 - Primera y segunda guerra mundial.
-También incluye el desarrollo del socialismo y la paa
+También incluye el desarrollo del socialismo y democracias modernas. 
 
 ---
 
