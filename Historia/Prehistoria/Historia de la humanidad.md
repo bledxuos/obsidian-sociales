@@ -16,7 +16,7 @@ Inicia con el **origen de la humanidad y termina con la creación de la escritur
 - Edad media
 - Los musulmanes
 - Edad de metales
-
+Con esta 
 ### Edad Antigua
 Inicia con el invento de la escritura y termina con la caída del Imperio romano de Occidente.
 
