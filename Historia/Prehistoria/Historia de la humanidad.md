@@ -50,7 +50,8 @@ Inicia con la Revolución Francesa y aún no ha terminado. Esta contiene lo que 
 - Primera y segunda guerra mundial.
 También incluye el desarrollo del socialismo y democracias modernas, que dio fin a los estados absolutistas.
 ## Edad postmoderna
-Se dice que esta edad inicia en la década de los 60 del siglo XX, la cual tiene varias carace
+Se dice que esta edad inicia en la década de los 60 del siglo XX, la cual tiene varias caracteristicas como:
+- Guerra f
 
 ---
 
