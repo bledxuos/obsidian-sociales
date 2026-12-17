@@ -1,4 +1,4 @@
-Todos los días se hace historia y todos los días una historia comienza y una historia termina
+Todos los días se hace historia y todos los días una historia comienza y una historia termina. Nosotros somos historia vivient4e
 # Inicio
 
 # Edades
