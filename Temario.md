@@ -1,11 +1,11 @@
 # Historia
 1. Historia antigua
    2. Prehistoria
-      3. Civilizaciones fluviales
-   3. Civilización Helenística
-   4. Civilización Romana
-   5. Civilizaciones China e India
-6. Historia Medieval
+   3. Civilizaciones fluviales
+   4. Civilización Helenística
+   5. Civilización Romana
+   6. Civilizaciones China e India
+7. Historia Medieval
 2.1 invasiones barbaras
 2.2 la expansión del Islam
 2.3 Sistema economico y político de la edad
