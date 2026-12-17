@@ -26,12 +26,10 @@
    Revoluciónde octubre (Rusia)
    Segunda guerra mundial
 5. Historia de nueva Colombia
-
-5.1 Alonso de Ojeda
-5.2 Virreinatos
-5.3 Virreinato de nueva granada
-5.4 Insurrecion de los comuneros
-6.Historia de Colombia
+ Alonso de Ojeda
+ Virreinatos
+ Virreinato de nueva granada
+5.46.Historia de Colombia
 
 6.1 Descubrimiento, conquista y colonia
 6.2 Colombia Siglo XIX- independencia y patria
