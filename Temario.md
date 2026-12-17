@@ -32,8 +32,8 @@
    Insurrecion de los comuneros
 6.Historia de Colombia
 
-6.1 Descubrimiento, conquista y colonia
-6.2 Colombia Siglo XIX- independencia y patria
+ Descubrimiento, conquista y colonia
+ Colombia Siglo XIX- independencia y patria
 boba
 6.3 Constituciones y guerras de los mil dias
 6.4 Bipartidismo y la violencia
