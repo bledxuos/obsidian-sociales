@@ -1,8 +1,8 @@
 > [[ "Todos los días se hace historia y todos los días una historia comienza y una historia termina. Nosotros somos historia viviente." ]] - Nova preun
 # Inicio
-
-# Edades
 ¿Qué es la historia?  Es la rama de las *ciencias sociales* que se encarga de estudiar por medio de aproximaciones o probabilidades la historia de la humanidad, desde: Como nos organizábamos antes, las culturas que habían, las disputas e invenciones que han marcado un antes y después dentro de la humanidad (revoluciones por ejemplo).
+# Edades
+
 ## Prehistoria
 Inicia con el origen de la humanidad y termina con la creación de la escritura.
 
