@@ -1,7 +1,7 @@
 # Inicio
 
 # Edades
-
+¿Qué es la historia?
 ## Prehistoria
 Inicia con el origen de la humanidad y termina con la creación de la escritura.
 
