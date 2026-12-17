@@ -14,23 +14,23 @@
    - Final edad media: S.XV-XVI- Viajes de colón
    - Final edad media: S.XV-XVI- Reforma protestante
 3. Historia moderna
-   Renacimiento
-   Revoluciones burguesas
-   Liberalismo y sistemas políticos
-   La ilustración
-4. Historia contemporánea
+   - Renacimiento
+   - Revoluciones burguesas
+   - Liberalismo y sistemas políticos
+   - La ilustración
+1. Historia contemporánea
    Napoleon Bonaparte
    Revolucion industrial
    Primera guerra mundial
    Crisis del 29
    Revoluciónde octubre (Rusia)
    Segunda guerra mundial
-5. Historia de nueva Colombia
+2. Historia de nueva Colombia
    Alonso de Ojeda
    Virreinatos
    Virreinato de nueva granada
    Insurrecion de los comuneros
-6. Historia de Colombia
+3. Historia de Colombia
    Descubrimiento, conquista y colonia
    Colombia Siglo XIX- independencia y patria boba
    Constituciones y guerras de los mil dias
