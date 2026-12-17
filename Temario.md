@@ -41,8 +41,8 @@
    Cartografía
    Coordenadas geográficas
    Geografía física
-Capas del planeta tierra
-Formación del relieve
+   Capas del planeta tierra
+   Formación del relieve
  Clima y el estado del tiempo
 Demografía
 2. Geografía general de los continentes
