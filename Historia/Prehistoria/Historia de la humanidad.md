@@ -22,7 +22,7 @@ Se le denomino así ya que la piedra fue la materia prima que se usaba en ese en
 
 Dentro de la edad de piedra se tienen 3 sub etapas:
 1. Paleolítico: Este periodo se considera el mas longevo dentro de la existencia humana en la tierra, ya que el humano vivía dentro de cuevas, cazaba y recolectaba sus bienes. Fabricaba sus herramientas (con piedra o huesos) por medio de golpes con los cuales le daba forma adecuada según la necesidad, haciendo que este periodo tenga el apodo "piedra tallada".
-2. Meso
+2. Mesolítico: 
 ### Edad Antigua
 Inicia con el invento de la escritura y termina con la caída del Imperio romano de Occidente.
 
