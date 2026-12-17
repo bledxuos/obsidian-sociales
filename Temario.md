@@ -1,5 +1,5 @@
 # Historia
- Historia antigua
+ 1. Historia antigua
    - Prehistoria
    - Civilizaciones fluviales
    - Civilización Helenística
