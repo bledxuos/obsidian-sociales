@@ -21,7 +21,7 @@ Con inicio de la historia humana vemos como el hombre pasa de tener una organiza
 Se le denomino así ya que la piedra fue la materia prima que se usaba en ese entonces para fabricar cualquier tipo de herramienta, desde hachas hasta puntas de lanza, permitiéndole una mayor versatilidad al hombre para que pueda cazar mas efectivamente, destripar a sus presas, defenderse, etc.
 
 Dentro de la edad de piedra se tienen 3 sub etapas:
-1. Paleolítico (2'500.000 años a 10.000 a): Este periodo se considera el mas longevo dentro de la existencia humana en la tierra, ya que el humano vivía dentro de cuevas, cazaba y recolectaba sus bienes. Fabricaba sus herramientas (con piedra o huesos) por medio de golpes con los cuales le daba forma adecuada según la necesidad, haciendo que este periodo tenga el apodo "piedra tallada".
+1. Paleolítico (2'500.000 años a 10.000 años): Este periodo se considera el mas longevo dentro de la existencia humana en la tierra, ya que el humano vivía dentro de cuevas, cazaba y recolectaba sus bienes. Fabricaba sus herramientas (con piedra o huesos) por medio de golpes con los cuales le daba forma adecuada según la necesidad, haciendo que este periodo tenga el apodo "piedra tallada".
 2. Mesolítico: 
 3. Neolítico:
 ### Edad Antigua
