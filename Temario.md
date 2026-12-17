@@ -29,9 +29,9 @@
    - Alonso de Ojeda
    - Virreinatos
    - Virreinato de nueva granada
-   - Insurrecion de los comuneros
-6. Historia de Colombia
+   - Insurrección de los comuneros
+1. Historia de Colombia
    - Descubrimiento, conquista y colonia
    - Colombia Siglo XIX- independencia y patria boba
-   - Constituciones y guerras de los mil dias
+   - Constituciones y guerras de los mil días
    - Bipartidismo y la violencia
