@@ -49,8 +49,8 @@ Inicia con la Revolución Francesa y aún no ha terminado. Esta contiene lo que 
 - Guerras Napoleónicas.
 - Primera y segunda guerra mundial.
 También incluye el desarrollo del socialismo y democracias modernas, que dio fin a los estados absolutistas.
-### Edad postmoderna
-	
+## Edad postmoderna
+
 
 ---
 
