@@ -11,10 +11,11 @@ Inicia con el origen de la humanidad y termina con la creación de la escritura,
 - Prehistoria
 - Edad de piedra
 - Civilizaciones fluviales
-- Eneolitico
+- Eneolítico
 - Grecia y Roma
 - Edad media
 - Los musulmanes
+- Edad de metales
 
 ### Edad Antigua
 Inicia con el invento de la escritura y termina con la caída del Imperio romano de Occidente.
