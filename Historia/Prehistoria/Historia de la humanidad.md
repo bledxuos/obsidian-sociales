@@ -1,4 +1,4 @@
-Todos los dias nace una nueva historia y todos los dias termina una 
+Todos los días se hace una historia
 # Inicio
 
 # Edades
