@@ -17,7 +17,7 @@
 Renacimiento
  Revoluciones burguesas
 Liberalismo y sistemas políticos
-3.4 La ilustración
+ La ilustración
 4. Historia contemporánea
 4.1 Napoleon Bonaparte
 4.2 Revolucion industrial
