@@ -54,7 +54,7 @@ Se dice que esta edad inicia en la década de los 60 del siglo XX, la cual tiene
 - Guerra fría y la caída del muro de Berlín (1989).
 - La gran crisis de los paradigmas ideológicos (los que dieron paso a la modernidad).
 - Globalización, donde se dio origen a nuevos procesos políticos y culturales nuevos.
-- 
+- Nacimiento de internet en 1929
 
 ---
 
