@@ -19,11 +19,11 @@
    Liberalismo y sistemas políticos
    La ilustración
 4. Historia contemporánea
-4.1 Napoleon Bonaparte
-4.2 Revolucion industrial
-4.3 Primera guerra mundial
-4.4 Crisis del 29
-4.5 Revoluciónde octubre (Rusia)
+ Napoleon Bonaparte
+Revolucion industrial
+Primera guerra mundial
+Crisis del 29
+ Revoluciónde octubre (Rusia)
 4.6 Segunda guerra mundial
 5. Historia de nueva Colombia
 
