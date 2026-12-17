@@ -32,6 +32,6 @@
    Insurrecion de los comuneros
 6. Historia de Colombia
    Descubrimiento, conquista y colonia
-7. Colombia Siglo XIX- independencia y patria boba
-Constituciones y guerras de los mil dias
-6.4 Bipartidismo y la violencia
+   Colombia Siglo XIX- independencia y patria boba
+   Constituciones y guerras de los mil dias
+Bipartidismo y la violencia
