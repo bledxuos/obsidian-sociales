@@ -19,18 +19,18 @@
    - Liberalismo y sistemas políticos
    - La ilustración
 1. Historia contemporánea
-   Napoleon Bonaparte
-   Revolucion industrial
-   Primera guerra mundial
-   Crisis del 29
-   Revoluciónde octubre (Rusia)
-   Segunda guerra mundial
-2. Historia de nueva Colombia
+   - Napoleon Bonaparte
+   - Revolucion industrial
+   - Primera guerra mundial
+   - Crisis del 29
+   - Revoluciónde octubre (Rusia)
+   - Segunda guerra mundial
+1. Historia de nueva Colombia
    Alonso de Ojeda
    Virreinatos
    Virreinato de nueva granada
    Insurrecion de los comuneros
-3. Historia de Colombia
+2. Historia de Colombia
    Descubrimiento, conquista y colonia
    Colombia Siglo XIX- independencia y patria boba
    Constituciones y guerras de los mil dias
