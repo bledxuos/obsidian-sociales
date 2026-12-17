@@ -24,7 +24,7 @@
    Primera guerra mundial
    Crisis del 29
    Revoluciónde octubre (Rusia)
-Segunda guerra mundial
+   Segunda guerra mundial
 5. Historia de nueva Colombia
 
 5.1 Alonso de Ojeda
