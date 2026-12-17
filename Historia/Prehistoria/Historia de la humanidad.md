@@ -1,4 +1,4 @@
-Todos los días se hace historia y todos los días una historia comienza y 
+Todos los días se hace historia y todos los días una historia comienza y una historia termina
 # Inicio
 
 # Edades
