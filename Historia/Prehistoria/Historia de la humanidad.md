@@ -1,7 +1,7 @@
 > [[ "Todos los días se hace historia y todos los días una historia comienza y una historia termina. Nosotros somos historia viviente." ]] - Nova preun
 # Inicio
 ¿Qué es la historia?  Es la rama de las *ciencias sociales* que se encarga de estudiar por medio de aproximaciones o probabilidades la historia de la humanidad, desde: Como nos organizábamos antes, las culturas que habían, las disputas e invenciones que han marcado un antes y después dentro de la humanidad (revoluciones por ejemplo).
-Junto a la historia tenemos el tiempo, el cual es considerado como una "cuarta dimensión" (Stephen hawknings)
+Junto a la historia tenemos el tiempo, el cual es considerado como una "cuarta dimensión" (Stephen Hawking)
 # Edades
 
 ## Prehistoria
