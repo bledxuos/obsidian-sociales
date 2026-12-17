@@ -45,7 +45,7 @@ Inicia con la caída del Imperio romano de Oriente (Siglo XV) y termina con la R
 Inicia con la Revolución Francesa y aún no ha terminado. Esta contiene lo que es:
 - Revolución Francesa  (1789)
 - Revolución gloriosa (1688).
-- Guerras de independencia en America (1776-1789)
+- Guerras de independencia en America (1776-1898)
 
 ---
 
