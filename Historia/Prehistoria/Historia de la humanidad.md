@@ -3,7 +3,7 @@
 ¿Qué es la historia?  Es la rama de las *ciencias sociales* que se encarga de estudiar por medio de aproximaciones o probabilidades la historia de la humanidad, desde: Como nos organizábamos antes, las culturas que habían, las disputas e invenciones que han marcado un antes y después dentro de la humanidad (revoluciones por ejemplo).
 Junto a la historia tenemos el tiempo, el cual es considerado como una "cuarta dimensión" (Stephen Hawking - 2010) que dentro de su existencia contiene los sucesos del hombre, permitiendo organizar dichos sucesos históricos cronológicamente, habilitando la posibilidad de dividirlos por medio de episodios, capítulos o edades.
 
-El concepto de historia fue empezado a usar en el siglo v con Heródoto, el cual emepzo a escribir sus "i$\sigma\tau\rho$o  
+El concepto de historia fue empezado a usar en el siglo v con Heródoto, el cual emepzo a escribir sus "i$\sigma\tau$o$\rho$  
 historíai" traducido al castellano como "Historias"
 # Edades
 
