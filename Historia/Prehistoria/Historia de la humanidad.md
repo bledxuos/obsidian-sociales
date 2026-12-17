@@ -52,7 +52,7 @@ También incluye el desarrollo del socialismo y democracias modernas, que dio fi
 ## Edad postmoderna
 Se dice que esta edad inicia en la década de los 60 del siglo XX, la cual tiene varias características como:
 - Guerra fría y la caída del muro de Berlín.
-- La gran crisis de los parad
+- La gran crisis de los paradigmas ideológicos 
 
 ---
 
