@@ -13,19 +13,19 @@
    - Final edad media: S.XV-XVI- Constantinopla
    - Final edad media: S.XV-XVI- Viajes de colón
    - Final edad media: S.XV-XVI- Reforma protestante
-1. Historia moderna
+2. Historia moderna
    Renacimiento
    Revoluciones burguesas
 Liberalismo y sistemas políticos
  La ilustración
-2. Historia contemporánea
+3. Historia contemporánea
 4.1 Napoleon Bonaparte
 4.2 Revolucion industrial
 4.3 Primera guerra mundial
 4.4 Crisis del 29
 4.5 Revoluciónde octubre (Rusia)
 4.6 Segunda guerra mundial
-3. Historia de nueva Colombia
+4. Historia de nueva Colombia
 
 5.1 Alonso de Ojeda
 5.2 Virreinatos
