@@ -21,9 +21,9 @@
 4. Historia contemporánea
    Napoleon Bonaparte
    Revolucion industrial
-Primera guerra mundial
-Crisis del 29
- Revoluciónde octubre (Rusia)
+   Primera guerra mundial
+   Crisis del 29
+   Revoluciónde octubre (Rusia)
 Segunda guerra mundial
 5. Historia de nueva Colombia
 
