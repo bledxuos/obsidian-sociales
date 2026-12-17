@@ -27,9 +27,9 @@
    Segunda guerra mundial
 5. Historia de nueva Colombia
    Alonso de Ojeda
- Virreinatos
- Virreinato de nueva granada
- Insurrecion de los comuneros
+   Virreinatos
+   Virreinato de nueva granada
+   Insurrecion de los comuneros
 6.Historia de Colombia
 
 6.1 Descubrimiento, conquista y colonia
