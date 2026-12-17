@@ -26,12 +26,12 @@
    - Revoluciónde octubre (Rusia)
    - Segunda guerra mundial
 1. Historia de nueva Colombia
-   Alonso de Ojeda
-   Virreinatos
-   Virreinato de nueva granada
-   Insurrecion de los comuneros
-2. Historia de Colombia
-   Descubrimiento, conquista y colonia
-   Colombia Siglo XIX- independencia y patria boba
-   Constituciones y guerras de los mil dias
-   Bipartidismo y la violencia
+   - Alonso de Ojeda
+   - Virreinatos
+   - Virreinato de nueva granada
+   - Insurrecion de los comuneros
+1. Historia de Colombia
+   - Descubrimiento, conquista y colonia
+   - Colombia Siglo XIX- independencia y patria boba
+   - Constituciones y guerras de los mil dias
+   - Bipartidismo y la violencia
