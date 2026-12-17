@@ -30,8 +30,9 @@ Con esta edad, los metales desplazan a la piedra, empezando con la fundición de
 
 ---
 ### Edad Antigua
-Inicia con el invento de la escritura (3.500 a.C.) y termina con la caída del Imperio romano de Occidente (476 d.C.), cuando el rey Odoacro junto a sus vandalos invadieron a la ciudad de Roma.
+Inicia con el invento de la escritura (3.500 a.C.) y termina con la caída del Imperio romano de Occidente (476 d.C.), cuando el rey Odoacro junto a sus vándalos invadieron a la ciudad de Roma.
 
+---
 ## Edad Media
 Inicia con la caída del Imperio romano de Occidente y termina con la caída del Imperio romano de Oriente (caída de Constantinopla o caída de Bizancio).
 
