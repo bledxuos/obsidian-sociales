@@ -19,12 +19,12 @@
    Liberalismo y sistemas políticos
    La ilustración
 4. Historia contemporánea
- Napoleon Bonaparte
-Revolucion industrial
+   Napoleon Bonaparte
+   Revolucion industrial
 Primera guerra mundial
 Crisis del 29
  Revoluciónde octubre (Rusia)
-4.6 Segunda guerra mundial
+Segunda guerra mundial
 5. Historia de nueva Colombia
 
 5.1 Alonso de Ojeda
