@@ -58,10 +58,9 @@
    Sofística
    Platonismo
    Aristotelismo
-Helenismo
+   Helenismo
 2. Filosofía medieval
-2.1 Patrística
-2.2 Escolástica
+   PatrísticaEscolástica
 3. Filosofía Moderna
 3.1Racionalismo
 3.2Empirismo
