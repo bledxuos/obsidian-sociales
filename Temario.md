@@ -70,8 +70,8 @@
    Criticismo Kantiano
    Idealismo Alemán
 4. Filosofía contemporanea
-Postivismo
- Materialismo
+   Postivismo
+   Materialismo
 Existencialismo
 Vitalismo
-4.5 Anarquismo
+ Anarquismo
