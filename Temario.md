@@ -43,8 +43,8 @@
    Geografía física
    Capas del planeta tierra
    Formación del relieve
- Clima y el estado del tiempo
-Demografía
+   Clima y el estado del tiempo
+   Demografía
 2. Geografía general de los continentes
 2.1 América: Capitales y ubicaciones
 2.2 Europa: Capitales y ubicaciones
