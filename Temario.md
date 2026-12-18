@@ -48,5 +48,5 @@
 2. Geografía general de los continentes
    - América: Capitales y ubicaciones
    - Europa: Capitales y ubicaciones
-   - Africa: Capitales y ubicaciones
-   - Antartida: Capitales y ubicaciones
+   - África: Capitales y ubicaciones
+   - Antártida: Capitales y ubicaciones
