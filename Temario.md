@@ -67,11 +67,11 @@
    Empirismo
    Ilustración
    Enciclopedismo
-Criticismo Kantiano
-Idealismo Alemán
+   Criticismo Kantiano
+   Idealismo Alemán
 4. Filosofía contemporanea
-4.1 Postivismo
-4.2 Materialismo
-4.3 Existencialismo
+Postivismo
+ Materialismo
+4.Existencialismo
 4.4 Vitalismo
 4.5 Anarquismo
