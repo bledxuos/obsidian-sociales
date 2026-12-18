@@ -60,9 +60,9 @@
    Aristotelismo
    Helenismo
 2. Filosofía medieval
-   Patrística
-   Escolástica
-3. Filosofía Moderna
+   - Patrística
+   - Escolástica
+1. Filosofía Moderna
    - Racionalismo
    - Empirismo
    - Ilustración
