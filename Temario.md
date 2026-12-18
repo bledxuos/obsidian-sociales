@@ -56,9 +56,9 @@
 1. Filosofía antigua
    Presocráticos
    Sofística
-Platonismo
- Aristotelismo
- Helenismo
+   Platonismo
+   Aristotelismo
+Helenismo
 2. Filosofía medieval
 2.1 Patrística
 2.2 Escolástica
