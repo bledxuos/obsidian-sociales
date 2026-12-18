@@ -72,6 +72,6 @@
 4. Filosofía contemporanea
    Postivismo
    Materialismo
-Existencialismo
-Vitalismo
- Anarquismo
+   Existencialismo
+   Vitalismo
+5. Anarquismo
