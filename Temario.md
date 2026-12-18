@@ -54,11 +54,11 @@
 ---
 # Filosofía
 1. Filosofía antigua
-Presocráticos
-Sofística
- Platonismo
+   Presocráticos
+   Sofística
+Platonismo
  Aristotelismo
-1.5 Helenismo
+ Helenismo
 2. Filosofía medieval
 2.1 Patrística
 2.2 Escolástica
