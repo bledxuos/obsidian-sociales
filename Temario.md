@@ -60,12 +60,13 @@
    Aristotelismo
    Helenismo
 2. Filosofía medieval
-   PatrísticaEscolástica
+   Patrística
+   Escolástica
 3. Filosofía Moderna
-3.1Racionalismo
-3.2Empirismo
-3.3Ilustración
-3.4Enciclopedismo
+Racionalismo
+Empirismo
+Ilustración
+Enciclopedismo
 3.5Criticismo Kantiano
 3.6 Idealismo Alemán
 4. Filosofía contemporanea
