@@ -45,8 +45,8 @@
    - Formación del relieve
    - Clima y el estado del tiempo
    - Demografía
-1. Geografía general de los continentes
-   América: Capitales y ubicaciones
-   Europa: Capitales y ubicaciones
-   Africa: Capitales y ubicaciones
-   Antartida: Capitales y ubicaciones
+2. Geografía general de los continentes
+   - América: Capitales y ubicaciones
+   - Europa: Capitales y ubicaciones
+   - Africa: Capitales y ubicaciones
+   - Antartida: Capitales y ubicaciones
