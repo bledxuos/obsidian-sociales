@@ -38,15 +38,14 @@
 ---
 # Geografía
 1. Cartografía y demografía
-   Cartografía
-   Coordenadas geográficas
-   Geografía física
-   Capas del planeta tierra
-   Formación del relieve
-   Clima y el estado del tiempo
-   Demografía
-2. Geografía general de los continentes
-2.1 América: Capitales y ubicaciones
-2.2 Europa: Capitales y ubicaciones
-2.3 Africa: Capitales y ubicaciones
-2.4 Antartida: Capitales y ubicaciones
+   - Cartografía
+   - Coordenadas geográficas
+   - Geografía física
+   - Capas del planeta tierra
+   - Formación del relieve
+   - Clima y el estado del tiempo
+   - Demografía
+1. Geografía general de los continentes
+América: Capitales y ubicaciones
+ Europa: Capitales y ubicaciones
+2.3 2.4 Antartida: Capitales y ubicaciones
