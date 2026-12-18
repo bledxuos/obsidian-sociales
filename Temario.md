@@ -4,8 +4,9 @@
    - Civilizaciones fluviales
    - Civilización Helenística
    - Civilización Romana
-   - Civilizaciones China e India
-2. Historia Medieval
+   - Civilización China 
+   - Civilización India
+1. Historia Medieval
    - invasiones bárbaras
    - la expansión del Islam
    - Sistema económico y político de la edad media: feudalismo
