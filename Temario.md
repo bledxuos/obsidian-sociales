@@ -7,8 +7,8 @@
    - Civilización China 
    - Civilización India
 1. Historia Medieval
-   - invasiones bárbaras
-   - la expansión del Islam
+   - Invasiones bárbaras
+   - La expansión del Islam
    - Sistema económico y político de la edad media: feudalismo
    - Oscurantismo: Cruzadas Siglo XI-XIII 
    - Final edad media: S.XV-XVI- Constantinopla
