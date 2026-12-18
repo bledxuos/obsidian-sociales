@@ -74,4 +74,4 @@
    - Materialismo
    - Existencialismo
    - Vitalismo
-   - Anarquismo
+   - Anarquismo                                      
