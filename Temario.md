@@ -63,13 +63,13 @@
    Patrística
    Escolástica
 3. Filosofía Moderna
-   Racionalismo
-   Empirismo
-   Ilustración
-   Enciclopedismo
-   Criticismo Kantiano
-   Idealismo Alemán
-4. Filosofía contemporanea
+   - Racionalismo
+   - Empirismo
+   - Ilustración
+   - Enciclopedismo
+   - Criticismo Kantiano
+   - Idealismo Alemán
+1. Filosofía contemporanea
    - Postivismo
    - Materialismo
    - Existencialismo
