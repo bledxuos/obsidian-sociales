@@ -35,6 +35,7 @@
    - Colombia Siglo XIX- independencia y patria boba
    - Constituciones y guerras de los mil días
    - Bipartidismo y la violencia
+
 ---
 # Geografía
 1. Cartografía y demografía
