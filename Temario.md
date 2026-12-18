@@ -59,10 +59,10 @@
    - Platonismo
    - Aristotelismo
    - Helenismo
-1. Filosofía medieval
+2. Filosofía medieval
    - Patrística
    - Escolástica
-1. Filosofía Moderna
+3. Filosofía Moderna
    - Racionalismo
    - Empirismo
    - Ilustración
