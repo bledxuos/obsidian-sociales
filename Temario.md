@@ -69,7 +69,7 @@
    - Enciclopedismo
    - Criticismo Kantiano
    - Idealismo Alemán
-1. Filosofía contemporanea
+4. Filosofía contemporanea
    - Postivismo
    - Materialismo
    - Existencialismo
