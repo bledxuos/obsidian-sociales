@@ -74,6 +74,7 @@ Los burgueses buscaban ponerle **fin a la monarquía absoluta, tener más libert
 - Independencia de Hispanoamérica (Latam).
 - Revolución Industrial.
 
+---
 ## La Ilustración (LI)
 Surgió en Europa (Francia, [siglo XVIII - Siglo de las Luces]).
 "Ilustración" fue el término elegido para **referirse a la época de cambios de pensamiento, ruptura con el pasado y reemplazo de la oscuridad e ignorancia (pasado) por la luz de la verdad con base en la razón**.
