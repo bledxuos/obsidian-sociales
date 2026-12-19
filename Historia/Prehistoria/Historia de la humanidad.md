@@ -35,11 +35,11 @@ Inicia con el invento de la escritura (3.500 a.C.) y termina con la caída del I
 
 ---
 # Edad Media
-Inicia con la caída del Imperio romano de Occidente y termina con la caída del Imperio romano de Oriente (caída de Constantinopla o caída de Bizancio). Durante esta edad tenemos las invasiones a Constantinopla por parte de los Turcos Otomanos (año 1453), el descubrimiento de America y sus colonizaciones por parte de la corona española (1492) y el renacimiento de Italia ( Siglo XV a XVI).
+Inicia con la caída del Imperio romano de Occidente y termina con la caída del Imperio romano de Oriente (caída de Constantinopla o caída de Bizancio). Durante esta edad tenemos las invasiones a Constantinopla por parte de los Turcos Otomanos (año 1453), 
 
 ---
 # Edad Moderna
-Inicia con la caída del Imperio romano de Oriente (Siglo XV) y termina con la Revolución Francesa (1789) o según otras teorías, termina con la invención de la maquina de vapor por parte de watt en 1776. Aquí esta el nacimiento de las naciones en Europa y la burguesía toma el poder económico y político. 
+Inicia con la caída del Imperio romano de Oriente (Siglo XV) y termina con la Revolución Francesa (1789) o según otras teorías, termina con la invención de la maquina de vapor por parte de watt en 1776. Aquí esta el nacimiento de las naciones en Europa y la burguesía toma el poder económico y político.  el descubrimiento de America y sus colonizaciones por parte de la corona española (1492) y el renacimiento de Italia ( Siglo XV a XVI).
 
 ---
 # Edad Contemporánea
